@@ -1,0 +1,149 @@
+diff --git a/src/click/shell_completion.py b/src/click/shell_completion.py
+index 9cf2314..dffd1a9 100644
+--- a/src/click/shell_completion.py
++++ b/src/click/shell_completion.py
+@@ -4,6 +4,7 @@ import collections.abc as cabc
+ import os
+ import re
+ import typing as t
++from dataclasses import dataclass
+ from gettext import gettext as _
+
+ from .core import Argument
+@@ -64,6 +65,19 @@ else:
+     _ValueT_co = t.TypeVar("_ValueT_co", covariant=True)
+
+
++@dataclass
++class CompletionDiagnostics:
++    """Structured information about a shell completion resolution."""
++
++    command_path: list[str]
++    target_type: str
++    target_name: str | None
++    original_incomplete: str
++    normalized_incomplete: str
++    resolution_reason: str
++    completions: list[CompletionItem[str]]
++
++
+ class CompletionItem(t.Generic[_ValueT_co]):
+     """Represents a completion value and metadata about the value. The
+     default metadata is ``type`` to indicate special shell handling,
+@@ -364,6 +378,48 @@ class ShellComplete:
+         obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+         return obj.shell_complete(ctx, incomplete)
+
++    def get_completions_with_diagnostics(
++        self, args: list[str], incomplete: str
++    ) -> CompletionDiagnostics:
++        """Return completion suggestions and information about their resolution."""
++        ctx = _resolve_context(self.cli, self.ctx_args, self.prog_name, args)
++
++        obj, normalized, reason = _resolve_incomplete_with_reason(
++            ctx, args.copy(), incomplete
++        )
++
++        if isinstance(obj, Option):
++            target_type = "option"
++            target_name = obj.name
++        elif isinstance(obj, Argument):
++            target_type = "argument"
++            target_name = obj.name
++        else:
++            target_type = "command"
++            target_name = None
++
++        command_path = []
++        current_ctx = ctx
++
++        while current_ctx is not None:
++            if current_ctx.info_name:
++                command_path.append(current_ctx.info_name)
++            current_ctx = current_ctx.parent
++
++        command_path.reverse()
++
++        completions = obj.shell_complete(ctx, normalized)
++
++        return CompletionDiagnostics(
++            command_path=command_path,
++            target_type=target_type,
++            target_name=target_name,
++            original_incomplete=incomplete,
++            normalized_incomplete=normalized,
++            resolution_reason=reason,
++            completions=completions,
++        )
++
+     def format_completion(self, item: CompletionItem[str]) -> str:
+         """Format a completion item into the form recognized by the
+         shell script. This must be implemented by subclasses.
+@@ -752,45 +808,47 @@ def _resolve_context(
+ def _resolve_incomplete(
+     ctx: Context, args: list[str], incomplete: str
+ ) -> tuple[Command | Parameter, str]:
+-    """Find the Click object that will handle the completion of the
+-    incomplete value. Return the object and the incomplete value.
++    """Find the Click object that will handle completion.
++
++    Preserve the original resolver interface for existing callers.
+
+     :param ctx: Invocation context for the command represented by
+         the parsed complete args.
+     :param args: List of complete args before the incomplete value.
+     :param incomplete: Value being completed. May be empty.
+     """
+-    # Different shells treat an "=" between a long option name and
+-    # value differently. Might keep the value joined, return the "="
+-    # as a separate item, or return the split name and value. Always
+-    # split and discard the "=" to make completion easier.
++    obj, incomplete, _ = _resolve_incomplete_with_reason(
++        ctx, args, incomplete
++    )
++    return obj, incomplete
++
++
++def _resolve_incomplete_with_reason(
++    ctx: Context, args: list[str], incomplete: str
++) -> tuple[Command | Parameter, str, str]:
++    """Resolve the completion target and explain the resolution reason."""
++    # Normalize the different ways shells represent option=value.
+     if incomplete == "=":
+         incomplete = ""
+     elif "=" in incomplete and _start_of_option(ctx, incomplete):
+         name, _, incomplete = incomplete.partition("=")
+         args.append(name)
+
+-    # The "--" marker tells Click to stop treating values as options
+-    # even if they start with the option character. If it hasn't been
+-    # given and the incomplete arg looks like an option, the current
+-    # command will provide option name completions.
++    # An incomplete option name is handled by the current command.
+     if "--" not in args and _start_of_option(ctx, incomplete):
+-        return ctx.command, incomplete
++        return ctx.command, incomplete, "command_or_option_name"
+
+     params = ctx.command.get_params(ctx)
+
+-    # If the last complete arg is an option name with an incomplete
+-    # value, the option will provide value completions.
++    # An option with an incomplete value handles the completion.
+     for param in params:
+         if _is_incomplete_option(ctx, args, param):
+-            return param, incomplete
++            return param, incomplete, "option_value"
+
+-    # It's not an option name or value. The first argument without a
+-    # parsed value will provide value completions.
++    # Otherwise, find the first argument awaiting a value.
+     for param in params:
+         if _is_incomplete_argument(ctx, param):
+-            return param, incomplete
++            return param, incomplete, "argument_value"
+
+-    # There were no unparsed arguments, the command may be a group that
+-    # will provide command name completions.
+-    return ctx.command, incomplete
++    # Fall back to command-level completion.
++    return ctx.command, incomplete, "command_fallback"

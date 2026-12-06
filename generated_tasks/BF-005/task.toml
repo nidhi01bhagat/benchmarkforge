@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "benchmarkforge/BF-005"
+version = "1.0.0"
+description = "Collect composable parameter conversion validation reports in Click 8.5.1"
+keywords = ["click", "parameter-validation", "python"]
+
+[[task.authors]]
+name = "BenchmarkForge"
+email = "nidhi@example.com"
+
+[metadata]
+repository = "pallets/click"
+release = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096

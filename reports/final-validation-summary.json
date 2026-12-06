@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "project": "BenchmarkForge",
+  "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "harbor_version": "0.25.0",
+  "evidence_selection": "The selected completed NOP and Oracle jobs for each task; paths below identify the preserved source files.",
+  "summary": {
+    "task_count": 5,
+    "trial_count": 10,
+    "completed_trials": 10,
+    "errored_trials": 0,
+    "job_error_count": 0,
+    "nop_rewards": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "oracle_rewards": [1.0, 1.0, 1.0, 1.0, 1.0],
+    "unresolved_lint_warning_count": 5,
+    "distinct_lint_warning_codes": ["shared-verifier"]
+  },
+  "tasks": [
+    {
+      "task_id": "BF-003",
+      "feature": "Shell completion resolution diagnostics",
+      "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "trials": {
+        "nop": {
+          "status": "completed",
+          "reward": 0.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-003/jobs/nop-final/2026-12-05__17-27-38/result.json",
+          "trial_result": "generated_tasks/BF-003/jobs/nop-final/2026-12-05__17-27-38/BF-003__LFpGCZQ/result.json",
+          "verifier_stdout": "generated_tasks/BF-003/jobs/nop-final/2026-12-05__17-27-38/BF-003__LFpGCZQ/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 765,
+            "failed": 5,
+            "skipped": 0,
+            "total": 770
+          }
+        },
+        "oracle": {
+          "status": "completed",
+          "reward": 1.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-003/jobs/oracle-final/2026-12-05__17-28-20/result.json",
+          "trial_result": "generated_tasks/BF-003/jobs/oracle-final/2026-12-05__17-28-20/BF-003__Wmbrfwt/result.json",
+          "verifier_stdout": "generated_tasks/BF-003/jobs/oracle-final/2026-12-05__17-28-20/BF-003__Wmbrfwt/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 770,
+            "failed": 0,
+            "skipped": 0,
+            "total": 770
+          }
+        }
+      },
+      "lint": {
+        "status": "warning_unresolved",
+        "exit_code": 1,
+        "warning_code": "shared-verifier",
+        "warning": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides."
+      }
+    },
+    {
+      "task_id": "BF-004",
+      "feature": "Declarative command aliases",
+      "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "trials": {
+        "nop": {
+          "status": "completed",
+          "reward": 0.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-004/jobs/nop/2026-12-05__18-45-40/result.json",
+          "trial_result": "generated_tasks/BF-004/jobs/nop/2026-12-05__18-45-40/BF-004__H9hw7Af/result.json",
+          "verifier_stdout": "generated_tasks/BF-004/jobs/nop/2026-12-05__18-45-40/BF-004__H9hw7Af/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 162,
+            "failed": 11,
+            "skipped": 0,
+            "total": 173
+          }
+        },
+        "oracle": {
+          "status": "completed",
+          "reward": 1.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-004/jobs/oracle/2026-12-05__18-47-58/result.json",
+          "trial_result": "generated_tasks/BF-004/jobs/oracle/2026-12-05__18-47-58/BF-004__33cydoz/result.json",
+          "verifier_stdout": "generated_tasks/BF-004/jobs/oracle/2026-12-05__18-47-58/BF-004__33cydoz/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 173,
+            "failed": 0,
+            "skipped": 0,
+            "total": 173
+          }
+        }
+      },
+      "lint": {
+        "status": "warning_unresolved",
+        "exit_code": 1,
+        "warning_code": "shared-verifier",
+        "warning": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides."
+      }
+    },
+    {
+      "task_id": "BF-005",
+      "feature": "Composable parameter validation reports",
+      "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "trials": {
+        "nop": {
+          "status": "completed",
+          "reward": 0.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-005/jobs/nop/BF-005-nop/result.json",
+          "trial_result": "generated_tasks/BF-005/jobs/nop/BF-005-nop/BF-005__6Law9HC/result.json",
+          "verifier_stdout": "generated_tasks/BF-005/jobs/nop/BF-005-nop/BF-005__6Law9HC/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 795,
+            "failed": 5,
+            "skipped": 0,
+            "total": 800
+          }
+        },
+        "oracle": {
+          "status": "completed",
+          "reward": 1.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-005/jobs/oracle/BF-005-oracle/result.json",
+          "trial_result": "generated_tasks/BF-005/jobs/oracle/BF-005-oracle/BF-005__hgRjB2c/result.json",
+          "verifier_stdout": "generated_tasks/BF-005/jobs/oracle/BF-005-oracle/BF-005__hgRjB2c/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 800,
+            "failed": 0,
+            "skipped": 0,
+            "total": 800
+          }
+        }
+      },
+      "lint": {
+        "status": "warning_unresolved",
+        "exit_code": 1,
+        "warning_code": "shared-verifier",
+        "warning": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides."
+      }
+    },
+    {
+      "task_id": "BF-006",
+      "feature": "click.Path(expand_user=True)",
+      "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "trials": {
+        "nop": {
+          "status": "completed",
+          "reward": 0.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-006/jobs/nop/BF-006-nop/result.json",
+          "trial_result": "generated_tasks/BF-006/jobs/nop/BF-006-nop/BF-006__CKvb4VF/result.json",
+          "verifier_stdout": "generated_tasks/BF-006/jobs/nop/BF-006-nop/BF-006__CKvb4VF/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 801,
+            "failed": 5,
+            "skipped": 0,
+            "total": 806
+          }
+        },
+        "oracle": {
+          "status": "completed",
+          "reward": 1.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-006/jobs/oracle/BF-006-oracle/result.json",
+          "trial_result": "generated_tasks/BF-006/jobs/oracle/BF-006-oracle/BF-006__6SXkump/result.json",
+          "verifier_stdout": "generated_tasks/BF-006/jobs/oracle/BF-006-oracle/BF-006__6SXkump/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 810,
+            "failed": 0,
+            "skipped": 0,
+            "total": 810
+          }
+        }
+      },
+      "lint": {
+        "status": "warning_unresolved",
+        "exit_code": 1,
+        "warning_code": "shared-verifier",
+        "warning": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides."
+      }
+    },
+    {
+      "task_id": "BF-007",
+      "feature": "Configurable boolean spellings in BoolParamType",
+      "baseline_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "trials": {
+        "nop": {
+          "status": "completed",
+          "reward": 0.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-007/jobs/nop/BF-007-nop/result.json",
+          "trial_result": "generated_tasks/BF-007/jobs/nop/BF-007-nop/BF-007__bzv5Mxi/result.json",
+          "verifier_stdout": "generated_tasks/BF-007/jobs/nop/BF-007-nop/BF-007__bzv5Mxi/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 823,
+            "failed": 6,
+            "skipped": 0,
+            "total": 829
+          }
+        },
+        "oracle": {
+          "status": "completed",
+          "reward": 1.0,
+          "job_error_count": 0,
+          "errored_trial_count": 0,
+          "exception_info": null,
+          "job_result": "generated_tasks/BF-007/jobs/oracle/BF-007-oracle/result.json",
+          "trial_result": "generated_tasks/BF-007/jobs/oracle/BF-007-oracle/BF-007__g5rRsjm/result.json",
+          "verifier_stdout": "generated_tasks/BF-007/jobs/oracle/BF-007-oracle/BF-007__g5rRsjm/verifier/test-stdout.txt",
+          "verifier_tests": {
+            "passed": 829,
+            "failed": 0,
+            "skipped": 0,
+            "total": 829
+          }
+        }
+      },
+      "lint": {
+        "status": "warning_unresolved",
+        "exit_code": 1,
+        "warning_code": "shared-verifier",
+        "warning": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides."
+      }
+    }
+  ],
+  "lint_findings": {
+    "status": "not_passed",
+    "command": "uvx --from 'harbor==0.25.0' harbor lint .",
+    "warning_count": 5,
+    "warning_details": [
+      {
+        "code": "shared-verifier",
+        "message": "Verifier shares the agent sandbox; set verifier.environment_mode = \"separate\", including shared step overrides.",
+        "applies_to": ["BF-003", "BF-004", "BF-005", "BF-006", "BF-007"],
+        "lint_exit_status_per_package": 1
+      }
+    ]
+  },
+  "provenance": {
+    "sample_tasks": "BF-003 through BF-007 were manually implemented and packaged as individual feature tasks; they are not products of the automated factory workflow.",
+    "factory_workflow": "The automated workflow analyzes repository evidence, scores candidate structure, and creates an incomplete Harbor-shaped scaffold only.",
+    "factory_demo": {
+      "package_path": "reports/factory-demo/BF-008",
+      "task_id": "BF-008",
+      "candidate_count": 5,
+      "eligible_candidate_count": 2,
+      "selected_candidate_id": "BF-001",
+      "repository_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "source_file_count": 17,
+      "test_file_count": 43,
+      "working_tree_clean": true,
+      "reference_patch_generated": false,
+      "feature_tests_generated": false,
+      "harbor_lint": "not_run",
+      "harbor_nop": "not_run",
+      "harbor_oracle": "not_run",
+      "status": "scaffolded_manual_work_required"
+    }
+  }
+}

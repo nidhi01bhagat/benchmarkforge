@@ -1,0 +1,240 @@
+diff --git a/docs/parameter-types.md b/docs/parameter-types.md
+index 470eb07..f834b79 100644
+--- a/docs/parameter-types.md
++++ b/docs/parameter-types.md
+@@ -120,9 +120,22 @@ The supported parameter {ref}`click-api-types` are
+   The string values "1", "true", "t", "yes", "y", and "on" convert to `True`. "0", "false", "f", "no", "n", and "off"
+   convert to `False`.
+
++  Use {class}`BoolParamType` with a custom mapping when an application needs different
++  words. The supplied mapping replaces the defaults; keys are matched without regard
++  to case or surrounding whitespace.
++
++  ```python
++  state_type = click.BoolParamType({"enabled": True, "disabled": False})
++  ```
++
+ - {data}`click.UUID`: A parameter that accepts UUID values. This is not automatically guessed but represented as
+   {class}`uuid.UUID`.
+
++```{eval-rst}
++*   .. autoclass:: BoolParamType
++       :noindex:
++```
++
+ ```{eval-rst}
+ *   .. autoclass:: Choice
+        :noindex:
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..53de1b5 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -54,6 +54,7 @@ from .termui import secho as secho
+ from .termui import style as style
+ from .termui import unstyle as unstyle
+ from .types import BOOL as BOOL
++from .types import BoolParamType as BoolParamType
+ from .types import Choice as Choice
+ from .types import DateTime as DateTime
+ from .types import File as File
+diff --git a/src/click/types.py b/src/click/types.py
+index b6e98a9..62e8077 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -816,6 +816,10 @@ class FloatRange(_NumberRangeBase[float, float], FloatParamType):
+         raise RuntimeError("Clamping is not supported for open bounds.")
+
+
++class BoolParamTypeInfoDict(ParamTypeInfoDict):
++    bool_states: dict[str, bool]
++
++
+ class BoolParamType(ParamType[bool]):
+     name = "boolean"
+
+@@ -835,42 +839,72 @@ class BoolParamType(ParamType[bool]):
+         # Absence of value is considered False.
+         "": False,
+     }
+-    """A mapping of string values to boolean states.
++    """Map string values to boolean states.
+
+-    Mapping is inspired by :py:attr:`configparser.ConfigParser.BOOLEAN_STATES`
+-    and extends it.
++    The default mapping is inspired by
++    :py:attr:`configparser.ConfigParser.BOOLEAN_STATES`.
+
+-    .. caution::
+-        String values are lower-cased, as the ``str_to_bool`` comparison function
+-        below is case-insensitive.
++    :param bool_states: Replace the default mapping with application-specific
++        string values. Keys are stripped and compared case-insensitively.
++    """
+
+-    .. warning::
+-        The mapping is not exhaustive, and does not cover all possible boolean strings
+-        representations. It will remains as it is to avoid endless bikeshedding.
++    def __init__(self, bool_states: cabc.Mapping[str, bool] | None = None) -> None:
++        if bool_states is None:
++            bool_states = type(self).bool_states
++        elif not isinstance(bool_states, cabc.Mapping):
++            raise TypeError("bool_states must be a mapping.")
+
+-        Future work my be considered to make this mapping user-configurable from public
+-        API.
+-    """
++        normalized_states: dict[str, bool] = {}
++
++        for value, state in bool_states.items():
++            if not isinstance(value, str):
++                raise TypeError("Boolean state names must be strings.")
++
++            if not isinstance(state, bool):
++                raise TypeError("Boolean state values must be bool.")
++
++            normalized_value = value.strip().lower()
++
++            if normalized_value in normalized_states:
++                raise ValueError(
++                    f"Boolean state {normalized_value!r} is duplicated after "
++                    "normalization."
++                )
++
++            normalized_states[normalized_value] = state
++
++        self.bool_states = normalized_states
++
++    def to_info_dict(self) -> BoolParamTypeInfoDict:
++        return {
++            "bool_states": dict(self.bool_states),
++            **super().to_info_dict(),
++        }
+
+     @staticmethod
+-    def str_to_bool(value: str | bool) -> bool | None:
++    def str_to_bool(
++        value: str | bool, bool_states: cabc.Mapping[str, bool] | None = None
++    ) -> bool | None:
+         """Convert a string to a boolean value.
+
+         If the value is already a boolean, it is returned as-is. If the value is a
+         string, it is stripped of whitespaces and lower-cased, then checked against
+-        the known boolean states pre-defined in the `BoolParamType.bool_states` mapping
+-        above.
++        the known boolean states.
+
+         Returns `None` if the value does not match any known boolean state.
+         """
+         if isinstance(value, bool):
+             return value
+-        return BoolParamType.bool_states.get(value.strip().lower())
++
++        if bool_states is None:
++            bool_states = BoolParamType.bool_states
++
++        return bool_states.get(value.strip().lower())
+
+     def convert(
+         self, value: t.Any, param: Parameter | None, ctx: Context | None
+     ) -> bool:
+-        normalized = self.str_to_bool(value)
++        normalized = self.str_to_bool(value, self.bool_states)
+         if normalized is None:
+             self.fail(
+                 _(
+diff --git a/tests/test_info_dict.py b/tests/test_info_dict.py
+index 58babcc..bea20ab 100644
+--- a/tests/test_info_dict.py
++++ b/tests/test_info_dict.py
+@@ -5,7 +5,28 @@ import click.types
+ # Common (obj, expect) pairs used to construct multiple tests.
+ STRING_PARAM_TYPE = (click.STRING, {"param_type": "String", "name": "text"})
+ INT_PARAM_TYPE = (click.INT, {"param_type": "Int", "name": "integer"})
+-BOOL_PARAM_TYPE = (click.BOOL, {"param_type": "Bool", "name": "boolean"})
++BOOL_PARAM_TYPE = (
++    click.BOOL,
++    {
++        "param_type": "Bool",
++        "name": "boolean",
++        "bool_states": {
++            "1": True,
++            "0": False,
++            "yes": True,
++            "no": False,
++            "true": True,
++            "false": False,
++            "on": True,
++            "off": False,
++            "t": True,
++            "f": False,
++            "y": True,
++            "n": False,
++            "": False,
++        },
++    },
++)
+ HELP_OPTION = (
+     None,
+     {
+diff --git a/tests/test_types/test_BoolParamType.py b/tests/test_types/test_BoolParamType.py
+new file mode 100644
+index 0000000..0dc0ee1
+--- /dev/null
++++ b/tests/test_types/test_BoolParamType.py
+@@ -0,0 +1,56 @@
++import pytest
++
++import click
++
++
++def test_custom_states_are_normalized_and_replace_defaults():
++    bool_type = click.BoolParamType({"enabled": True, "disabled": False})
++
++    assert bool_type.convert(" ENABLED ", None, None) is True
++    assert bool_type.convert("Disabled", None, None) is False
++    assert click.BOOL.convert("yes", None, None) is True
++
++    with pytest.raises(
++        click.BadParameter, match="Recognized values: disabled, enabled"
++    ):
++        bool_type.convert("yes", None, None)
++
++
++def test_custom_states_are_used_for_option_environment_values(runner):
++    @click.command()
++    @click.option(
++        "--state",
++        type=click.BoolParamType({"active": True, "inactive": False}),
++        envvar="APP_STATE",
++    )
++    def cli(state):
++        return state
++
++    result = runner.invoke(
++        cli, [], env={"APP_STATE": " ACTIVE "}, standalone_mode=False
++    )
++
++    assert result.exception is None
++    assert result.return_value is True
++
++
++def test_custom_states_are_copied_and_reported_in_info_dict():
++    states = {"on": True, "off": False}
++    bool_type = click.BoolParamType(states)
++    states["on"] = False
++
++    assert bool_type.convert("on", None, None) is True
++    assert bool_type.to_info_dict()["bool_states"] == {"on": True, "off": False}
++
++
++@pytest.mark.parametrize(
++    ("states", "exception", "message"),
++    [
++        (["enabled", "disabled"], TypeError, "bool_states must be a mapping"),
++        ({"enabled": 1}, TypeError, "values must be bool"),
++        ({" ENABLED": True, "enabled ": False}, ValueError, "duplicated"),
++    ],
++)
++def test_custom_states_validate_mapping(states, exception, message):
++    with pytest.raises(exception, match=message):
++        click.BoolParamType(states)

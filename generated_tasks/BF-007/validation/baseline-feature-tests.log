@@ -1,0 +1,552 @@
+FFFFFF                                                                   [100%]
+=================================== FAILURES ===================================
+____________ test_custom_states_are_normalized_and_replace_defaults ____________
+
+    def test_custom_states_are_normalized_and_replace_defaults():
+>       bool_type = click.BoolParamType({"enabled": True, "disabled": False})
+                    ^^^^^^^^^^^^^^^^^^^
+
+tests/test_bf007_custom_bool_states.py:7:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+__________ test_custom_states_are_used_for_option_environment_values ___________
+
+runner = <click.testing.CliRunner object at 0x751934fe7380>
+
+    def test_custom_states_are_used_for_option_environment_values(runner):
+        @click.command()
+        @click.option(
+            "--state",
+>           type=click.BoolParamType({"active": True, "inactive": False}),
+                 ^^^^^^^^^^^^^^^^^^^
+            envvar="APP_STATE",
+        )
+
+tests/test_bf007_custom_bool_states.py:23:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+___________ test_custom_states_are_copied_and_reported_in_info_dict ____________
+
+    def test_custom_states_are_copied_and_reported_in_info_dict():
+        states = {"on": True, "off": False}
+>       bool_type = click.BoolParamType(states)
+                    ^^^^^^^^^^^^^^^^^^^
+
+tests/test_bf007_custom_bool_states.py:39:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+_ test_custom_states_validate_mapping[states0-TypeError-bool_states must be a mapping] _
+
+states = ['enabled', 'disabled'], exception = <class 'TypeError'>
+message = 'bool_states must be a mapping'
+
+    @pytest.mark.parametrize(
+        ("states", "exception", "message"),
+        [
+            (["enabled", "disabled"], TypeError, "bool_states must be a mapping"),
+            ({"enabled": 1}, TypeError, "values must be bool"),
+            ({" ENABLED": True, "enabled ": False}, ValueError, "duplicated"),
+        ],
+    )
+    def test_custom_states_validate_mapping(states, exception, message):
+        with pytest.raises(exception, match=message):
+>           click.BoolParamType(states)
+            ^^^^^^^^^^^^^^^^^^^
+
+tests/test_bf007_custom_bool_states.py:56:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+__ test_custom_states_validate_mapping[states1-TypeError-values must be bool] __
+
+states = {'enabled': 1}, exception = <class 'TypeError'>
+message = 'values must be bool'
+
+    @pytest.mark.parametrize(
+        ("states", "exception", "message"),
+        [
+            (["enabled", "disabled"], TypeError, "bool_states must be a mapping"),
+            ({"enabled": 1}, TypeError, "values must be bool"),
+            ({" ENABLED": True, "enabled ": False}, ValueError, "duplicated"),
+        ],
+    )
+    def test_custom_states_validate_mapping(states, exception, message):
+        with pytest.raises(exception, match=message):
+>           click.BoolParamType(states)
+            ^^^^^^^^^^^^^^^^^^^
+
+tests/test_bf007_custom_bool_states.py:56:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+______ test_custom_states_validate_mapping[states2-ValueError-duplicated] ______
+
+states = {' ENABLED': True, 'enabled ': False}, exception = <class 'ValueError'>
+message = 'duplicated'
+
+    @pytest.mark.parametrize(
+        ("states", "exception", "message"),
+        [
+            (["enabled", "disabled"], TypeError, "bool_states must be a mapping"),
+            ({"enabled": 1}, TypeError, "values must be bool"),
+            ({" ENABLED": True, "enabled ": False}, ValueError, "duplicated"),
+        ],
+    )
+    def test_custom_states_validate_mapping(states, exception, message):
+        with pytest.raises(exception, match=message):
+>           click.BoolParamType(states)
+            ^^^^^^^^^^^^^^^^^^^
+
+tests/test_bf007_custom_bool_states.py:56:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+name = 'BoolParamType'
+
+    def __getattr__(name: str) -> object:
+        import warnings
+
+        if name == "BaseCommand":
+            from .core import _BaseCommand
+
+            warnings.warn(
+                "'BaseCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Command' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _BaseCommand
+
+        if name == "MultiCommand":
+            from .core import _MultiCommand
+
+            warnings.warn(
+                "'MultiCommand' is deprecated and will be removed in Click 9.0. Use"
+                " 'Group' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _MultiCommand
+
+        if name == "OptionParser":
+            from .parser import _OptionParser
+
+            warnings.warn(
+                "'OptionParser' is deprecated and will be removed in Click 9.0. The"
+                " old parser is available in 'optparse'.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _OptionParser
+
+        if name == "__version__":
+            import importlib.metadata
+
+            warnings.warn(
+                "The '__version__' attribute is deprecated and will be removed in"
+                " Click 9.1. Use feature detection or"
+                " 'importlib.metadata.version(\"click\")' instead.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return importlib.metadata.version("click")
+
+        if name == "get_binary_stream":
+            from .utils import _get_binary_stream
+
+            warnings.warn(
+                "'get_binary_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_binary_stream
+
+        if name == "get_text_stream":
+            from .utils import _get_text_stream
+
+            warnings.warn(
+                "'get_text_stream' is deprecated and will be removed in Click 9.0.",
+                DeprecationWarning,
+                stacklevel=2,
+            )
+            return _get_text_stream
+
+>       raise AttributeError(name)
+E       AttributeError: BoolParamType. Did you mean: 'ParamType'?
+
+src/click/__init__.py:144: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_are_normalized_and_replace_defaults
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_are_used_for_option_environment_values
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_are_copied_and_reported_in_info_dict
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_validate_mapping[states0-TypeError-bool_states must be a mapping]
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_validate_mapping[states1-TypeError-values must be bool]
+FAILED tests/test_bf007_custom_bool_states.py::test_custom_states_validate_mapping[states2-ValueError-duplicated]
+6 failed in 0.07s

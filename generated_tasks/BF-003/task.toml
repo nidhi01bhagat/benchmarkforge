@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "benchmarkforge/BF-003"
+version = "1.0.0"
+description = "Add opt-in shell completion resolution diagnostics to Click 8.5.1"
+keywords = ["click", "shell-completion", "diagnostics", "python"]
+
+[[task.authors]]
+name = "BenchmarkForge"
+email = "nidhi@example.com"
+
+[metadata]
+repository = "pallets/click"
+release = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+solution_commit = "27d46385ac23193a8cb8790781bc8a8e48283510"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096

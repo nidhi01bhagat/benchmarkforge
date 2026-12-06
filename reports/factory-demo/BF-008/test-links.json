@@ -1,0 +1,4255 @@
+{
+  "limitations": [
+    "Static AST matching does not prove runtime execution.",
+    "Dynamic imports and indirect calls may not be detected.",
+    "Matching names can produce false positives.",
+    "This report is not a code coverage measurement."
+  ],
+  "linked_test_file_count": 43,
+  "links": {
+    "tests/test_abort_interrupt.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 362,
+          "name": "Abort",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 35,
+          "name": "ClickException",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 823,
+          "name": "exit",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 215,
+          "name": "fail",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1483,
+          "name": "main",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 427,
+          "name": "source",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 4,
+      "test_functions": [
+        "test_interrupt_while_reporting_abort",
+        "test_interrupt_while_reporting_error",
+        "test_late_interrupt_with_disabled_standalone_mode",
+        "test_interrupt_while_exiting_after_success"
+      ]
+    },
+    "tests/test_arguments.py": {
+      "imported_click_modules": [
+        "click",
+        "click._utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 159,
+          "name": "MissingParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1258,
+          "name": "Tuple",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 356,
+          "name": "format_message",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3782,
+          "name": "get_help_record",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 39,
+          "name": "pass_obj",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3683,
+          "name": "process_value",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "read",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 100,
+          "name": "start",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 43,
+      "test_functions": [
+        "test_nargs_star",
+        "test_nargs_tup",
+        "test_nargs_tup_composite",
+        "test_nargs_mismatch_with_tuple_type",
+        "test_nargs_err",
+        "test_bytes_args",
+        "test_file_args",
+        "test_path_allow_dash",
+        "test_file_atomics",
+        "test_stdout_default",
+        "test_nargs_envvar",
+        "test_nargs_envvar_only_if_values_empty",
+        "test_empty_nargs",
+        "test_missing_arg",
+        "test_required_argument",
+        "test_implicit_non_required",
+        "test_argument_help",
+        "test_argument_help_options_only_no_arguments_section",
+        "test_argument_help_lists_undocumented_arguments",
+        "test_argument_help_undocumented_arguments_only_no_section",
+        "test_argument_help_deprecated_without_help_lists_all",
+        "test_argument_help_empty_string_lists_all",
+        "test_argument_get_help_record_never_none",
+        "test_argument_help_optional_metavar",
+        "test_deprecated_usage",
+        "test_argument_metavar_marks_optional",
+        "test_deprecated_usage_help_record",
+        "test_deprecated_usage_help_record_without_help",
+        "test_deprecated_empty_help_no_leading_space",
+        "test_deprecated_warning",
+        "test_deprecated_required",
+        "test_eat_options",
+        "test_nargs_star_ordering",
+        "test_nargs_specified_plus_star_ordering",
+        "test_good_defaults_for_nargs",
+        "test_bad_defaults_for_nargs",
+        "test_multiple_param_decls_not_allowed",
+        "test_multiple_not_allowed",
+        "test_subcommand_help",
+        "test_nested_subcommand_help",
+        "test_when_argument_decorator_is_used_multiple_times_cls_is_preserved",
+        "test_duplicate_names_warning",
+        "test_argument_custom_class_can_override_type_cast_value_and_never_sees_unset"
+      ]
+    },
+    "tests/test_basic.py": {
+      "imported_click_modules": [
+        "click",
+        "click._utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 522,
+          "name": "DateTime",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 559,
+          "name": "custom_version_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1193,
+          "name": "get_help_option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 601,
+          "name": "help_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1330,
+          "name": "make_context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "read",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 421,
+          "name": "version_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 42,
+      "test_functions": [
+        "test_basic_functionality",
+        "test_param_named_help",
+        "test_param_squatting_help_option_name",
+        "test_option_reusing_help_flag",
+        "test_repr",
+        "test_return_values",
+        "test_basic_group",
+        "test_group_commands_dict",
+        "test_group_from_list",
+        "test_string_option",
+        "test_int_option",
+        "test_uuid_option",
+        "test_float_option",
+        "test_boolean_switch",
+        "test_boolean_flag",
+        "test_boolean_conversion",
+        "test_flag_value_dual_options",
+        "test_file_option",
+        "test_file_lazy_mode",
+        "test_path_option",
+        "test_choice_option",
+        "test_choice_argument",
+        "test_choice_argument_enum",
+        "test_choice_argument_custom_type",
+        "test_choice_argument_none",
+        "test_choice_argument_optional_metavar",
+        "test_datetime_argument_optional_metavar",
+        "test_datetime_option_default",
+        "test_datetime_option_custom",
+        "test_required_option",
+        "test_evaluation_order",
+        "test_hidden_option",
+        "test_hidden_command",
+        "test_hidden_group",
+        "test_summary_line",
+        "test_help_invalid_default",
+        "test_version_option_resolves_import_name_to_distribution",
+        "test_version_option_ambiguous_import_name_errors",
+        "test_version_option_unknown_package_errors",
+        "test_custom_version_option",
+        "test_custom_version_option_receives_context",
+        "test_cast_multi_default"
+      ]
+    },
+    "tests/test_chain.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 20,
+          "name": "get_current_context",
+          "source_file": "src/click/globals.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1914,
+          "name": "result_callback",
+          "source_file": "src/click/core.py"
+        }
+      ],
+      "test_count": 9,
+      "test_functions": [
+        "test_basic_chaining",
+        "test_chaining_help",
+        "test_chaining_with_options",
+        "test_no_command_result_callback",
+        "test_chaining_with_arguments",
+        "test_pipeline",
+        "test_args_and_chain",
+        "test_group_arg_behavior",
+        "test_group_chaining"
+      ]
+    },
+    "tests/test_command_decorators.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 5,
+      "test_functions": [
+        "test_command_no_parens",
+        "test_custom_command_no_parens",
+        "test_group_no_parens",
+        "test_params_argument",
+        "test_generate_name"
+      ]
+    },
+    "tests/test_commands.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 534,
+          "name": "__init__",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1803,
+          "name": "add_command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 265,
+          "name": "add_option",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 499,
+          "name": "callback",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 823,
+          "name": "exit",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 215,
+          "name": "fail",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1259,
+          "name": "format_help",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 913,
+          "name": "forward",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1178,
+          "name": "get_help_option_names",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1094,
+          "name": "get_usage",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 147,
+          "name": "iter_params_for_processing",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 298,
+          "name": "parse_args",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 2088,
+          "name": "resolve_command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 29,
+      "test_functions": [
+        "test_other_command_invoke",
+        "test_other_command_forward",
+        "test_forwarded_params_consistency",
+        "test_auto_shorthelp",
+        "test_command_no_args_is_help",
+        "test_default_maps",
+        "test_group_with_args",
+        "test_custom_parser",
+        "test_object_propagation",
+        "test_other_command_invoke_with_defaults",
+        "test_invoked_subcommand",
+        "test_subcommand_metavar_marks_optional",
+        "test_aliased_command_canonical_name",
+        "test_group_add_command_name",
+        "test_iter_params_for_processing",
+        "test_get_help_option_names",
+        "test_help_param_priority",
+        "test_unprocessed_options",
+        "test_deprecated_in_help_messages",
+        "test_deprecated_empty_help_no_leading_space",
+        "test_deprecated_help_text_is_not_translated",
+        "test_deprecated_in_invocation",
+        "test_command_parse_args_collects_option_prefixes",
+        "test_group_parse_args_collects_base_option_prefixes",
+        "test_group_invoke_collects_used_option_prefixes",
+        "test_abort_exceptions_with_disabled_standalone_mode",
+        "test_unknown_command",
+        "test_suggest_possible_commands",
+        "test_callback"
+      ]
+    },
+    "tests/test_compat.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat",
+        "click._textwrap"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 495,
+          "name": "_is_jupyter_kernel_output",
+          "source_file": "src/click/_compat.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 11,
+          "name": "_truncate_visible",
+          "source_file": "src/click/_textwrap.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 215,
+          "name": "isatty",
+          "source_file": "src/click/_winconsole.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 505,
+          "name": "should_strip_ansi",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 100,
+          "name": "start",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 491,
+          "name": "strip_ansi",
+          "source_file": "src/click/_compat.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 536,
+          "name": "term_len",
+          "source_file": "src/click/_compat.py"
+        }
+      ],
+      "test_count": 12,
+      "test_functions": [
+        "test_is_jupyter_kernel_output",
+        "test_should_strip_ansi",
+        "test_strip_ansi_removes_full_sequence",
+        "test_strip_ansi_is_superset_of_legacy",
+        "test_strip_ansi_mixed_content",
+        "test_strip_ansi_stops_at_final_byte",
+        "test_strip_ansi_leaves_plain_text",
+        "test_strip_ansi_leaves_incomplete_sequences",
+        "test_strip_ansi_is_idempotent",
+        "test_term_len",
+        "test_ansi_re_matches_whole_sequence",
+        "test_truncate_visible"
+      ]
+    },
+    "tests/test_context.py": {
+      "imported_click_modules": [
+        "click",
+        "click.core",
+        "click.decorators"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 317,
+          "name": "CliRunner",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2209,
+          "name": "Parameter",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 174,
+          "name": "ParameterSource",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 534,
+          "name": "__init__",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 681,
+          "name": "call_on_close",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 499,
+          "name": "callback",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 823,
+          "name": "exit",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 20,
+          "name": "get_current_context",
+          "source_file": "src/click/globals.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 941,
+          "name": "get_parameter_source",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 601,
+          "name": "help_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1483,
+          "name": "main",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "make_pass_decorator",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 611,
+          "name": "meta",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 100,
+          "name": "pass_meta_key",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 39,
+          "name": "pass_obj",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3683,
+          "name": "process_value",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 573,
+          "name": "scope",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 652,
+          "name": "with_resource",
+          "source_file": "src/click/core.py"
+        }
+      ],
+      "test_count": 25,
+      "test_functions": [
+        "test_ensure_context_objects",
+        "test_get_context_objects",
+        "test_get_context_objects_no_ensuring",
+        "test_get_context_objects_missing",
+        "test_multi_enter",
+        "test_global_context_object",
+        "test_context_meta",
+        "test_make_pass_meta_decorator",
+        "test_make_pass_meta_decorator_doc",
+        "test_hiding_of_unset_sentinel_in_callbacks",
+        "test_context_pushing",
+        "test_pass_obj",
+        "test_close_before_pop",
+        "test_close_before_exit",
+        "test_multiple_eager_callbacks",
+        "test_no_state_leaks",
+        "test_with_resource",
+        "test_with_resource_exception",
+        "test_with_resource_nested_exception",
+        "test_make_pass_decorator_args",
+        "test_propagate_show_default_setting",
+        "test_exit_not_standalone",
+        "test_parameter_source",
+        "test_propagate_opt_prefixes",
+        "test_callback"
+      ]
+    },
+    "tests/test_custom_classes.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 110,
+          "name": "HelpFormatter",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1234,
+          "name": "get_help",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1330,
+          "name": "make_context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "name": "style",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 204,
+          "name": "write_heading",
+          "source_file": "src/click/formatting.py"
+        }
+      ],
+      "test_count": 6,
+      "test_functions": [
+        "test_command_context_class",
+        "test_context_invoke_type",
+        "test_context_formatter_class",
+        "test_group_command_class",
+        "test_group_group_class",
+        "test_group_group_class_self"
+      ]
+    },
+    "tests/test_defaults.py": {
+      "imported_click_modules": [
+        "click",
+        "click._utils",
+        "click.core"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 174,
+          "name": "ParameterSource",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 20,
+          "name": "get_current_context",
+          "source_file": "src/click/globals.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 941,
+          "name": "get_parameter_source",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 789,
+          "name": "lookup_default",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 427,
+          "name": "source",
+          "source_file": "src/click/shell_completion.py"
+        }
+      ],
+      "test_count": 17,
+      "test_functions": [
+        "test_basic_defaults",
+        "test_multiple_defaults",
+        "test_nargs_plus_multiple",
+        "test_multiple_flag_default",
+        "test_flag_default_map",
+        "test_shared_param_prefers_first_default",
+        "test_lookup_default_returns_hides_sentinel",
+        "test_lookup_default_callable_in_default_map",
+        "test_default_map_source",
+        "test_parameter_source_during_paramtype_convert",
+        "test_parameter_source_during_eager_callback",
+        "test_flask_debug_env_not_stomped_by_default_flag",
+        "test_parameter_source_on_parse_result_bypass",
+        "test_lookup_default_override_respected",
+        "test_default_map_with_callable_flag_value",
+        "test_default_map_nargs",
+        "test_unset_in_default_map"
+      ]
+    },
+    "tests/test_deprecations.py": {
+      "imported_click_modules": [
+        "click",
+        "click.core",
+        "click.parser",
+        "click.shell_completion",
+        "click.utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 185,
+          "name": "_Argument",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1664,
+          "name": "_BaseCommand",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 199,
+          "name": "_KeepOpenFile",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 103,
+          "name": "_LazyFile",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2134,
+          "name": "_MultiCommand",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 127,
+          "name": "_Option",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 224,
+          "name": "_OptionParser",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 521,
+          "name": "_PacifyFlushWrapper",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 216,
+          "name": "_ParsingState",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 337,
+          "name": "_get_binary_stream",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 354,
+          "name": "_get_text_stream",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 62,
+          "name": "_make_default_short_help",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 120,
+          "name": "_normalize_opt",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 36,
+          "name": "_safecall",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 111,
+          "name": "_split_opt",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 741,
+          "name": "isolated_filesystem",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 521,
+          "name": "protected_args",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 598,
+          "name": "split_arg_string",
+          "source_file": "src/click/shell_completion.py"
+        }
+      ],
+      "test_count": 4,
+      "test_functions": [
+        "test_attr_deprecated",
+        "test_unknown_attribute_raises",
+        "test_context_protected_args_deprecated",
+        "test_isolated_filesystem_deprecated"
+      ]
+    },
+    "tests/test_exceptions/test_FileError.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "FileError",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 356,
+          "name": "format_message",
+          "source_file": "src/click/exceptions.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_file_error_surrogates"
+      ]
+    },
+    "tests/test_formatting.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 110,
+          "name": "HelpFormatter",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2209,
+          "name": "Parameter",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 601,
+          "name": "help_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 491,
+          "name": "strip_ansi",
+          "source_file": "src/click/_compat.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 31,
+          "name": "wrap_text",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 213,
+          "name": "write_text",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 158,
+          "name": "write_usage",
+          "source_file": "src/click/formatting.py"
+        }
+      ],
+      "test_count": 23,
+      "test_functions": [
+        "test_basic_functionality",
+        "test_wrapping_long_options_strings",
+        "test_wrapping_long_command_name",
+        "test_formatting_empty_help_lines",
+        "test_formatting_usage_error",
+        "test_formatting_usage_error_metavar_missing_arg",
+        "test_formatting_usage_error_metavar_bad_arg",
+        "test_formatting_usage_error_nested",
+        "test_formatting_usage_error_no_help",
+        "test_formatting_usage_custom_help",
+        "test_formatting_usage_error_help_hint",
+        "test_formatting_custom_type_metavar",
+        "test_truncating_docstring",
+        "test_truncating_docstring_no_help",
+        "test_removing_multiline_marker",
+        "test_global_show_default",
+        "test_formatting_with_options_metavar_empty",
+        "test_help_formatter_write_text",
+        "test_wrap_text_visible_width",
+        "test_write_usage_styled_prefix_keeps_options_on_one_line",
+        "test_help_formatter_write_usage",
+        "test_help_formatter_write_usage_without_args_styled_prefix",
+        "test_command_write_usage_no_args"
+      ]
+    },
+    "tests/test_imports.py": {
+      "imported_click_modules": [
+        "click._compat"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 318,
+          "name": "update",
+          "source_file": "src/click/_termui_impl.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_light_imports"
+      ]
+    },
+    "tests/test_info_dict.py": {
+      "imported_click_modules": [
+        "click.types"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 522,
+          "name": "DateTime",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 776,
+          "name": "FloatRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 264,
+          "name": "FuncParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 744,
+          "name": "IntRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1258,
+          "name": "Tuple",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1275,
+          "name": "to_info_dict",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 8,
+      "test_functions": [
+        "test_parameter",
+        "test_command",
+        "test_context",
+        "test_paramtype_no_name",
+        "test_param_to_info_dict_help",
+        "test_param_to_info_dict_deprecated_help",
+        "test_argument_to_info_dict_nargs",
+        "test_command_to_info_dict_multiple_arguments"
+      ]
+    },
+    "tests/test_normalization.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_option_normalization",
+        "test_choice_normalization",
+        "test_command_normalization"
+      ]
+    },
+    "tests/test_options.py": {
+      "imported_click_modules": [
+        "click",
+        "click._utils",
+        "click.testing"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 317,
+          "name": "CliRunner",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 744,
+          "name": "IntRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 159,
+          "name": "MissingParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1258,
+          "name": "Tuple",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3222,
+          "name": "get_default",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3423,
+          "name": "get_help_extra",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3782,
+          "name": "get_help_record",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3367,
+          "name": "get_help_spec",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 941,
+          "name": "get_parameter_source",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 601,
+          "name": "help_option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3061,
+          "name": "is_bool_flag",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1483,
+          "name": "main",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3683,
+          "name": "process_value",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 780,
+          "name": "secho",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 427,
+          "name": "source",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 2566,
+          "name": "type_cast_value",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 106,
+      "test_functions": [
+        "test_prefixes",
+        "test_invalid_option",
+        "test_deprecated_usage",
+        "test_deprecated_empty_help_no_leading_space",
+        "test_help_spec",
+        "test_deprecated_warning",
+        "test_deprecated_required",
+        "test_deprecated_prompt",
+        "test_invalid_nargs",
+        "test_nargs_tup_composite_mult",
+        "test_counting",
+        "test_unknown_options",
+        "test_suggest_possible_options",
+        "test_multiple_required",
+        "test_good_defaults_for_multiple",
+        "test_bad_defaults_for_multiple",
+        "test_empty_envvar",
+        "test_multiple_envvar",
+        "test_envvar_container_type",
+        "test_boolean_flag_envvar",
+        "test_boolean_envvar_bad_values",
+        "test_multiple_default_help",
+        "test_show_default_default_map",
+        "test_show_default_container_defaults",
+        "test_multiple_default_type",
+        "test_multiple_default_composite_type",
+        "test_type_from_default_container",
+        "test_parse_multiple_default_composite_type",
+        "test_dynamic_default_help_unset",
+        "test_dynamic_default_help_text",
+        "test_dynamic_default_help_special_method",
+        "test_intrange_default_help_text",
+        "test_count_default_type_help",
+        "test_file_type_help_default",
+        "test_toupper_envvar_prefix",
+        "test_nargs_envvar",
+        "test_show_envvar",
+        "test_show_envvar_auto_prefix",
+        "test_show_envvar_auto_prefix_dash_in_command",
+        "test_show_envvar_empty",
+        "test_custom_validation",
+        "test_callback_validates_prompt",
+        "test_winstyle_options",
+        "test_legacy_options",
+        "test_required_option",
+        "test_missing_required_flag",
+        "test_missing_choice",
+        "test_missing_envvar",
+        "test_missing_envvar_sequence",
+        "test_case_insensitive_choice",
+        "test_case_insensitive_choice_returned_exactly",
+        "test_option_help_preserve_paragraphs",
+        "test_argument_custom_class",
+        "test_option_custom_class",
+        "test_option_custom_class_can_override_type_cast_value_and_never_sees_unset",
+        "test_option_custom_class_reusable",
+        "test_help_option_custom_names_and_class",
+        "test_bool_flag_with_type",
+        "test_aliases_for_flags",
+        "test_option_names",
+        "test_flag_duplicate_names",
+        "test_show_default_boolean_flag_name",
+        "test_show_true_default_boolean_flag_value",
+        "test_hide_false_default_boolean_flag_value",
+        "test_show_default_string",
+        "test_string_show_default_shows_custom_string_in_prompt",
+        "test_show_default_with_empty_string",
+        "test_do_not_show_no_default",
+        "test_do_not_show_default_empty_multiple",
+        "test_show_default_precedence",
+        "test_option_with_optional_value",
+        "test_multiple_option_with_optional_value",
+        "test_type_from_flag_value",
+        "test_flag_value_and_default",
+        "test_invalid_flag_definition",
+        "test_default_dual_option_callback",
+        "test_envvar_string_flag_value",
+        "test_flag_auto_detection",
+        "test_invalid_flag_combinations",
+        "test_non_flag_with_non_negatable_default",
+        "test_choice_usage_rendering",
+        "test_choice_default_rendering",
+        "test_duplicate_names_warning",
+        "test_dual_options_custom_type_sentinel_flag_value",
+        "test_custom_type_flag_value_standalone_option",
+        "test_custom_type_flag_value_dual_options",
+        "test_callable_flag_value_not_instantiated",
+        "test_callable_flag_value_default_map",
+        "test_callable_flag_value_show_default",
+        "test_callable_flag_value_get_default_override",
+        "test_flag_value_not_stringified_for_custom_types",
+        "test_custom_type_container_flag_value",
+        "test_bool_flag_pair_default",
+        "test_bool_flag_group_competition",
+        "test_bool_flag_group_competition_with_envvar",
+        "test_bool_flag_group_competition_with_default_map",
+        "test_bool_flag_group_parameter_source",
+        "test_flag_group_competition_non_boolean",
+        "test_flag_group_unset_vs_none_vs_explicit",
+        "test_flag_group_competition_duplicate_option_name",
+        "test_argument_sharing_param_name_warning",
+        "test_options_sharing_name_no_warning",
+        "test_flag_group_competition_repeated_cmdline",
+        "test_flag_group_competition_four_flags",
+        "test_flag_group_competition_envvar_prefix_and_unset_default_map",
+        "test_flag_value_on_option_with_zero_or_one_args"
+      ]
+    },
+    "tests/test_parser.py": {
+      "imported_click_modules": [
+        "click",
+        "click.parser",
+        "click.shell_completion"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 224,
+          "name": "_OptionParser",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 3800,
+          "name": "add_to_parser",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 598,
+          "name": "split_arg_string",
+          "source_file": "src/click/shell_completion.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_split_arg_string",
+        "test_parser_default_prefixes",
+        "test_parser_collects_prefixes"
+      ]
+    },
+    "tests/test_shell_completion.py": {
+      "imported_click_modules": [
+        "click.core",
+        "click.shell_completion",
+        "click.types"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 67,
+          "name": "CompletionItem",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 479,
+          "name": "FishComplete",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1671,
+          "name": "Group",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 516,
+          "name": "PowerShellComplete",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 277,
+          "name": "ShellComplete",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 560,
+          "name": "add_completion_class",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 602,
+          "name": "clear",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 375,
+          "name": "complete",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 154,
+          "name": "dedent",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "format_completion",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 353,
+          "name": "get_completions",
+          "source_file": "src/click/shell_completion.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 293,
+          "name": "group",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1235,
+          "name": "shell_complete",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 318,
+          "name": "update",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 38,
+      "test_functions": [
+        "test_command",
+        "test_group",
+        "test_nested_group",
+        "test_group_command_same_option",
+        "test_chained",
+        "test_help_option",
+        "test_argument_order",
+        "test_argument_default",
+        "test_type_choice",
+        "test_choice_special_characters",
+        "test_choice_conflicting_prefix",
+        "test_option_count",
+        "test_option_optional",
+        "test_path_types",
+        "test_absolute_path",
+        "test_option_flag",
+        "test_flag_option_with_nargs_option",
+        "test_option_custom",
+        "test_option_multiple",
+        "test_option_nargs",
+        "test_argument_nargs",
+        "test_double_dash",
+        "test_hidden",
+        "test_add_different_name",
+        "test_completion_item_data",
+        "test_full_source",
+        "test_full_source_powershell",
+        "test_full_complete",
+        "test_source_uses_lf_line_endings",
+        "test_zsh_full_complete_with_colons",
+        "test_context_settings",
+        "test_choice_case_sensitive",
+        "test_add_completion_class",
+        "test_add_completion_class_with_name",
+        "test_add_completion_class_decorator",
+        "test_files_closed",
+        "test_fish_format_completion_escapes_help",
+        "test_powershell_format_completion_escapes_help"
+      ]
+    },
+    "tests/test_stream_lifecycle.py": {
+      "imported_click_modules": [
+        "click",
+        "click.testing"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 117,
+          "name": "BytesIOCopy",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 317,
+          "name": "CliRunner",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 138,
+          "name": "StreamMixer",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 156,
+          "name": "_NamedTextIOWrapper",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 74,
+          "name": "__del__",
+          "source_file": "src/click/_compat.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 171,
+          "name": "close",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 207,
+          "name": "mode",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 100,
+          "name": "start",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 42,
+          "name": "wrapper",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 27,
+      "test_functions": [
+        "test_wrapper_close_does_not_close_underlying_buffer",
+        "test_wrapper_del_does_not_close_underlying_buffer",
+        "test_multiple_wrappers_same_buffer",
+        "test_wrapper_preserves_name_and_mode",
+        "test_mixer_buffers_survive_wrapper_gc",
+        "test_getvalue_after_isolation_exit",
+        "test_no_streammixer_del",
+        "test_bytesiocopy_writes_to_both",
+        "test_bytesiocopy_flush_propagates",
+        "test_invoke_with_logger_warning",
+        "test_invoke_with_logger_and_prompt",
+        "test_sequential_invokes_with_logging",
+        "test_invoke_with_stream_handler_on_stderr",
+        "test_logging_with_cli_log_level",
+        "test_invoke_with_thread_pool",
+        "test_invoke_with_threads_writing_to_streams",
+        "test_invoke_with_thread_pool_and_exit",
+        "test_sequential_threaded_invokes",
+        "test_output_isolation_across_invokes",
+        "test_stderr_isolation_across_invokes",
+        "test_mixed_output_order_preserved",
+        "test_exception_does_not_corrupt_next_invoke",
+        "test_sys_streams_restored_after_invoke",
+        "test_sys_streams_restored_after_exception",
+        "test_stress_thread_pool_with_exit",
+        "test_stress_logging_sequential_invocations",
+        "test_stress_gc_between_invocations"
+      ]
+    },
+    "tests/test_termui.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat",
+        "click._termui_impl",
+        "click._utils",
+        "click.exceptions"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 35,
+          "name": "ClickException",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 681,
+          "name": "Editor",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 744,
+          "name": "IntRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 159,
+          "name": "MissingParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 534,
+          "name": "__init__",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 134,
+          "name": "__next__",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 547,
+          "name": "_pipepager",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 171,
+          "name": "close",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "name": "confirm",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 367,
+          "name": "echo_via_pager",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 848,
+          "name": "edit",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 711,
+          "name": "edit_files",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 169,
+          "name": "eta",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 215,
+          "name": "fail",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 204,
+          "name": "format_bar",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 174,
+          "name": "format_eta",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 201,
+          "name": "format_pct",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 195,
+          "name": "format_pos",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 223,
+          "name": "format_progress_line",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 348,
+          "name": "get_pager_file",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 957,
+          "name": "getchar",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 398,
+          "name": "isolation",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 191,
+          "name": "process",
+          "source_file": "src/click/parser.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 443,
+          "name": "progressbar",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "prompt",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "read",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 780,
+          "name": "secho",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "name": "style",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 163,
+          "name": "time_per_iteration",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 318,
+          "name": "update",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 213,
+          "name": "write_text",
+          "source_file": "src/click/formatting.py"
+        }
+      ],
+      "test_count": 65,
+      "test_functions": [
+        "test_progressbar_strip_regression",
+        "test_progressbar_length_hint",
+        "test_progressbar_no_tty",
+        "test_progressbar_hidden_manual",
+        "test_progressbar_lands_on_final_position",
+        "test_progressbar_time_per_iteration",
+        "test_progressbar_eta",
+        "test_progressbar_format_eta",
+        "test_progressbar_format_pos",
+        "test_progressbar_format_bar",
+        "test_progressbar_format_progress_line",
+        "test_progressbar_format_progress_line_with_show_func",
+        "test_progressbar_init_exceptions",
+        "test_progressbar_iter_outside_with_exceptions",
+        "test_progressbar_is_iterator",
+        "test_choices_list_in_prompt",
+        "test_file_prompt_default_format",
+        "test_secho",
+        "test_secho_non_text",
+        "test_progressbar_yields_all_items",
+        "test_progressbar_update",
+        "test_progressbar_item_show_func",
+        "test_progressbar_update_with_item_show_func",
+        "test_progress_bar_update_min_steps",
+        "test_getchar_windows",
+        "test_getchar_special_key_windows",
+        "test_getchar_windows_exceptions",
+        "test_fast_edit",
+        "test_edit",
+        "test_edit_pathlib",
+        "test_editor_path_normalization",
+        "test_editor_windows_path_normalization",
+        "test_editor_env_passed_through",
+        "test_editor_failure_exception",
+        "test_editor_nonexistent_exception",
+        "test_pager_shlex_split",
+        "test_get_pager_file_with_real_pager_binary_stream",
+        "test_echo_via_pager_real_pager_handles_ansi",
+        "test_pipepager_less_detection_matches_stem",
+        "test_pipepager_less_detection_case_insensitive_on_windows",
+        "test_pipepager_less_raw_mode_detection",
+        "test_echo_via_pager_streams_each_write",
+        "test_get_pager_file_pager_missing_binary_falls_back",
+        "test_get_pager_file_pager_unset_falls_back_when_no_default",
+        "test_get_pager_file_missing_pager_keeps_borrowed_stream_open",
+        "test_echo_via_pager_tty_pager_missing",
+        "test_get_pager_file_nullpager_wraps_textio_stream",
+        "test_get_pager_file_nullpager_keeps_stringio_stream",
+        "test_get_pager_file_flushes_stream_on_exception",
+        "test_get_pager_file_close_does_not_close_borrowed_stream",
+        "test_tempfile_pager_accepts_text",
+        "test_tempfile_pager_handles_ansi",
+        "test_tempfile_pager_passes_pager_params",
+        "test_tempfile_pager_closes_file_before_unlink",
+        "test_editor_unclosed_quote",
+        "test_prompt_required_with_required",
+        "test_prompt_required_false",
+        "test_confirmation_prompt",
+        "test_prompt_and_confirm_ansi_respects_color",
+        "test_false_show_default_cause_no_default_display_in_prompt",
+        "test_string_show_default_in_prompt",
+        "test_flag_value_prompt",
+        "test_hide_input_error_message",
+        "test_hide_input_confirmation_prompt_mismatch_unaffected",
+        "test_hide_input_value_never_leaks_when_err_true"
+      ]
+    },
+    "tests/test_testing.py": {
+      "imported_click_modules": [
+        "click",
+        "click.exceptions",
+        "click.testing",
+        "click.utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 317,
+          "name": "CliRunner",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 35,
+          "name": "ClickException",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 534,
+          "name": "__init__",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 337,
+          "name": "_get_binary_stream",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 367,
+          "name": "echo_via_pager",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 823,
+          "name": "exit",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 192,
+          "name": "fileno",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 537,
+          "name": "flush",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 957,
+          "name": "getchar",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 741,
+          "name": "isolated_filesystem",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 398,
+          "name": "isolation",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 207,
+          "name": "mode",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 28,
+          "name": "pass_context",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 993,
+          "name": "pause",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "read",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 780,
+          "name": "secho",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 100,
+          "name": "start",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "name": "style",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 42,
+      "test_functions": [
+        "test_runner",
+        "test_echo_stdin_stream",
+        "test_echo_stdin_prompts",
+        "test_runner_with_stream",
+        "test_prompts",
+        "test_getchar",
+        "test_catch_exceptions",
+        "test_catch_exceptions_cli_runner",
+        "test_with_color",
+        "test_with_color_errors",
+        "test_with_color_but_pause_not_blocking",
+        "test_with_echo_via_pager",
+        "test_exit_code_and_output_from_sys_exit",
+        "test_env",
+        "test_stderr",
+        "test_args",
+        "test_setting_prog_name_in_extra",
+        "test_command_standalone_mode_returns_value",
+        "test_file_stdin_attrs",
+        "test_isolated_runner",
+        "test_isolated_runner_custom_tempdir",
+        "test_tempdir_replacement_pattern",
+        "test_tempdir_isolation_is_thread_safe",
+        "test_isolation_stderr_errors",
+        "test_isolation_flushes_unflushed_stderr",
+        "test_pdb_uses_real_streams",
+        "test_pdb_explicit_streams_honored",
+        "test_pdb_init_restored_after_invoke",
+        "test_capture_invalid_mode",
+        "test_capture_fd_windows_error",
+        "test_capture_fd_os_write",
+        "test_capture_fd_stale_reference",
+        "test_capture_fd_logging_handler",
+        "test_capture_fd_faulthandler",
+        "test_capture_sys_fileno_raises",
+        "test_capture_fd_stderr_separation",
+        "test_capture_fd_nesting",
+        "test_capture_pytest_matrix",
+        "test_python_input",
+        "test_prompt",
+        "test_hidden_prompt",
+        "test_multiple_prompts"
+      ]
+    },
+    "tests/test_types/test_Choice.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 342,
+          "name": "Choice",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 478,
+          "name": "get_invalid_choice_message",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_choice_get_invalid_choice_message"
+      ]
+    },
+    "tests/test_types/test_File.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 915,
+          "name": "File",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_file_surrogates"
+      ]
+    },
+    "tests/test_types/test_FloatRange.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 776,
+          "name": "FloatRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_range",
+        "test_range_fail",
+        "test_float_range_no_clamp_open"
+      ]
+    },
+    "tests/test_types/test_FuncParamType.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 264,
+          "name": "FuncParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_func_param_type_uses_value_error_message"
+      ]
+    },
+    "tests/test_types/test_IntRange.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 744,
+          "name": "IntRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 2,
+      "test_functions": [
+        "test_range",
+        "test_range_fail"
+      ]
+    },
+    "tests/test_types/test_ParamType.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 2,
+      "test_functions": [
+        "test_param_type_input_parameter_defaults_at_runtime",
+        "test_param_type_subclass_omitting_input_parameter"
+      ]
+    },
+    "tests/test_types/test_Path.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 3698,
+          "name": "Argument",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 213,
+          "name": "Context",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 171,
+          "name": "close",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 213,
+          "name": "write_text",
+          "source_file": "src/click/formatting.py"
+        }
+      ],
+      "test_count": 6,
+      "test_functions": [
+        "test_path_dash_no_byteswarning",
+        "test_path_resolve_symlink",
+        "test_path_surrogates",
+        "test_invalid_path_with_esc_sequence",
+        "test_path_type",
+        "test_path_converted_type_parameter_at_runtime"
+      ]
+    },
+    "tests/test_types/test_convert_type.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 114,
+          "name": "BadParameter",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 264,
+          "name": "FuncParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 1258,
+          "name": "Tuple",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1289,
+          "name": "convert",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1356,
+          "name": "convert_type",
+          "source_file": "src/click/types.py"
+        }
+      ],
+      "test_count": 5,
+      "test_functions": [
+        "test_convert_type_from_container_default",
+        "test_explicit_container_type_splits_string",
+        "test_type_inferred_from_default",
+        "test_type_inferred_from_nested_sequence_default",
+        "test_explicit_dict_type_rejects_string"
+      ]
+    },
+    "tests/test_utils/test_KeepOpenFile.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 199,
+          "name": "_KeepOpenFile",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_iter_keepopenfile"
+      ]
+    },
+    "tests/test_utils/test_LazyFile.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 103,
+          "name": "_LazyFile",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_iter_lazyfile"
+      ]
+    },
+    "tests/test_utils/test__detect_program_name.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 550,
+          "name": "_detect_program_name",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1483,
+          "name": "main",
+          "source_file": "src/click/core.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_detect_program_name"
+      ]
+    },
+    "tests/test_utils/test__expand_args.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 605,
+          "name": "_expand_args",
+          "source_file": "src/click/utils.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_expand_args"
+      ]
+    },
+    "tests/test_utils/test_confirm.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 960,
+          "name": "Command",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "name": "confirm",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_prompts",
+        "test_confirm_repeat",
+        "test_no"
+      ]
+    },
+    "tests/test_utils/test_echo.py": {
+      "imported_click_modules": [
+        "click._compat",
+        "click._termui_impl",
+        "click.utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "name": "confirm",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 297,
+          "name": "getvalue",
+          "source_file": "src/click/formatting.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 215,
+          "name": "isatty",
+          "source_file": "src/click/_winconsole.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 398,
+          "name": "isolation",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 993,
+          "name": "pause",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "prompt",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 295,
+          "name": "stdout",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "name": "style",
+          "source_file": "src/click/termui.py"
+        }
+      ],
+      "test_count": 6,
+      "test_functions": [
+        "test_echo",
+        "test_echo_custom_file",
+        "test_echo_no_streams",
+        "test_echo_with_capsys",
+        "test_echo_color_flag",
+        "test_echo_writing_to_standard_error"
+      ]
+    },
+    "tests/test_utils/test_echo_via_pager.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 383,
+          "name": "_PagerWriter",
+          "source_file": "src/click/_termui_impl.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 367,
+          "name": "echo_via_pager",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 302,
+          "name": "stderr",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 133,
+          "name": "write",
+          "source_file": "src/click/testing.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_echo_via_pager",
+        "test_echo_via_pager_yields_before_exception",
+        "test_stress_echo_via_pager_exception_cleanup"
+      ]
+    },
+    "tests/test_utils/test_format_filename.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 430,
+          "name": "format_filename",
+          "source_file": "src/click/utils.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_filename_formatting"
+      ]
+    },
+    "tests/test_utils/test_make_default_short_help.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "FunctionDef",
+          "line": 62,
+          "name": "_make_default_short_help",
+          "source_file": "src/click/utils.py"
+        }
+      ],
+      "test_count": 1,
+      "test_functions": [
+        "test_make_default_short_help"
+      ]
+    },
+    "tests/test_utils/test_open_file.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 1059,
+          "name": "Path",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 324,
+          "name": "argument",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 171,
+          "name": "close",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 153,
+          "name": "open",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 381,
+          "name": "open_file",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 283,
+          "name": "output",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 51,
+          "name": "read",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 213,
+          "name": "write_text",
+          "source_file": "src/click/formatting.py"
+        }
+      ],
+      "test_count": 8,
+      "test_functions": [
+        "test_open_file",
+        "test_open_file_pathlib_dash",
+        "test_open_file_ignore_errors_stdin",
+        "test_open_file_respects_ignore",
+        "test_open_file_ignore_invalid_utf8",
+        "test_open_file_ignore_no_encoding",
+        "test_open_file_atomic_permissions_existing_file",
+        "test_open_file_atomic_permissions_new_file"
+      ]
+    },
+    "tests/test_utils/test_prompt.py": {
+      "imported_click_modules": [
+        "click",
+        "click._compat"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 362,
+          "name": "Abort",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 744,
+          "name": "IntRange",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 65,
+          "name": "ParamType",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "command",
+          "source_file": "src/click/decorators.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 289,
+          "name": "confirm",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 240,
+          "name": "echo",
+          "source_file": "src/click/utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 595,
+          "name": "invoke",
+          "source_file": "src/click/testing.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 168,
+          "name": "prompt",
+          "source_file": "src/click/termui.py"
+        }
+      ],
+      "test_count": 6,
+      "test_functions": [
+        "test_prompt_cast_default",
+        "test_prompt_default_round_trips_through_type",
+        "test_prompt_default_validated_by_type",
+        "test_prompts_abort",
+        "test_full_prompt_passed_to_readline",
+        "test_prompts_eof"
+      ]
+    },
+    "tests/test_utils/test_sentinel.py": {
+      "imported_click_modules": [
+        "click",
+        "click._utils"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 2891,
+          "name": "Option",
+          "source_file": "src/click/core.py"
+        },
+        {
+          "kind": "ClassDef",
+          "line": 7,
+          "name": "Sentinel",
+          "source_file": "src/click/_utils.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 1282,
+          "name": "name",
+          "source_file": "src/click/types.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 352,
+          "name": "option",
+          "source_file": "src/click/decorators.py"
+        }
+      ],
+      "test_count": 3,
+      "test_functions": [
+        "test_unset_sentinel",
+        "test_sentinel_duplication_preserves_identity",
+        "test_parameter_duplication"
+      ]
+    },
+    "tests/test_utils/test_style.py": {
+      "imported_click_modules": [
+        "click"
+      ],
+      "link_method": "AST imports and identifier references",
+      "matched_source_symbols": [
+        {
+          "kind": "ClassDef",
+          "line": 35,
+          "name": "ClickException",
+          "source_file": "src/click/exceptions.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 641,
+          "name": "style",
+          "source_file": "src/click/termui.py"
+        },
+        {
+          "kind": "FunctionDef",
+          "line": 768,
+          "name": "unstyle",
+          "source_file": "src/click/termui.py"
+        }
+      ],
+      "test_count": 4,
+      "test_functions": [
+        "test_styling",
+        "test_styling_invalid_color",
+        "test_unstyle_exception_message",
+        "test_unstyle_other_ansi"
+      ]
+    }
+  },
+  "repository": "click",
+  "source_symbol_count": 410,
+  "test_file_count": 43
+}

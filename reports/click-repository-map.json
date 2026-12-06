@@ -1,0 +1,3770 @@
+{
+  "repository": "pallets/click",
+  "release": "8.5.1",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "source_module_count": 17,
+  "source_symbol_count": 233,
+  "test_file_count": 43,
+  "test_function_count": 573,
+  "modules": {
+    "__init__.py": {
+      "symbol_count": 1,
+      "symbols": [
+        {
+          "name": "__getattr__",
+          "kind": "FunctionDef",
+          "line": 76
+        }
+      ]
+    },
+    "_compat.py": {
+      "symbol_count": 30,
+      "symbols": [
+        {
+          "name": "_make_text_stream",
+          "kind": "FunctionDef",
+          "line": 22
+        },
+        {
+          "name": "is_ascii_encoding",
+          "kind": "FunctionDef",
+          "line": 43
+        },
+        {
+          "name": "get_best_encoding",
+          "kind": "FunctionDef",
+          "line": 51
+        },
+        {
+          "name": "_NonClosingTextIOWrapper",
+          "kind": "ClassDef",
+          "line": 59
+        },
+        {
+          "name": "_FixupStream",
+          "kind": "ClassDef",
+          "line": 85
+        },
+        {
+          "name": "_is_binary_reader",
+          "kind": "FunctionDef",
+          "line": 154
+        },
+        {
+          "name": "_is_binary_writer",
+          "kind": "FunctionDef",
+          "line": 163
+        },
+        {
+          "name": "_find_binary_reader",
+          "kind": "FunctionDef",
+          "line": 176
+        },
+        {
+          "name": "_find_binary_writer",
+          "kind": "FunctionDef",
+          "line": 194
+        },
+        {
+          "name": "_stream_is_misconfigured",
+          "kind": "FunctionDef",
+          "line": 212
+        },
+        {
+          "name": "_is_compat_stream_attr",
+          "kind": "FunctionDef",
+          "line": 221
+        },
+        {
+          "name": "_is_compatible_text_stream",
+          "kind": "FunctionDef",
+          "line": 230
+        },
+        {
+          "name": "_force_correct_text_stream",
+          "kind": "FunctionDef",
+          "line": 241
+        },
+        {
+          "name": "_force_correct_text_reader",
+          "kind": "FunctionDef",
+          "line": 287
+        },
+        {
+          "name": "_force_correct_text_writer",
+          "kind": "FunctionDef",
+          "line": 303
+        },
+        {
+          "name": "get_binary_stdin",
+          "kind": "FunctionDef",
+          "line": 319
+        },
+        {
+          "name": "get_binary_stdout",
+          "kind": "FunctionDef",
+          "line": 326
+        },
+        {
+          "name": "get_binary_stderr",
+          "kind": "FunctionDef",
+          "line": 333
+        },
+        {
+          "name": "get_text_stdin",
+          "kind": "FunctionDef",
+          "line": 340
+        },
+        {
+          "name": "get_text_stdout",
+          "kind": "FunctionDef",
+          "line": 347
+        },
+        {
+          "name": "get_text_stderr",
+          "kind": "FunctionDef",
+          "line": 354
+        },
+        {
+          "name": "_wrap_io_open",
+          "kind": "FunctionDef",
+          "line": 361
+        },
+        {
+          "name": "open_stream",
+          "kind": "FunctionDef",
+          "line": 374
+        },
+        {
+          "name": "_AtomicFile",
+          "kind": "ClassDef",
+          "line": 455
+        },
+        {
+          "name": "strip_ansi",
+          "kind": "FunctionDef",
+          "line": 491
+        },
+        {
+          "name": "_is_jupyter_kernel_output",
+          "kind": "FunctionDef",
+          "line": 495
+        },
+        {
+          "name": "should_strip_ansi",
+          "kind": "FunctionDef",
+          "line": 502
+        },
+        {
+          "name": "term_len",
+          "kind": "FunctionDef",
+          "line": 536
+        },
+        {
+          "name": "isatty",
+          "kind": "FunctionDef",
+          "line": 540
+        },
+        {
+          "name": "_make_cached_stream_func",
+          "kind": "FunctionDef",
+          "line": 547
+        }
+      ]
+    },
+    "_termui_impl.py": {
+      "symbol_count": 12,
+      "symbols": [
+        {
+          "name": "ProgressBar",
+          "kind": "ClassDef",
+          "line": 43
+        },
+        {
+          "name": "_PagerWriter",
+          "kind": "ClassDef",
+          "line": 383
+        },
+        {
+          "name": "_resolve_pager_command",
+          "kind": "FunctionDef",
+          "line": 423
+        },
+        {
+          "name": "_pager_contextmanager",
+          "kind": "FunctionDef",
+          "line": 449
+        },
+        {
+          "name": "get_pager_file",
+          "kind": "FunctionDef",
+          "line": 495
+        },
+        {
+          "name": "_less_uses_raw_mode",
+          "kind": "FunctionDef",
+          "line": 518
+        },
+        {
+          "name": "_pipepager",
+          "kind": "FunctionDef",
+          "line": 547
+        },
+        {
+          "name": "_tempfilepager",
+          "kind": "FunctionDef",
+          "line": 634
+        },
+        {
+          "name": "_nullpager",
+          "kind": "FunctionDef",
+          "line": 669
+        },
+        {
+          "name": "Editor",
+          "kind": "ClassDef",
+          "line": 681
+        },
+        {
+          "name": "open_url",
+          "kind": "FunctionDef",
+          "line": 797
+        },
+        {
+          "name": "_translate_ch_to_exc",
+          "kind": "FunctionDef",
+          "line": 867
+        }
+      ]
+    },
+    "_textwrap.py": {
+      "symbol_count": 2,
+      "symbols": [
+        {
+          "name": "_truncate_visible",
+          "kind": "FunctionDef",
+          "line": 11
+        },
+        {
+          "name": "TextWrapper",
+          "kind": "ClassDef",
+          "line": 38
+        }
+      ]
+    },
+    "_utils.py": {
+      "symbol_count": 1,
+      "symbols": [
+        {
+          "name": "Sentinel",
+          "kind": "ClassDef",
+          "line": 7
+        }
+      ]
+    },
+    "_winconsole.py": {
+      "symbol_count": 9,
+      "symbols": [
+        {
+          "name": "_WindowsConsoleRawIOBase",
+          "kind": "ClassDef",
+          "line": 114
+        },
+        {
+          "name": "_WindowsConsoleReader",
+          "kind": "ClassDef",
+          "line": 123
+        },
+        {
+          "name": "_WindowsConsoleWriter",
+          "kind": "ClassDef",
+          "line": 158
+        },
+        {
+          "name": "ConsoleStream",
+          "kind": "ClassDef",
+          "line": 190
+        },
+        {
+          "name": "_get_text_stdin",
+          "kind": "FunctionDef",
+          "line": 222
+        },
+        {
+          "name": "_get_text_stdout",
+          "kind": "FunctionDef",
+          "line": 232
+        },
+        {
+          "name": "_get_text_stderr",
+          "kind": "FunctionDef",
+          "line": 242
+        },
+        {
+          "name": "_is_console",
+          "kind": "FunctionDef",
+          "line": 259
+        },
+        {
+          "name": "_get_windows_console_stream",
+          "kind": "FunctionDef",
+          "line": 272
+        }
+      ]
+    },
+    "core.py": {
+      "symbol_count": 21,
+      "symbols": [
+        {
+          "name": "_complete_visible_commands",
+          "kind": "FunctionDef",
+          "line": 63
+        },
+        {
+          "name": "_check_nested_chain",
+          "kind": "FunctionDef",
+          "line": 82
+        },
+        {
+          "name": "_echo_aborted",
+          "kind": "FunctionDef",
+          "line": 102
+        },
+        {
+          "name": "_format_deprecated_label",
+          "kind": "FunctionDef",
+          "line": 107
+        },
+        {
+          "name": "_format_deprecated_suffix",
+          "kind": "FunctionDef",
+          "line": 115
+        },
+        {
+          "name": "batch",
+          "kind": "FunctionDef",
+          "line": 124
+        },
+        {
+          "name": "augment_usage_errors",
+          "kind": "FunctionDef",
+          "line": 129
+        },
+        {
+          "name": "iter_params_for_processing",
+          "kind": "FunctionDef",
+          "line": 147
+        },
+        {
+          "name": "ParameterSource",
+          "kind": "ClassDef",
+          "line": 174
+        },
+        {
+          "name": "Context",
+          "kind": "ClassDef",
+          "line": 213
+        },
+        {
+          "name": "Command",
+          "kind": "ClassDef",
+          "line": 960
+        },
+        {
+          "name": "_FakeSubclassCheck",
+          "kind": "ClassDef",
+          "line": 1656
+        },
+        {
+          "name": "_BaseCommand",
+          "kind": "ClassDef",
+          "line": 1664
+        },
+        {
+          "name": "Group",
+          "kind": "ClassDef",
+          "line": 1671
+        },
+        {
+          "name": "_MultiCommand",
+          "kind": "ClassDef",
+          "line": 2134
+        },
+        {
+          "name": "CommandCollection",
+          "kind": "ClassDef",
+          "line": 2141
+        },
+        {
+          "name": "_check_iter",
+          "kind": "FunctionDef",
+          "line": 2199
+        },
+        {
+          "name": "Parameter",
+          "kind": "ClassDef",
+          "line": 2209
+        },
+        {
+          "name": "Option",
+          "kind": "ClassDef",
+          "line": 2891
+        },
+        {
+          "name": "Argument",
+          "kind": "ClassDef",
+          "line": 3698
+        },
+        {
+          "name": "__getattr__",
+          "kind": "FunctionDef",
+          "line": 3804
+        }
+      ]
+    },
+    "decorators.py": {
+      "symbol_count": 22,
+      "symbols": [
+        {
+          "name": "pass_context",
+          "kind": "FunctionDef",
+          "line": 28
+        },
+        {
+          "name": "pass_obj",
+          "kind": "FunctionDef",
+          "line": 39
+        },
+        {
+          "name": "make_pass_decorator",
+          "kind": "FunctionDef",
+          "line": 51
+        },
+        {
+          "name": "pass_meta_key",
+          "kind": "FunctionDef",
+          "line": 100
+        },
+        {
+          "name": "command",
+          "kind": "FunctionDef",
+          "line": 138
+        },
+        {
+          "name": "command",
+          "kind": "FunctionDef",
+          "line": 144
+        },
+        {
+          "name": "command",
+          "kind": "FunctionDef",
+          "line": 153
+        },
+        {
+          "name": "command",
+          "kind": "FunctionDef",
+          "line": 163
+        },
+        {
+          "name": "command",
+          "kind": "FunctionDef",
+          "line": 168
+        },
+        {
+          "name": "group",
+          "kind": "FunctionDef",
+          "line": 263
+        },
+        {
+          "name": "group",
+          "kind": "FunctionDef",
+          "line": 269
+        },
+        {
+          "name": "group",
+          "kind": "FunctionDef",
+          "line": 278
+        },
+        {
+          "name": "group",
+          "kind": "FunctionDef",
+          "line": 288
+        },
+        {
+          "name": "group",
+          "kind": "FunctionDef",
+          "line": 293
+        },
+        {
+          "name": "_param_memo",
+          "kind": "FunctionDef",
+          "line": 314
+        },
+        {
+          "name": "argument",
+          "kind": "FunctionDef",
+          "line": 324
+        },
+        {
+          "name": "option",
+          "kind": "FunctionDef",
+          "line": 352
+        },
+        {
+          "name": "confirmation_option",
+          "kind": "FunctionDef",
+          "line": 380
+        },
+        {
+          "name": "password_option",
+          "kind": "FunctionDef",
+          "line": 404
+        },
+        {
+          "name": "version_option",
+          "kind": "FunctionDef",
+          "line": 421
+        },
+        {
+          "name": "custom_version_option",
+          "kind": "FunctionDef",
+          "line": 559
+        },
+        {
+          "name": "help_option",
+          "kind": "FunctionDef",
+          "line": 601
+        }
+      ]
+    },
+    "exceptions.py": {
+      "symbol_count": 14,
+      "symbols": [
+        {
+          "name": "_join_param_hints",
+          "kind": "FunctionDef",
+          "line": 19
+        },
+        {
+          "name": "_format_possibilities",
+          "kind": "FunctionDef",
+          "line": 26
+        },
+        {
+          "name": "ClickException",
+          "kind": "ClassDef",
+          "line": 35
+        },
+        {
+          "name": "UsageError",
+          "kind": "ClassDef",
+          "line": 68
+        },
+        {
+          "name": "BadParameter",
+          "kind": "ClassDef",
+          "line": 114
+        },
+        {
+          "name": "MissingParameter",
+          "kind": "ClassDef",
+          "line": 159
+        },
+        {
+          "name": "NoSuchOption",
+          "kind": "ClassDef",
+          "line": 232
+        },
+        {
+          "name": "NoSuchCommand",
+          "kind": "ClassDef",
+          "line": 268
+        },
+        {
+          "name": "BadOptionUsage",
+          "kind": "ClassDef",
+          "line": 304
+        },
+        {
+          "name": "BadArgumentUsage",
+          "kind": "ClassDef",
+          "line": 323
+        },
+        {
+          "name": "NoArgsIsHelpError",
+          "kind": "ClassDef",
+          "line": 332
+        },
+        {
+          "name": "FileError",
+          "kind": "ClassDef",
+          "line": 342
+        },
+        {
+          "name": "Abort",
+          "kind": "ClassDef",
+          "line": 362
+        },
+        {
+          "name": "Exit",
+          "kind": "ClassDef",
+          "line": 366
+        }
+      ]
+    },
+    "formatting.py": {
+      "symbol_count": 5,
+      "symbols": [
+        {
+          "name": "measure_table",
+          "kind": "FunctionDef",
+          "line": 14
+        },
+        {
+          "name": "iter_rows",
+          "kind": "FunctionDef",
+          "line": 24
+        },
+        {
+          "name": "wrap_text",
+          "kind": "FunctionDef",
+          "line": 31
+        },
+        {
+          "name": "HelpFormatter",
+          "kind": "ClassDef",
+          "line": 110
+        },
+        {
+          "name": "join_options",
+          "kind": "FunctionDef",
+          "line": 302
+        }
+      ]
+    },
+    "globals.py": {
+      "symbol_count": 6,
+      "symbols": [
+        {
+          "name": "get_current_context",
+          "kind": "FunctionDef",
+          "line": 13
+        },
+        {
+          "name": "get_current_context",
+          "kind": "FunctionDef",
+          "line": 17
+        },
+        {
+          "name": "get_current_context",
+          "kind": "FunctionDef",
+          "line": 20
+        },
+        {
+          "name": "push_context",
+          "kind": "FunctionDef",
+          "line": 44
+        },
+        {
+          "name": "pop_context",
+          "kind": "FunctionDef",
+          "line": 49
+        },
+        {
+          "name": "resolve_color_default",
+          "kind": "FunctionDef",
+          "line": 54
+        }
+      ]
+    },
+    "parser.py": {
+      "symbol_count": 8,
+      "symbols": [
+        {
+          "name": "_unpack_args",
+          "kind": "FunctionDef",
+          "line": 51
+        },
+        {
+          "name": "_split_opt",
+          "kind": "FunctionDef",
+          "line": 111
+        },
+        {
+          "name": "_normalize_opt",
+          "kind": "FunctionDef",
+          "line": 120
+        },
+        {
+          "name": "_Option",
+          "kind": "ClassDef",
+          "line": 127
+        },
+        {
+          "name": "_Argument",
+          "kind": "ClassDef",
+          "line": 185
+        },
+        {
+          "name": "_ParsingState",
+          "kind": "ClassDef",
+          "line": 216
+        },
+        {
+          "name": "_OptionParser",
+          "kind": "ClassDef",
+          "line": 224
+        },
+        {
+          "name": "__getattr__",
+          "kind": "FunctionDef",
+          "line": 503
+        }
+      ]
+    },
+    "shell_completion.py": {
+      "symbol_count": 20,
+      "symbols": [
+        {
+          "name": "shell_complete",
+          "kind": "FunctionDef",
+          "line": 19
+        },
+        {
+          "name": "CompletionItem",
+          "kind": "ClassDef",
+          "line": 67
+        },
+        {
+          "name": "_SourceVarsDict",
+          "kind": "ClassDef",
+          "line": 271
+        },
+        {
+          "name": "ShellComplete",
+          "kind": "ClassDef",
+          "line": 277
+        },
+        {
+          "name": "BashComplete",
+          "kind": "ClassDef",
+          "line": 388
+        },
+        {
+          "name": "ZshComplete",
+          "kind": "ClassDef",
+          "line": 447
+        },
+        {
+          "name": "FishComplete",
+          "kind": "ClassDef",
+          "line": 479
+        },
+        {
+          "name": "PowerShellComplete",
+          "kind": "ClassDef",
+          "line": 516
+        },
+        {
+          "name": "add_completion_class",
+          "kind": "FunctionDef",
+          "line": 560
+        },
+        {
+          "name": "get_completion_class",
+          "kind": "FunctionDef",
+          "line": 581
+        },
+        {
+          "name": "get_completion_class",
+          "kind": "FunctionDef",
+          "line": 583
+        },
+        {
+          "name": "get_completion_class",
+          "kind": "FunctionDef",
+          "line": 585
+        },
+        {
+          "name": "get_completion_class",
+          "kind": "FunctionDef",
+          "line": 587
+        },
+        {
+          "name": "get_completion_class",
+          "kind": "FunctionDef",
+          "line": 588
+        },
+        {
+          "name": "split_arg_string",
+          "kind": "FunctionDef",
+          "line": 598
+        },
+        {
+          "name": "_is_incomplete_argument",
+          "kind": "FunctionDef",
+          "line": 634
+        },
+        {
+          "name": "_start_of_option",
+          "kind": "FunctionDef",
+          "line": 657
+        },
+        {
+          "name": "_is_incomplete_option",
+          "kind": "FunctionDef",
+          "line": 666
+        },
+        {
+          "name": "_resolve_context",
+          "kind": "FunctionDef",
+          "line": 691
+        },
+        {
+          "name": "_resolve_incomplete",
+          "kind": "FunctionDef",
+          "line": 752
+        }
+      ]
+    },
+    "termui.py": {
+      "symbol_count": 27,
+      "symbols": [
+        {
+          "name": "_mask_hidden_input",
+          "kind": "FunctionDef",
+          "line": 61
+        },
+        {
+          "name": "hidden_prompt_func",
+          "kind": "FunctionDef",
+          "line": 79
+        },
+        {
+          "name": "_readline_prompt",
+          "kind": "FunctionDef",
+          "line": 85
+        },
+        {
+          "name": "_build_prompt",
+          "kind": "FunctionDef",
+          "line": 108
+        },
+        {
+          "name": "_format_default",
+          "kind": "FunctionDef",
+          "line": 128
+        },
+        {
+          "name": "prompt",
+          "kind": "FunctionDef",
+          "line": 139
+        },
+        {
+          "name": "prompt",
+          "kind": "FunctionDef",
+          "line": 154
+        },
+        {
+          "name": "prompt",
+          "kind": "FunctionDef",
+          "line": 168
+        },
+        {
+          "name": "confirm",
+          "kind": "FunctionDef",
+          "line": 289
+        },
+        {
+          "name": "get_pager_file",
+          "kind": "FunctionDef",
+          "line": 348
+        },
+        {
+          "name": "echo_via_pager",
+          "kind": "FunctionDef",
+          "line": 367
+        },
+        {
+          "name": "progressbar",
+          "kind": "FunctionDef",
+          "line": 403
+        },
+        {
+          "name": "progressbar",
+          "kind": "FunctionDef",
+          "line": 423
+        },
+        {
+          "name": "progressbar",
+          "kind": "FunctionDef",
+          "line": 443
+        },
+        {
+          "name": "clear",
+          "kind": "FunctionDef",
+          "line": 602
+        },
+        {
+          "name": "_interpret_color",
+          "kind": "FunctionDef",
+          "line": 616
+        },
+        {
+          "name": "style",
+          "kind": "FunctionDef",
+          "line": 641
+        },
+        {
+          "name": "unstyle",
+          "kind": "FunctionDef",
+          "line": 768
+        },
+        {
+          "name": "secho",
+          "kind": "FunctionDef",
+          "line": 780
+        },
+        {
+          "name": "edit",
+          "kind": "FunctionDef",
+          "line": 815
+        },
+        {
+          "name": "edit",
+          "kind": "FunctionDef",
+          "line": 825
+        },
+        {
+          "name": "edit",
+          "kind": "FunctionDef",
+          "line": 835
+        },
+        {
+          "name": "edit",
+          "kind": "FunctionDef",
+          "line": 848
+        },
+        {
+          "name": "launch",
+          "kind": "FunctionDef",
+          "line": 923
+        },
+        {
+          "name": "getchar",
+          "kind": "FunctionDef",
+          "line": 957
+        },
+        {
+          "name": "raw_terminal",
+          "kind": "FunctionDef",
+          "line": 987
+        },
+        {
+          "name": "pause",
+          "kind": "FunctionDef",
+          "line": 993
+        }
+      ]
+    },
+    "testing.py": {
+      "symbol_count": 9,
+      "symbols": [
+        {
+          "name": "EchoingStdin",
+          "kind": "ClassDef",
+          "line": 32
+        },
+        {
+          "name": "_pause_echo",
+          "kind": "FunctionDef",
+          "line": 71
+        },
+        {
+          "name": "_FDCapture",
+          "kind": "ClassDef",
+          "line": 80
+        },
+        {
+          "name": "BytesIOCopy",
+          "kind": "ClassDef",
+          "line": 117
+        },
+        {
+          "name": "StreamMixer",
+          "kind": "ClassDef",
+          "line": 138
+        },
+        {
+          "name": "_NamedTextIOWrapper",
+          "kind": "ClassDef",
+          "line": 156
+        },
+        {
+          "name": "make_input_stream",
+          "kind": "FunctionDef",
+          "line": 211
+        },
+        {
+          "name": "Result",
+          "kind": "ClassDef",
+          "line": 231
+        },
+        {
+          "name": "CliRunner",
+          "kind": "ClassDef",
+          "line": 317
+        }
+      ]
+    },
+    "types.py": {
+      "symbol_count": 30,
+      "symbols": [
+        {
+          "name": "ParamTypeInfoDict",
+          "kind": "ClassDef",
+          "line": 60
+        },
+        {
+          "name": "ParamType",
+          "kind": "ClassDef",
+          "line": 65
+        },
+        {
+          "name": "CompositeParamType",
+          "kind": "ClassDef",
+          "line": 242
+        },
+        {
+          "name": "FuncParamType",
+          "kind": "ClassDef",
+          "line": 264
+        },
+        {
+          "name": "UnprocessedParamType",
+          "kind": "ClassDef",
+          "line": 292
+        },
+        {
+          "name": "StringParamType",
+          "kind": "ClassDef",
+          "line": 304
+        },
+        {
+          "name": "Choice",
+          "kind": "ClassDef",
+          "line": 342
+        },
+        {
+          "name": "DateTimeInfoDict",
+          "kind": "ClassDef",
+          "line": 518
+        },
+        {
+          "name": "DateTime",
+          "kind": "ClassDef",
+          "line": 522
+        },
+        {
+          "name": "_NumberParamTypeBase",
+          "kind": "ClassDef",
+          "line": 593
+        },
+        {
+          "name": "_NumberRangeBase",
+          "kind": "ClassDef",
+          "line": 632
+        },
+        {
+          "name": "IntParamType",
+          "kind": "ClassDef",
+          "line": 736
+        },
+        {
+          "name": "IntRange",
+          "kind": "ClassDef",
+          "line": 744
+        },
+        {
+          "name": "FloatParamType",
+          "kind": "ClassDef",
+          "line": 768
+        },
+        {
+          "name": "FloatRange",
+          "kind": "ClassDef",
+          "line": 776
+        },
+        {
+          "name": "BoolParamType",
+          "kind": "ClassDef",
+          "line": 819
+        },
+        {
+          "name": "UUIDParameterType",
+          "kind": "ClassDef",
+          "line": 888
+        },
+        {
+          "name": "FileInfoDict",
+          "kind": "ClassDef",
+          "line": 910
+        },
+        {
+          "name": "File",
+          "kind": "ClassDef",
+          "line": 915
+        },
+        {
+          "name": "_is_file_like",
+          "kind": "FunctionDef",
+          "line": 1046
+        },
+        {
+          "name": "PathInfoDict",
+          "kind": "ClassDef",
+          "line": 1050
+        },
+        {
+          "name": "Path",
+          "kind": "ClassDef",
+          "line": 1059
+        },
+        {
+          "name": "TupleInfoDict",
+          "kind": "ClassDef",
+          "line": 1254
+        },
+        {
+          "name": "Tuple",
+          "kind": "ClassDef",
+          "line": 1258
+        },
+        {
+          "name": "_guess_type",
+          "kind": "FunctionDef",
+          "line": 1311
+        },
+        {
+          "name": "convert_type",
+          "kind": "FunctionDef",
+          "line": 1347
+        },
+        {
+          "name": "convert_type",
+          "kind": "FunctionDef",
+          "line": 1349
+        },
+        {
+          "name": "convert_type",
+          "kind": "FunctionDef",
+          "line": 1353
+        },
+        {
+          "name": "convert_type",
+          "kind": "FunctionDef",
+          "line": 1356
+        },
+        {
+          "name": "OptionHelpExtra",
+          "kind": "ClassDef",
+          "line": 1433
+        }
+      ]
+    },
+    "utils.py": {
+      "symbol_count": 16,
+      "symbols": [
+        {
+          "name": "_posixify",
+          "kind": "FunctionDef",
+          "line": 32
+        },
+        {
+          "name": "_safecall",
+          "kind": "FunctionDef",
+          "line": 36
+        },
+        {
+          "name": "make_str",
+          "kind": "FunctionDef",
+          "line": 52
+        },
+        {
+          "name": "_make_default_short_help",
+          "kind": "FunctionDef",
+          "line": 62
+        },
+        {
+          "name": "_LazyFile",
+          "kind": "ClassDef",
+          "line": 103
+        },
+        {
+          "name": "_KeepOpenFile",
+          "kind": "ClassDef",
+          "line": 199
+        },
+        {
+          "name": "echo",
+          "kind": "FunctionDef",
+          "line": 240
+        },
+        {
+          "name": "_get_binary_stream",
+          "kind": "FunctionDef",
+          "line": 337
+        },
+        {
+          "name": "_get_text_stream",
+          "kind": "FunctionDef",
+          "line": 354
+        },
+        {
+          "name": "open_file",
+          "kind": "FunctionDef",
+          "line": 381
+        },
+        {
+          "name": "format_filename",
+          "kind": "FunctionDef",
+          "line": 430
+        },
+        {
+          "name": "get_app_dir",
+          "kind": "FunctionDef",
+          "line": 472
+        },
+        {
+          "name": "_PacifyFlushWrapper",
+          "kind": "ClassDef",
+          "line": 521
+        },
+        {
+          "name": "_detect_program_name",
+          "kind": "FunctionDef",
+          "line": 550
+        },
+        {
+          "name": "_expand_args",
+          "kind": "FunctionDef",
+          "line": 605
+        },
+        {
+          "name": "__getattr__",
+          "kind": "FunctionDef",
+          "line": 657
+        }
+      ]
+    }
+  },
+  "tests": {
+    "tests/test_abort_interrupt.py": {
+      "test_count": 4,
+      "functions": [
+        {
+          "name": "test_interrupt_while_reporting_abort",
+          "line": 90
+        },
+        {
+          "name": "test_interrupt_while_reporting_error",
+          "line": 113
+        },
+        {
+          "name": "test_late_interrupt_with_disabled_standalone_mode",
+          "line": 129
+        },
+        {
+          "name": "test_interrupt_while_exiting_after_success",
+          "line": 149
+        }
+      ]
+    },
+    "tests/test_arguments.py": {
+      "test_count": 43,
+      "functions": [
+        {
+          "name": "test_nargs_star",
+          "line": 10
+        },
+        {
+          "name": "test_nargs_tup",
+          "line": 23
+        },
+        {
+          "name": "test_nargs_tup_composite",
+          "line": 46
+        },
+        {
+          "name": "test_nargs_mismatch_with_tuple_type",
+          "line": 58
+        },
+        {
+          "name": "test_nargs_err",
+          "line": 67
+        },
+        {
+          "name": "test_bytes_args",
+          "line": 82
+        },
+        {
+          "name": "test_file_args",
+          "line": 105
+        },
+        {
+          "name": "test_path_allow_dash",
+          "line": 127
+        },
+        {
+          "name": "test_file_atomics",
+          "line": 138
+        },
+        {
+          "name": "test_stdout_default",
+          "line": 156
+        },
+        {
+          "name": "test_nargs_envvar",
+          "line": 181
+        },
+        {
+          "name": "test_nargs_envvar_only_if_values_empty",
+          "line": 201
+        },
+        {
+          "name": "test_empty_nargs",
+          "line": 214
+        },
+        {
+          "name": "test_missing_arg",
+          "line": 234
+        },
+        {
+          "name": "test_required_argument",
+          "line": 269
+        },
+        {
+          "name": "test_implicit_non_required",
+          "line": 284
+        },
+        {
+          "name": "test_argument_help",
+          "line": 295
+        },
+        {
+          "name": "test_argument_help_options_only_no_arguments_section",
+          "line": 314
+        },
+        {
+          "name": "test_argument_help_lists_undocumented_arguments",
+          "line": 327
+        },
+        {
+          "name": "test_argument_help_undocumented_arguments_only_no_section",
+          "line": 349
+        },
+        {
+          "name": "test_argument_help_deprecated_without_help_lists_all",
+          "line": 363
+        },
+        {
+          "name": "test_argument_help_empty_string_lists_all",
+          "line": 383
+        },
+        {
+          "name": "test_argument_get_help_record_never_none",
+          "line": 413
+        },
+        {
+          "name": "test_argument_help_optional_metavar",
+          "line": 420
+        },
+        {
+          "name": "test_deprecated_usage",
+          "line": 432
+        },
+        {
+          "name": "test_argument_metavar_marks_optional",
+          "line": 456
+        },
+        {
+          "name": "test_deprecated_usage_help_record",
+          "line": 473
+        },
+        {
+          "name": "test_deprecated_usage_help_record_without_help",
+          "line": 486
+        },
+        {
+          "name": "test_deprecated_empty_help_no_leading_space",
+          "line": 504
+        },
+        {
+          "name": "test_deprecated_warning",
+          "line": 514
+        },
+        {
+          "name": "test_deprecated_required",
+          "line": 535
+        },
+        {
+          "name": "test_eat_options",
+          "line": 540
+        },
+        {
+          "name": "test_nargs_star_ordering",
+          "line": 556
+        },
+        {
+          "name": "test_nargs_specified_plus_star_ordering",
+          "line": 569
+        },
+        {
+          "name": "test_good_defaults_for_nargs",
+          "line": 604
+        },
+        {
+          "name": "test_bad_defaults_for_nargs",
+          "line": 691
+        },
+        {
+          "name": "test_multiple_param_decls_not_allowed",
+          "line": 703
+        },
+        {
+          "name": "test_multiple_not_allowed",
+          "line": 712
+        },
+        {
+          "name": "test_subcommand_help",
+          "line": 717
+        },
+        {
+          "name": "test_nested_subcommand_help",
+          "line": 736
+        },
+        {
+          "name": "test_when_argument_decorator_is_used_multiple_times_cls_is_preserved",
+          "line": 758
+        },
+        {
+          "name": "test_duplicate_names_warning",
+          "line": 787
+        },
+        {
+          "name": "test_argument_custom_class_can_override_type_cast_value_and_never_sees_unset",
+          "line": 811
+        }
+      ]
+    },
+    "tests/test_basic.py": {
+      "test_count": 42,
+      "functions": [
+        {
+          "name": "test_basic_functionality",
+          "line": 12
+        },
+        {
+          "name": "test_param_named_help",
+          "line": 46
+        },
+        {
+          "name": "test_param_squatting_help_option_name",
+          "line": 71
+        },
+        {
+          "name": "test_option_reusing_help_flag",
+          "line": 88
+        },
+        {
+          "name": "test_repr",
+          "line": 109
+        },
+        {
+          "name": "test_return_values",
+          "line": 127
+        },
+        {
+          "name": "test_basic_group",
+          "line": 137
+        },
+        {
+          "name": "test_group_commands_dict",
+          "line": 163
+        },
+        {
+          "name": "test_group_from_list",
+          "line": 175
+        },
+        {
+          "name": "test_string_option",
+          "line": 197
+        },
+        {
+          "name": "test_int_option",
+          "line": 220
+        },
+        {
+          "name": "test_uuid_option",
+          "line": 246
+        },
+        {
+          "name": "test_float_option",
+          "line": 271
+        },
+        {
+          "name": "test_boolean_switch",
+          "line": 303
+        },
+        {
+          "name": "test_boolean_flag",
+          "line": 325
+        },
+        {
+          "name": "test_boolean_conversion",
+          "line": 342
+        },
+        {
+          "name": "test_flag_value_dual_options",
+          "line": 390
+        },
+        {
+          "name": "test_file_option",
+          "line": 410
+        },
+        {
+          "name": "test_file_lazy_mode",
+          "line": 431
+        },
+        {
+          "name": "test_path_option",
+          "line": 471
+        },
+        {
+          "name": "test_choice_option",
+          "line": 515
+        },
+        {
+          "name": "test_choice_argument",
+          "line": 536
+        },
+        {
+          "name": "test_choice_argument_enum",
+          "line": 557
+        },
+        {
+          "name": "test_choice_argument_custom_type",
+          "line": 584
+        },
+        {
+          "name": "test_choice_argument_none",
+          "line": 615
+        },
+        {
+          "name": "test_choice_argument_optional_metavar",
+          "line": 643
+        },
+        {
+          "name": "test_datetime_argument_optional_metavar",
+          "line": 670
+        },
+        {
+          "name": "test_datetime_option_default",
+          "line": 683
+        },
+        {
+          "name": "test_datetime_option_custom",
+          "line": 710
+        },
+        {
+          "name": "test_required_option",
+          "line": 721
+        },
+        {
+          "name": "test_evaluation_order",
+          "line": 732
+        },
+        {
+          "name": "test_hidden_option",
+          "line": 775
+        },
+        {
+          "name": "test_hidden_command",
+          "line": 786
+        },
+        {
+          "name": "test_hidden_group",
+          "line": 800
+        },
+        {
+          "name": "test_summary_line",
+          "line": 819
+        },
+        {
+          "name": "test_help_invalid_default",
+          "line": 838
+        },
+        {
+          "name": "test_version_option_resolves_import_name_to_distribution",
+          "line": 855
+        },
+        {
+          "name": "test_version_option_ambiguous_import_name_errors",
+          "line": 885
+        },
+        {
+          "name": "test_version_option_unknown_package_errors",
+          "line": 914
+        },
+        {
+          "name": "test_custom_version_option",
+          "line": 935
+        },
+        {
+          "name": "test_custom_version_option_receives_context",
+          "line": 946
+        },
+        {
+          "name": "test_cast_multi_default",
+          "line": 969
+        }
+      ]
+    },
+    "tests/test_chain.py": {
+      "test_count": 9,
+      "functions": [
+        {
+          "name": "test_basic_chaining",
+          "line": 15
+        },
+        {
+          "name": "test_chaining_help",
+          "line": 47
+        },
+        {
+          "name": "test_chaining_with_options",
+          "line": 68
+        },
+        {
+          "name": "test_no_command_result_callback",
+          "line": 89
+        },
+        {
+          "name": "test_chaining_with_arguments",
+          "line": 107
+        },
+        {
+          "name": "test_pipeline",
+          "line": 135
+        },
+        {
+          "name": "test_args_and_chain",
+          "line": 170
+        },
+        {
+          "name": "test_group_arg_behavior",
+          "line": 192
+        },
+        {
+          "name": "test_group_chaining",
+          "line": 222
+        }
+      ]
+    },
+    "tests/test_command_decorators.py": {
+      "test_count": 5,
+      "functions": [
+        {
+          "name": "test_command_no_parens",
+          "line": 6
+        },
+        {
+          "name": "test_custom_command_no_parens",
+          "line": 16
+        },
+        {
+          "name": "test_group_no_parens",
+          "line": 36
+        },
+        {
+          "name": "test_params_argument",
+          "line": 62
+        },
+        {
+          "name": "test_generate_name",
+          "line": 86
+        }
+      ]
+    },
+    "tests/test_commands.py": {
+      "test_count": 29,
+      "functions": [
+        {
+          "name": "test_other_command_invoke",
+          "line": 8
+        },
+        {
+          "name": "test_other_command_forward",
+          "line": 24
+        },
+        {
+          "name": "test_forwarded_params_consistency",
+          "line": 44
+        },
+        {
+          "name": "test_auto_shorthelp",
+          "line": 66
+        },
+        {
+          "name": "test_command_no_args_is_help",
+          "line": 98
+        },
+        {
+          "name": "test_default_maps",
+          "line": 104
+        },
+        {
+          "name": "test_group_with_args",
+          "line": 129
+        },
+        {
+          "name": "test_custom_parser",
+          "line": 144
+        },
+        {
+          "name": "test_object_propagation",
+          "line": 210
+        },
+        {
+          "name": "test_other_command_invoke_with_defaults",
+          "line": 262
+        },
+        {
+          "name": "test_invoked_subcommand",
+          "line": 279
+        },
+        {
+          "name": "test_subcommand_metavar_marks_optional",
+          "line": 311
+        },
+        {
+          "name": "test_aliased_command_canonical_name",
+          "line": 329
+        },
+        {
+          "name": "test_group_add_command_name",
+          "line": 349
+        },
+        {
+          "name": "test_iter_params_for_processing",
+          "line": 401
+        },
+        {
+          "name": "test_get_help_option_names",
+          "line": 462
+        },
+        {
+          "name": "test_help_param_priority",
+          "line": 469
+        },
+        {
+          "name": "test_unprocessed_options",
+          "line": 536
+        },
+        {
+          "name": "test_deprecated_in_help_messages",
+          "line": 554
+        },
+        {
+          "name": "test_deprecated_empty_help_no_leading_space",
+          "line": 568
+        },
+        {
+          "name": "test_deprecated_help_text_is_not_translated",
+          "line": 582
+        },
+        {
+          "name": "test_deprecated_in_invocation",
+          "line": 603
+        },
+        {
+          "name": "test_command_parse_args_collects_option_prefixes",
+          "line": 615
+        },
+        {
+          "name": "test_group_parse_args_collects_base_option_prefixes",
+          "line": 628
+        },
+        {
+          "name": "test_group_invoke_collects_used_option_prefixes",
+          "line": 650
+        },
+        {
+          "name": "test_abort_exceptions_with_disabled_standalone_mode",
+          "line": 675
+        },
+        {
+          "name": "test_unknown_command",
+          "line": 686
+        },
+        {
+          "name": "test_suggest_possible_commands",
+          "line": 699
+        },
+        {
+          "name": "test_callback",
+          "line": 187
+        }
+      ]
+    },
+    "tests/test_compat.py": {
+      "test_count": 12,
+      "functions": [
+        {
+          "name": "test_is_jupyter_kernel_output",
+          "line": 76
+        },
+        {
+          "name": "test_should_strip_ansi",
+          "line": 105
+        },
+        {
+          "name": "test_strip_ansi_removes_full_sequence",
+          "line": 125
+        },
+        {
+          "name": "test_strip_ansi_is_superset_of_legacy",
+          "line": 134
+        },
+        {
+          "name": "test_strip_ansi_mixed_content",
+          "line": 170
+        },
+        {
+          "name": "test_strip_ansi_stops_at_final_byte",
+          "line": 175
+        },
+        {
+          "name": "test_strip_ansi_leaves_plain_text",
+          "line": 196
+        },
+        {
+          "name": "test_strip_ansi_leaves_incomplete_sequences",
+          "line": 212
+        },
+        {
+          "name": "test_strip_ansi_is_idempotent",
+          "line": 217
+        },
+        {
+          "name": "test_term_len",
+          "line": 238
+        },
+        {
+          "name": "test_ansi_re_matches_whole_sequence",
+          "line": 243
+        },
+        {
+          "name": "test_truncate_visible",
+          "line": 267
+        }
+      ]
+    },
+    "tests/test_context.py": {
+      "test_count": 25,
+      "functions": [
+        {
+          "name": "test_ensure_context_objects",
+          "line": 17
+        },
+        {
+          "name": "test_get_context_objects",
+          "line": 39
+        },
+        {
+          "name": "test_get_context_objects_no_ensuring",
+          "line": 62
+        },
+        {
+          "name": "test_get_context_objects_missing",
+          "line": 85
+        },
+        {
+          "name": "test_multi_enter",
+          "line": 110
+        },
+        {
+          "name": "test_global_context_object",
+          "line": 130
+        },
+        {
+          "name": "test_context_meta",
+          "line": 143
+        },
+        {
+          "name": "test_make_pass_meta_decorator",
+          "line": 162
+        },
+        {
+          "name": "test_make_pass_meta_decorator_doc",
+          "line": 177
+        },
+        {
+          "name": "test_hiding_of_unset_sentinel_in_callbacks",
+          "line": 184
+        },
+        {
+          "name": "test_context_pushing",
+          "line": 292
+        },
+        {
+          "name": "test_pass_obj",
+          "line": 318
+        },
+        {
+          "name": "test_close_before_pop",
+          "line": 334
+        },
+        {
+          "name": "test_close_before_exit",
+          "line": 355
+        },
+        {
+          "name": "test_multiple_eager_callbacks",
+          "line": 393
+        },
+        {
+          "name": "test_no_state_leaks",
+          "line": 434
+        },
+        {
+          "name": "test_with_resource",
+          "line": 520
+        },
+        {
+          "name": "test_with_resource_exception",
+          "line": 536
+        },
+        {
+          "name": "test_with_resource_nested_exception",
+          "line": 590
+        },
+        {
+          "name": "test_make_pass_decorator_args",
+          "line": 661
+        },
+        {
+          "name": "test_propagate_show_default_setting",
+          "line": 698
+        },
+        {
+          "name": "test_exit_not_standalone",
+          "line": 712
+        },
+        {
+          "name": "test_parameter_source",
+          "line": 764
+        },
+        {
+          "name": "test_propagate_opt_prefixes",
+          "line": 775
+        },
+        {
+          "name": "test_callback",
+          "line": 302
+        }
+      ]
+    },
+    "tests/test_custom_classes.py": {
+      "test_count": 6,
+      "functions": [
+        {
+          "name": "test_command_context_class",
+          "line": 4
+        },
+        {
+          "name": "test_context_invoke_type",
+          "line": 20
+        },
+        {
+          "name": "test_context_formatter_class",
+          "line": 47
+        },
+        {
+          "name": "test_group_command_class",
+          "line": 66
+        },
+        {
+          "name": "test_group_group_class",
+          "line": 84
+        },
+        {
+          "name": "test_group_group_class_self",
+          "line": 102
+        }
+      ]
+    },
+    "tests/test_defaults.py": {
+      "test_count": 17,
+      "functions": [
+        {
+          "name": "test_basic_defaults",
+          "line": 22
+        },
+        {
+          "name": "test_multiple_defaults",
+          "line": 39
+        },
+        {
+          "name": "test_nargs_plus_multiple",
+          "line": 63
+        },
+        {
+          "name": "test_multiple_flag_default",
+          "line": 89
+        },
+        {
+          "name": "test_flag_default_map",
+          "line": 110
+        },
+        {
+          "name": "test_shared_param_prefers_first_default",
+          "line": 135
+        },
+        {
+          "name": "test_lookup_default_returns_hides_sentinel",
+          "line": 191
+        },
+        {
+          "name": "test_lookup_default_callable_in_default_map",
+          "line": 202
+        },
+        {
+          "name": "test_default_map_source",
+          "line": 253
+        },
+        {
+          "name": "test_parameter_source_during_paramtype_convert",
+          "line": 274
+        },
+        {
+          "name": "test_parameter_source_during_eager_callback",
+          "line": 314
+        },
+        {
+          "name": "test_flask_debug_env_not_stomped_by_default_flag",
+          "line": 344
+        },
+        {
+          "name": "test_parameter_source_on_parse_result_bypass",
+          "line": 387
+        },
+        {
+          "name": "test_lookup_default_override_respected",
+          "line": 414
+        },
+        {
+          "name": "test_default_map_with_callable_flag_value",
+          "line": 481
+        },
+        {
+          "name": "test_default_map_nargs",
+          "line": 519
+        },
+        {
+          "name": "test_unset_in_default_map",
+          "line": 534
+        }
+      ]
+    },
+    "tests/test_deprecations.py": {
+      "test_count": 4,
+      "functions": [
+        {
+          "name": "test_attr_deprecated",
+          "line": 46
+        },
+        {
+          "name": "test_unknown_attribute_raises",
+          "line": 58
+        },
+        {
+          "name": "test_context_protected_args_deprecated",
+          "line": 63
+        },
+        {
+          "name": "test_isolated_filesystem_deprecated",
+          "line": 70
+        }
+      ]
+    },
+    "tests/test_exceptions/test_FileError.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_file_error_surrogates",
+          "line": 4
+        }
+      ]
+    },
+    "tests/test_formatting.py": {
+      "test_count": 23,
+      "functions": [
+        {
+          "name": "test_basic_functionality",
+          "line": 7
+        },
+        {
+          "name": "test_wrapping_long_options_strings",
+          "line": 55
+        },
+        {
+          "name": "test_wrapping_long_command_name",
+          "line": 90
+        },
+        {
+          "name": "test_formatting_empty_help_lines",
+          "line": 125
+        },
+        {
+          "name": "test_formatting_usage_error",
+          "line": 148
+        },
+        {
+          "name": "test_formatting_usage_error_metavar_missing_arg",
+          "line": 164
+        },
+        {
+          "name": "test_formatting_usage_error_metavar_bad_arg",
+          "line": 184
+        },
+        {
+          "name": "test_formatting_usage_error_nested",
+          "line": 200
+        },
+        {
+          "name": "test_formatting_usage_error_no_help",
+          "line": 220
+        },
+        {
+          "name": "test_formatting_usage_custom_help",
+          "line": 235
+        },
+        {
+          "name": "test_formatting_usage_error_help_hint",
+          "line": 284
+        },
+        {
+          "name": "test_formatting_custom_type_metavar",
+          "line": 314
+        },
+        {
+          "name": "test_truncating_docstring",
+          "line": 335
+        },
+        {
+          "name": "test_truncating_docstring_no_help",
+          "line": 364
+        },
+        {
+          "name": "test_removing_multiline_marker",
+          "line": 384
+        },
+        {
+          "name": "test_global_show_default",
+          "line": 403
+        },
+        {
+          "name": "test_formatting_with_options_metavar_empty",
+          "line": 420
+        },
+        {
+          "name": "test_help_formatter_write_text",
+          "line": 426
+        },
+        {
+          "name": "test_wrap_text_visible_width",
+          "line": 484
+        },
+        {
+          "name": "test_write_usage_styled_prefix_keeps_options_on_one_line",
+          "line": 503
+        },
+        {
+          "name": "test_help_formatter_write_usage",
+          "line": 575
+        },
+        {
+          "name": "test_help_formatter_write_usage_without_args_styled_prefix",
+          "line": 590
+        },
+        {
+          "name": "test_command_write_usage_no_args",
+          "line": 622
+        }
+      ]
+    },
+    "tests/test_imports.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_light_imports",
+          "line": 69
+        }
+      ]
+    },
+    "tests/test_info_dict.py": {
+      "test_count": 8,
+      "functions": [
+        {
+          "name": "test_parameter",
+          "line": 212
+        },
+        {
+          "name": "test_command",
+          "line": 253
+        },
+        {
+          "name": "test_context",
+          "line": 259
+        },
+        {
+          "name": "test_paramtype_no_name",
+          "line": 272
+        },
+        {
+          "name": "test_param_to_info_dict_help",
+          "line": 300
+        },
+        {
+          "name": "test_param_to_info_dict_deprecated_help",
+          "line": 321
+        },
+        {
+          "name": "test_argument_to_info_dict_nargs",
+          "line": 327
+        },
+        {
+          "name": "test_command_to_info_dict_multiple_arguments",
+          "line": 334
+        }
+      ]
+    },
+    "tests/test_normalization.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_option_normalization",
+          "line": 6
+        },
+        {
+          "name": "test_choice_normalization",
+          "line": 18
+        },
+        {
+          "name": "test_command_normalization",
+          "line": 53
+        }
+      ]
+    },
+    "tests/test_options.py": {
+      "test_count": 106,
+      "functions": [
+        {
+          "name": "test_prefixes",
+          "line": 21
+        },
+        {
+          "name": "test_invalid_option",
+          "line": 37
+        },
+        {
+          "name": "test_deprecated_usage",
+          "line": 48
+        },
+        {
+          "name": "test_deprecated_empty_help_no_leading_space",
+          "line": 66
+        },
+        {
+          "name": "test_help_spec",
+          "line": 85
+        },
+        {
+          "name": "test_deprecated_warning",
+          "line": 100
+        },
+        {
+          "name": "test_deprecated_required",
+          "line": 121
+        },
+        {
+          "name": "test_deprecated_prompt",
+          "line": 126
+        },
+        {
+          "name": "test_invalid_nargs",
+          "line": 131
+        },
+        {
+          "name": "test_nargs_tup_composite_mult",
+          "line": 140
+        },
+        {
+          "name": "test_counting",
+          "line": 152
+        },
+        {
+          "name": "test_unknown_options",
+          "line": 175
+        },
+        {
+          "name": "test_suggest_possible_options",
+          "line": 193
+        },
+        {
+          "name": "test_multiple_required",
+          "line": 201
+        },
+        {
+          "name": "test_good_defaults_for_multiple",
+          "line": 262
+        },
+        {
+          "name": "test_bad_defaults_for_multiple",
+          "line": 409
+        },
+        {
+          "name": "test_empty_envvar",
+          "line": 433
+        },
+        {
+          "name": "test_multiple_envvar",
+          "line": 444
+        },
+        {
+          "name": "test_envvar_container_type",
+          "line": 457
+        },
+        {
+          "name": "test_boolean_flag_envvar",
+          "line": 556
+        },
+        {
+          "name": "test_boolean_envvar_bad_values",
+          "line": 595
+        },
+        {
+          "name": "test_multiple_default_help",
+          "line": 609
+        },
+        {
+          "name": "test_show_default_default_map",
+          "line": 622
+        },
+        {
+          "name": "test_show_default_container_defaults",
+          "line": 634
+        },
+        {
+          "name": "test_multiple_default_type",
+          "line": 650
+        },
+        {
+          "name": "test_multiple_default_composite_type",
+          "line": 659
+        },
+        {
+          "name": "test_type_from_default_container",
+          "line": 680
+        },
+        {
+          "name": "test_parse_multiple_default_composite_type",
+          "line": 690
+        },
+        {
+          "name": "test_dynamic_default_help_unset",
+          "line": 704
+        },
+        {
+          "name": "test_dynamic_default_help_text",
+          "line": 722
+        },
+        {
+          "name": "test_dynamic_default_help_special_method",
+          "line": 740
+        },
+        {
+          "name": "test_intrange_default_help_text",
+          "line": 763
+        },
+        {
+          "name": "test_count_default_type_help",
+          "line": 771
+        },
+        {
+          "name": "test_file_type_help_default",
+          "line": 780
+        },
+        {
+          "name": "test_toupper_envvar_prefix",
+          "line": 796
+        },
+        {
+          "name": "test_nargs_envvar",
+          "line": 807
+        },
+        {
+          "name": "test_show_envvar",
+          "line": 832
+        },
+        {
+          "name": "test_show_envvar_auto_prefix",
+          "line": 843
+        },
+        {
+          "name": "test_show_envvar_auto_prefix_dash_in_command",
+          "line": 854
+        },
+        {
+          "name": "test_show_envvar_empty",
+          "line": 877
+        },
+        {
+          "name": "test_custom_validation",
+          "line": 886
+        },
+        {
+          "name": "test_callback_validates_prompt",
+          "line": 904
+        },
+        {
+          "name": "test_winstyle_options",
+          "line": 920
+        },
+        {
+          "name": "test_legacy_options",
+          "line": 937
+        },
+        {
+          "name": "test_required_option",
+          "line": 968
+        },
+        {
+          "name": "test_missing_required_flag",
+          "line": 982
+        },
+        {
+          "name": "test_missing_choice",
+          "line": 991
+        },
+        {
+          "name": "test_missing_envvar",
+          "line": 1006
+        },
+        {
+          "name": "test_missing_envvar_sequence",
+          "line": 1040
+        },
+        {
+          "name": "test_case_insensitive_choice",
+          "line": 1048
+        },
+        {
+          "name": "test_case_insensitive_choice_returned_exactly",
+          "line": 1081
+        },
+        {
+          "name": "test_option_help_preserve_paragraphs",
+          "line": 1092
+        },
+        {
+          "name": "test_argument_custom_class",
+          "line": 1119
+        },
+        {
+          "name": "test_option_custom_class",
+          "line": 1135
+        },
+        {
+          "name": "test_option_custom_class_can_override_type_cast_value_and_never_sees_unset",
+          "line": 1163
+        },
+        {
+          "name": "test_option_custom_class_reusable",
+          "line": 1187
+        },
+        {
+          "name": "test_help_option_custom_names_and_class",
+          "line": 1234
+        },
+        {
+          "name": "test_bool_flag_with_type",
+          "line": 1254
+        },
+        {
+          "name": "test_aliases_for_flags",
+          "line": 1264
+        },
+        {
+          "name": "test_option_names",
+          "line": 1305
+        },
+        {
+          "name": "test_flag_duplicate_names",
+          "line": 1319
+        },
+        {
+          "name": "test_show_default_boolean_flag_name",
+          "line": 1325
+        },
+        {
+          "name": "test_show_true_default_boolean_flag_value",
+          "line": 1342
+        },
+        {
+          "name": "test_hide_false_default_boolean_flag_value",
+          "line": 1360
+        },
+        {
+          "name": "test_show_default_string",
+          "line": 1377
+        },
+        {
+          "name": "test_string_show_default_shows_custom_string_in_prompt",
+          "line": 1386
+        },
+        {
+          "name": "test_show_default_with_empty_string",
+          "line": 1419
+        },
+        {
+          "name": "test_do_not_show_no_default",
+          "line": 1429
+        },
+        {
+          "name": "test_do_not_show_default_empty_multiple",
+          "line": 1438
+        },
+        {
+          "name": "test_show_default_precedence",
+          "line": 1464
+        },
+        {
+          "name": "test_option_with_optional_value",
+          "line": 1491
+        },
+        {
+          "name": "test_multiple_option_with_optional_value",
+          "line": 1503
+        },
+        {
+          "name": "test_type_from_flag_value",
+          "line": 1526
+        },
+        {
+          "name": "test_flag_value_and_default",
+          "line": 1643
+        },
+        {
+          "name": "test_invalid_flag_definition",
+          "line": 1662
+        },
+        {
+          "name": "test_default_dual_option_callback",
+          "line": 1711
+        },
+        {
+          "name": "test_envvar_string_flag_value",
+          "line": 1824
+        },
+        {
+          "name": "test_flag_auto_detection",
+          "line": 1854
+        },
+        {
+          "name": "test_invalid_flag_combinations",
+          "line": 1869
+        },
+        {
+          "name": "test_non_flag_with_non_negatable_default",
+          "line": 1876
+        },
+        {
+          "name": "test_choice_usage_rendering",
+          "line": 1934
+        },
+        {
+          "name": "test_choice_default_rendering",
+          "line": 2019
+        },
+        {
+          "name": "test_duplicate_names_warning",
+          "line": 2051
+        },
+        {
+          "name": "test_dual_options_custom_type_sentinel_flag_value",
+          "line": 2142
+        },
+        {
+          "name": "test_custom_type_flag_value_standalone_option",
+          "line": 2278
+        },
+        {
+          "name": "test_custom_type_flag_value_dual_options",
+          "line": 2401
+        },
+        {
+          "name": "test_callable_flag_value_not_instantiated",
+          "line": 2458
+        },
+        {
+          "name": "test_callable_flag_value_default_map",
+          "line": 2476
+        },
+        {
+          "name": "test_callable_flag_value_show_default",
+          "line": 2503
+        },
+        {
+          "name": "test_callable_flag_value_get_default_override",
+          "line": 2556
+        },
+        {
+          "name": "test_flag_value_not_stringified_for_custom_types",
+          "line": 2583
+        },
+        {
+          "name": "test_custom_type_container_flag_value",
+          "line": 2637
+        },
+        {
+          "name": "test_bool_flag_pair_default",
+          "line": 2678
+        },
+        {
+          "name": "test_bool_flag_group_competition",
+          "line": 2929
+        },
+        {
+          "name": "test_bool_flag_group_competition_with_envvar",
+          "line": 2960
+        },
+        {
+          "name": "test_bool_flag_group_competition_with_default_map",
+          "line": 2993
+        },
+        {
+          "name": "test_bool_flag_group_parameter_source",
+          "line": 3045
+        },
+        {
+          "name": "test_flag_group_competition_non_boolean",
+          "line": 3327
+        },
+        {
+          "name": "test_flag_group_unset_vs_none_vs_explicit",
+          "line": 3371
+        },
+        {
+          "name": "test_flag_group_competition_duplicate_option_name",
+          "line": 3403
+        },
+        {
+          "name": "test_argument_sharing_param_name_warning",
+          "line": 3418
+        },
+        {
+          "name": "test_options_sharing_name_no_warning",
+          "line": 3437
+        },
+        {
+          "name": "test_flag_group_competition_repeated_cmdline",
+          "line": 3463
+        },
+        {
+          "name": "test_flag_group_competition_four_flags",
+          "line": 3526
+        },
+        {
+          "name": "test_flag_group_competition_envvar_prefix_and_unset_default_map",
+          "line": 3581
+        },
+        {
+          "name": "test_flag_value_on_option_with_zero_or_one_args",
+          "line": 3613
+        }
+      ]
+    },
+    "tests/test_parser.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_split_arg_string",
+          "line": 18
+        },
+        {
+          "name": "test_parser_default_prefixes",
+          "line": 22
+        },
+        {
+          "name": "test_parser_collects_prefixes",
+          "line": 27
+        }
+      ]
+    },
+    "tests/test_shell_completion.py": {
+      "test_count": 38,
+      "functions": [
+        {
+          "name": "test_command",
+          "line": 33
+        },
+        {
+          "name": "test_group",
+          "line": 43
+        },
+        {
+          "name": "test_nested_group",
+          "line": 60
+        },
+        {
+          "name": "test_group_command_same_option",
+          "line": 79
+        },
+        {
+          "name": "test_chained",
+          "line": 89
+        },
+        {
+          "name": "test_help_option",
+          "line": 108
+        },
+        {
+          "name": "test_argument_order",
+          "line": 114
+        },
+        {
+          "name": "test_argument_default",
+          "line": 131
+        },
+        {
+          "name": "test_type_choice",
+          "line": 146
+        },
+        {
+          "name": "test_choice_special_characters",
+          "line": 153
+        },
+        {
+          "name": "test_choice_conflicting_prefix",
+          "line": 160
+        },
+        {
+          "name": "test_option_count",
+          "line": 172
+        },
+        {
+          "name": "test_option_optional",
+          "line": 178
+        },
+        {
+          "name": "test_path_types",
+          "line": 196
+        },
+        {
+          "name": "test_absolute_path",
+          "line": 205
+        },
+        {
+          "name": "test_option_flag",
+          "line": 213
+        },
+        {
+          "name": "test_flag_option_with_nargs_option",
+          "line": 227
+        },
+        {
+          "name": "test_option_custom",
+          "line": 240
+        },
+        {
+          "name": "test_option_multiple",
+          "line": 256
+        },
+        {
+          "name": "test_option_nargs",
+          "line": 268
+        },
+        {
+          "name": "test_argument_nargs",
+          "line": 275
+        },
+        {
+          "name": "test_double_dash",
+          "line": 293
+        },
+        {
+          "name": "test_hidden",
+          "line": 308
+        },
+        {
+          "name": "test_add_different_name",
+          "line": 329
+        },
+        {
+          "name": "test_completion_item_data",
+          "line": 336
+        },
+        {
+          "name": "test_full_source",
+          "line": 351
+        },
+        {
+          "name": "test_full_source_powershell",
+          "line": 357
+        },
+        {
+          "name": "test_full_complete",
+          "line": 387
+        },
+        {
+          "name": "test_source_uses_lf_line_endings",
+          "line": 394
+        },
+        {
+          "name": "test_zsh_full_complete_with_colons",
+          "line": 459
+        },
+        {
+          "name": "test_context_settings",
+          "line": 482
+        },
+        {
+          "name": "test_choice_case_sensitive",
+          "line": 497
+        },
+        {
+          "name": "test_add_completion_class",
+          "line": 516
+        },
+        {
+          "name": "test_add_completion_class_with_name",
+          "line": 536
+        },
+        {
+          "name": "test_add_completion_class_decorator",
+          "line": 562
+        },
+        {
+          "name": "test_files_closed",
+          "line": 578
+        },
+        {
+          "name": "test_fish_format_completion_escapes_help",
+          "line": 599
+        },
+        {
+          "name": "test_powershell_format_completion_escapes_help",
+          "line": 607
+        }
+      ]
+    },
+    "tests/test_stream_lifecycle.py": {
+      "test_count": 27,
+      "functions": [
+        {
+          "name": "test_wrapper_close_does_not_close_underlying_buffer",
+          "line": 66
+        },
+        {
+          "name": "test_wrapper_del_does_not_close_underlying_buffer",
+          "line": 77
+        },
+        {
+          "name": "test_multiple_wrappers_same_buffer",
+          "line": 89
+        },
+        {
+          "name": "test_wrapper_preserves_name_and_mode",
+          "line": 105
+        },
+        {
+          "name": "test_mixer_buffers_survive_wrapper_gc",
+          "line": 117
+        },
+        {
+          "name": "test_getvalue_after_isolation_exit",
+          "line": 142
+        },
+        {
+          "name": "test_no_streammixer_del",
+          "line": 159
+        },
+        {
+          "name": "test_bytesiocopy_writes_to_both",
+          "line": 169
+        },
+        {
+          "name": "test_bytesiocopy_flush_propagates",
+          "line": 179
+        },
+        {
+          "name": "test_invoke_with_logger_warning",
+          "line": 193
+        },
+        {
+          "name": "test_invoke_with_logger_and_prompt",
+          "line": 208
+        },
+        {
+          "name": "test_sequential_invokes_with_logging",
+          "line": 224
+        },
+        {
+          "name": "test_invoke_with_stream_handler_on_stderr",
+          "line": 246
+        },
+        {
+          "name": "test_logging_with_cli_log_level",
+          "line": 267
+        },
+        {
+          "name": "test_invoke_with_thread_pool",
+          "line": 300
+        },
+        {
+          "name": "test_invoke_with_threads_writing_to_streams",
+          "line": 316
+        },
+        {
+          "name": "test_invoke_with_thread_pool_and_exit",
+          "line": 340
+        },
+        {
+          "name": "test_sequential_threaded_invokes",
+          "line": 360
+        },
+        {
+          "name": "test_output_isolation_across_invokes",
+          "line": 382
+        },
+        {
+          "name": "test_stderr_isolation_across_invokes",
+          "line": 397
+        },
+        {
+          "name": "test_mixed_output_order_preserved",
+          "line": 413
+        },
+        {
+          "name": "test_exception_does_not_corrupt_next_invoke",
+          "line": 430
+        },
+        {
+          "name": "test_sys_streams_restored_after_invoke",
+          "line": 457
+        },
+        {
+          "name": "test_sys_streams_restored_after_exception",
+          "line": 475
+        },
+        {
+          "name": "test_stress_thread_pool_with_exit",
+          "line": 503
+        },
+        {
+          "name": "test_stress_logging_sequential_invocations",
+          "line": 523
+        },
+        {
+          "name": "test_stress_gc_between_invocations",
+          "line": 539
+        }
+      ]
+    },
+    "tests/test_termui.py": {
+      "test_count": 65,
+      "functions": [
+        {
+          "name": "test_progressbar_strip_regression",
+          "line": 44
+        },
+        {
+          "name": "test_progressbar_length_hint",
+          "line": 60
+        },
+        {
+          "name": "test_progressbar_no_tty",
+          "line": 90
+        },
+        {
+          "name": "test_progressbar_hidden_manual",
+          "line": 101
+        },
+        {
+          "name": "test_progressbar_lands_on_final_position",
+          "line": 114
+        },
+        {
+          "name": "test_progressbar_time_per_iteration",
+          "line": 144
+        },
+        {
+          "name": "test_progressbar_eta",
+          "line": 150
+        },
+        {
+          "name": "test_progressbar_format_eta",
+          "line": 167
+        },
+        {
+          "name": "test_progressbar_format_pos",
+          "line": 173
+        },
+        {
+          "name": "test_progressbar_format_bar",
+          "line": 186
+        },
+        {
+          "name": "test_progressbar_format_progress_line",
+          "line": 203
+        },
+        {
+          "name": "test_progressbar_format_progress_line_with_show_func",
+          "line": 217
+        },
+        {
+          "name": "test_progressbar_init_exceptions",
+          "line": 230
+        },
+        {
+          "name": "test_progressbar_iter_outside_with_exceptions",
+          "line": 235
+        },
+        {
+          "name": "test_progressbar_is_iterator",
+          "line": 242
+        },
+        {
+          "name": "test_choices_list_in_prompt",
+          "line": 257
+        },
+        {
+          "name": "test_file_prompt_default_format",
+          "line": 285
+        },
+        {
+          "name": "test_secho",
+          "line": 295
+        },
+        {
+          "name": "test_secho_non_text",
+          "line": 306
+        },
+        {
+          "name": "test_progressbar_yields_all_items",
+          "line": 313
+        },
+        {
+          "name": "test_progressbar_update",
+          "line": 318
+        },
+        {
+          "name": "test_progressbar_item_show_func",
+          "line": 341
+        },
+        {
+          "name": "test_progressbar_update_with_item_show_func",
+          "line": 357
+        },
+        {
+          "name": "test_progress_bar_update_min_steps",
+          "line": 377
+        },
+        {
+          "name": "test_getchar_windows",
+          "line": 390
+        },
+        {
+          "name": "test_getchar_special_key_windows",
+          "line": 403
+        },
+        {
+          "name": "test_getchar_windows_exceptions",
+          "line": 416
+        },
+        {
+          "name": "test_fast_edit",
+          "line": 425
+        },
+        {
+          "name": "test_edit",
+          "line": 431
+        },
+        {
+          "name": "test_edit_pathlib",
+          "line": 453
+        },
+        {
+          "name": "test_editor_path_normalization",
+          "line": 558
+        },
+        {
+          "name": "test_editor_windows_path_normalization",
+          "line": 585
+        },
+        {
+          "name": "test_editor_env_passed_through",
+          "line": 597
+        },
+        {
+          "name": "test_editor_failure_exception",
+          "line": 607
+        },
+        {
+          "name": "test_editor_nonexistent_exception",
+          "line": 614
+        },
+        {
+          "name": "test_pager_shlex_split",
+          "line": 666
+        },
+        {
+          "name": "test_get_pager_file_with_real_pager_binary_stream",
+          "line": 740
+        },
+        {
+          "name": "test_echo_via_pager_real_pager_handles_ansi",
+          "line": 762
+        },
+        {
+          "name": "test_pipepager_less_detection_matches_stem",
+          "line": 786
+        },
+        {
+          "name": "test_pipepager_less_detection_case_insensitive_on_windows",
+          "line": 806
+        },
+        {
+          "name": "test_pipepager_less_raw_mode_detection",
+          "line": 890
+        },
+        {
+          "name": "test_echo_via_pager_streams_each_write",
+          "line": 926
+        },
+        {
+          "name": "test_get_pager_file_pager_missing_binary_falls_back",
+          "line": 964
+        },
+        {
+          "name": "test_get_pager_file_pager_unset_falls_back_when_no_default",
+          "line": 986
+        },
+        {
+          "name": "test_get_pager_file_missing_pager_keeps_borrowed_stream_open",
+          "line": 1006
+        },
+        {
+          "name": "test_echo_via_pager_tty_pager_missing",
+          "line": 1038
+        },
+        {
+          "name": "test_get_pager_file_nullpager_wraps_textio_stream",
+          "line": 1067
+        },
+        {
+          "name": "test_get_pager_file_nullpager_keeps_stringio_stream",
+          "line": 1088
+        },
+        {
+          "name": "test_get_pager_file_flushes_stream_on_exception",
+          "line": 1105
+        },
+        {
+          "name": "test_get_pager_file_close_does_not_close_borrowed_stream",
+          "line": 1135
+        },
+        {
+          "name": "test_tempfile_pager_accepts_text",
+          "line": 1203
+        },
+        {
+          "name": "test_tempfile_pager_handles_ansi",
+          "line": 1227
+        },
+        {
+          "name": "test_tempfile_pager_passes_pager_params",
+          "line": 1243
+        },
+        {
+          "name": "test_tempfile_pager_closes_file_before_unlink",
+          "line": 1259
+        },
+        {
+          "name": "test_editor_unclosed_quote",
+          "line": 1308
+        },
+        {
+          "name": "test_prompt_required_with_required",
+          "line": 1323
+        },
+        {
+          "name": "test_prompt_required_false",
+          "line": 1350
+        },
+        {
+          "name": "test_confirmation_prompt",
+          "line": 1374
+        },
+        {
+          "name": "test_prompt_and_confirm_ansi_respects_color",
+          "line": 1427
+        },
+        {
+          "name": "test_false_show_default_cause_no_default_display_in_prompt",
+          "line": 1443
+        },
+        {
+          "name": "test_string_show_default_in_prompt",
+          "line": 1483
+        },
+        {
+          "name": "test_flag_value_prompt",
+          "line": 1672
+        },
+        {
+          "name": "test_hide_input_error_message",
+          "line": 1919
+        },
+        {
+          "name": "test_hide_input_confirmation_prompt_mismatch_unaffected",
+          "line": 1933
+        },
+        {
+          "name": "test_hide_input_value_never_leaks_when_err_true",
+          "line": 1954
+        }
+      ]
+    },
+    "tests/test_testing.py": {
+      "test_count": 42,
+      "functions": [
+        {
+          "name": "test_runner",
+          "line": 16
+        },
+        {
+          "name": "test_echo_stdin_stream",
+          "line": 34
+        },
+        {
+          "name": "test_echo_stdin_prompts",
+          "line": 52
+        },
+        {
+          "name": "test_runner_with_stream",
+          "line": 92
+        },
+        {
+          "name": "test_prompts",
+          "line": 115
+        },
+        {
+          "name": "test_getchar",
+          "line": 137
+        },
+        {
+          "name": "test_catch_exceptions",
+          "line": 167
+        },
+        {
+          "name": "test_catch_exceptions_cli_runner",
+          "line": 191
+        },
+        {
+          "name": "test_with_color",
+          "line": 213
+        },
+        {
+          "name": "test_with_color_errors",
+          "line": 229
+        },
+        {
+          "name": "test_with_color_but_pause_not_blocking",
+          "line": 249
+        },
+        {
+          "name": "test_with_echo_via_pager",
+          "line": 260
+        },
+        {
+          "name": "test_exit_code_and_output_from_sys_exit",
+          "line": 271
+        },
+        {
+          "name": "test_env",
+          "line": 340
+        },
+        {
+          "name": "test_stderr",
+          "line": 358
+        },
+        {
+          "name": "test_args",
+          "line": 395
+        },
+        {
+          "name": "test_setting_prog_name_in_extra",
+          "line": 407
+        },
+        {
+          "name": "test_command_standalone_mode_returns_value",
+          "line": 418
+        },
+        {
+          "name": "test_file_stdin_attrs",
+          "line": 431
+        },
+        {
+          "name": "test_isolated_runner",
+          "line": 443
+        },
+        {
+          "name": "test_isolated_runner_custom_tempdir",
+          "line": 451
+        },
+        {
+          "name": "test_tempdir_replacement_pattern",
+          "line": 459
+        },
+        {
+          "name": "test_tempdir_isolation_is_thread_safe",
+          "line": 480
+        },
+        {
+          "name": "test_isolation_stderr_errors",
+          "line": 536
+        },
+        {
+          "name": "test_isolation_flushes_unflushed_stderr",
+          "line": 547
+        },
+        {
+          "name": "test_pdb_uses_real_streams",
+          "line": 567
+        },
+        {
+          "name": "test_pdb_explicit_streams_honored",
+          "line": 585
+        },
+        {
+          "name": "test_pdb_init_restored_after_invoke",
+          "line": 602
+        },
+        {
+          "name": "test_capture_invalid_mode",
+          "line": 622
+        },
+        {
+          "name": "test_capture_fd_windows_error",
+          "line": 629
+        },
+        {
+          "name": "test_capture_fd_os_write",
+          "line": 636
+        },
+        {
+          "name": "test_capture_fd_stale_reference",
+          "line": 653
+        },
+        {
+          "name": "test_capture_fd_logging_handler",
+          "line": 679
+        },
+        {
+          "name": "test_capture_fd_faulthandler",
+          "line": 725
+        },
+        {
+          "name": "test_capture_sys_fileno_raises",
+          "line": 739
+        },
+        {
+          "name": "test_capture_fd_stderr_separation",
+          "line": 759
+        },
+        {
+          "name": "test_capture_fd_nesting",
+          "line": 783
+        },
+        {
+          "name": "test_capture_pytest_matrix",
+          "line": 808
+        },
+        {
+          "name": "test_python_input",
+          "line": 54
+        },
+        {
+          "name": "test_prompt",
+          "line": 65
+        },
+        {
+          "name": "test_hidden_prompt",
+          "line": 74
+        },
+        {
+          "name": "test_multiple_prompts",
+          "line": 84
+        }
+      ]
+    },
+    "tests/test_types/test_Choice.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_choice_get_invalid_choice_message",
+          "line": 4
+        }
+      ]
+    },
+    "tests/test_types/test_File.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_file_surrogates",
+          "line": 13
+        }
+      ]
+    },
+    "tests/test_types/test_FloatRange.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_range",
+          "line": 16
+        },
+        {
+          "name": "test_range_fail",
+          "line": 27
+        },
+        {
+          "name": "test_float_range_no_clamp_open",
+          "line": 34
+        }
+      ]
+    },
+    "tests/test_types/test_FuncParamType.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_func_param_type_uses_value_error_message",
+          "line": 13
+        }
+      ]
+    },
+    "tests/test_types/test_IntRange.py": {
+      "test_count": 2,
+      "functions": [
+        {
+          "name": "test_range",
+          "line": 20
+        },
+        {
+          "name": "test_range_fail",
+          "line": 34
+        }
+      ]
+    },
+    "tests/test_types/test_ParamType.py": {
+      "test_count": 2,
+      "functions": [
+        {
+          "name": "test_param_type_input_parameter_defaults_at_runtime",
+          "line": 6
+        },
+        {
+          "name": "test_param_type_subclass_omitting_input_parameter",
+          "line": 15
+        }
+      ]
+    },
+    "tests/test_types/test_Path.py": {
+      "test_count": 6,
+      "functions": [
+        {
+          "name": "test_path_dash_no_byteswarning",
+          "line": 14
+        },
+        {
+          "name": "test_path_resolve_symlink",
+          "line": 53
+        },
+        {
+          "name": "test_path_surrogates",
+          "line": 91
+        },
+        {
+          "name": "test_invalid_path_with_esc_sequence",
+          "line": 161
+        },
+        {
+          "name": "test_path_type",
+          "line": 178
+        },
+        {
+          "name": "test_path_converted_type_parameter_at_runtime",
+          "line": 189
+        }
+      ]
+    },
+    "tests/test_types/test_convert_type.py": {
+      "test_count": 5,
+      "functions": [
+        {
+          "name": "test_convert_type_from_container_default",
+          "line": 25
+        },
+        {
+          "name": "test_explicit_container_type_splits_string",
+          "line": 37
+        },
+        {
+          "name": "test_type_inferred_from_default",
+          "line": 73
+        },
+        {
+          "name": "test_type_inferred_from_nested_sequence_default",
+          "line": 81
+        },
+        {
+          "name": "test_explicit_dict_type_rejects_string",
+          "line": 91
+        }
+      ]
+    },
+    "tests/test_utils/test_KeepOpenFile.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_iter_keepopenfile",
+          "line": 4
+        }
+      ]
+    },
+    "tests/test_utils/test_LazyFile.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_iter_lazyfile",
+          "line": 4
+        }
+      ]
+    },
+    "tests/test_utils/test__detect_program_name.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_detect_program_name",
+          "line": 26
+        }
+      ]
+    },
+    "tests/test_utils/test__expand_args.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_expand_args",
+          "line": 6
+        }
+      ]
+    },
+    "tests/test_utils/test_confirm.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_prompts",
+          "line": 4
+        },
+        {
+          "name": "test_confirm_repeat",
+          "line": 44
+        },
+        {
+          "name": "test_no",
+          "line": 25
+        }
+      ]
+    },
+    "tests/test_utils/test_echo.py": {
+      "test_count": 6,
+      "functions": [
+        {
+          "name": "test_echo",
+          "line": 12
+        },
+        {
+          "name": "test_echo_custom_file",
+          "line": 36
+        },
+        {
+          "name": "test_echo_no_streams",
+          "line": 46
+        },
+        {
+          "name": "test_echo_with_capsys",
+          "line": 55
+        },
+        {
+          "name": "test_echo_color_flag",
+          "line": 61
+        },
+        {
+          "name": "test_echo_writing_to_standard_error",
+          "line": 92
+        }
+      ]
+    },
+    "tests/test_utils/test_echo_via_pager.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_echo_via_pager",
+          "line": 155
+        },
+        {
+          "name": "test_echo_via_pager_yields_before_exception",
+          "line": 194
+        },
+        {
+          "name": "test_stress_echo_via_pager_exception_cleanup",
+          "line": 231
+        }
+      ]
+    },
+    "tests/test_utils/test_format_filename.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_filename_formatting",
+          "line": 4
+        }
+      ]
+    },
+    "tests/test_utils/test_make_default_short_help.py": {
+      "test_count": 1,
+      "functions": [
+        {
+          "name": "test_make_default_short_help",
+          "line": 55
+        }
+      ]
+    },
+    "tests/test_utils/test_open_file.py": {
+      "test_count": 8,
+      "functions": [
+        {
+          "name": "test_open_file",
+          "line": 11
+        },
+        {
+          "name": "test_open_file_pathlib_dash",
+          "line": 32
+        },
+        {
+          "name": "test_open_file_ignore_errors_stdin",
+          "line": 48
+        },
+        {
+          "name": "test_open_file_respects_ignore",
+          "line": 59
+        },
+        {
+          "name": "test_open_file_ignore_invalid_utf8",
+          "line": 67
+        },
+        {
+          "name": "test_open_file_ignore_no_encoding",
+          "line": 75
+        },
+        {
+          "name": "test_open_file_atomic_permissions_existing_file",
+          "line": 85
+        },
+        {
+          "name": "test_open_file_atomic_permissions_new_file",
+          "line": 101
+        }
+      ]
+    },
+    "tests/test_utils/test_prompt.py": {
+      "test_count": 6,
+      "functions": [
+        {
+          "name": "test_prompt_cast_default",
+          "line": 10
+        },
+        {
+          "name": "test_prompt_default_round_trips_through_type",
+          "line": 17
+        },
+        {
+          "name": "test_prompt_default_validated_by_type",
+          "line": 34
+        },
+        {
+          "name": "test_prompts_abort",
+          "line": 44
+        },
+        {
+          "name": "test_full_prompt_passed_to_readline",
+          "line": 71
+        },
+        {
+          "name": "test_prompts_eof",
+          "line": 87
+        }
+      ]
+    },
+    "tests/test_utils/test_sentinel.py": {
+      "test_count": 3,
+      "functions": [
+        {
+          "name": "test_unset_sentinel",
+          "line": 13
+        },
+        {
+          "name": "test_sentinel_duplication_preserves_identity",
+          "line": 71
+        },
+        {
+          "name": "test_parameter_duplication",
+          "line": 90
+        }
+      ]
+    },
+    "tests/test_utils/test_style.py": {
+      "test_count": 4,
+      "functions": [
+        {
+          "name": "test_styling",
+          "line": 105
+        },
+        {
+          "name": "test_styling_invalid_color",
+          "line": 136
+        },
+        {
+          "name": "test_unstyle_exception_message",
+          "line": 141
+        },
+        {
+          "name": "test_unstyle_other_ansi",
+          "line": 163
+        }
+      ]
+    }
+  }
+}

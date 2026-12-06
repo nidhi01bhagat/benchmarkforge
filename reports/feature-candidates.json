@@ -1,0 +1,244 @@
+{
+  "repository": "pallets/click",
+  "release": "8.5.1",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "id": "BF-001",
+      "title": "Machine-readable CLI schema export",
+      "area": "Command and parameter metadata",
+      "proposal": "Extend Click's existing metadata representation with a versioned, serializable CLI schema suitable for external tools.",
+      "source": [
+        "src/click/core.py:Context.to_info_dict",
+        "src/click/core.py:Command.to_info_dict",
+        "src/click/types.py:ParamType.to_info_dict",
+        "src/click/types.py:Choice.to_info_dict"
+      ],
+      "tests": [
+        "tests/test_info_dict.py",
+        "tests/test_options.py",
+        "tests/test_commands.py"
+      ],
+      "novelty_check": "Inspect existing info dictionaries and determine whether the proposed schema adds genuinely new behavior.",
+      "source_evidence": [
+        {
+          "reference": "src/click/core.py:Context.to_info_dict",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Command.to_info_dict",
+          "exists": true
+        },
+        {
+          "reference": "src/click/types.py:ParamType.to_info_dict",
+          "exists": true
+        },
+        {
+          "reference": "src/click/types.py:Choice.to_info_dict",
+          "exists": true
+        }
+      ],
+      "test_evidence": [
+        {
+          "reference": "tests/test_info_dict.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_options.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_commands.py",
+          "exists": true
+        }
+      ],
+      "review_status": "requires_manual_novelty_review",
+      "valid_task": false
+    },
+    {
+      "id": "BF-002",
+      "title": "Structured command execution events",
+      "area": "Command invocation lifecycle",
+      "proposal": "Explore an opt-in event interface for observing command execution stages and their outcomes.",
+      "source": [
+        "src/click/core.py:Command.invoke",
+        "src/click/core.py:Command.main",
+        "src/click/core.py:Context.invoke"
+      ],
+      "tests": [
+        "tests/test_commands.py",
+        "tests/test_context.py"
+      ],
+      "novelty_check": "Check existing callbacks and context lifecycle behavior to avoid duplicating them.",
+      "source_evidence": [
+        {
+          "reference": "src/click/core.py:Command.invoke",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Command.main",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Context.invoke",
+          "exists": true
+        }
+      ],
+      "test_evidence": [
+        {
+          "reference": "tests/test_commands.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_context.py",
+          "exists": true
+        }
+      ],
+      "review_status": "requires_manual_novelty_review",
+      "valid_task": false
+    },
+    {
+      "id": "BF-003",
+      "title": "Shell completion diagnostics",
+      "area": "Shell completion",
+      "proposal": "Explore an opt-in diagnostic interface explaining why a completion candidate was included or excluded.",
+      "source": [
+        "src/click/shell_completion.py:ShellComplete.get_completions",
+        "src/click/shell_completion.py:ShellComplete.format_completion",
+        "src/click/types.py:ParamType.shell_complete"
+      ],
+      "tests": [
+        "tests/test_shell_completion.py",
+        "tests/test_types/test_Choice.py",
+        "tests/test_types/test_Path.py"
+      ],
+      "novelty_check": "Check whether existing completion item metadata already provides the proposed diagnostic information.",
+      "source_evidence": [
+        {
+          "reference": "src/click/shell_completion.py:ShellComplete.get_completions",
+          "exists": true
+        },
+        {
+          "reference": "src/click/shell_completion.py:ShellComplete.format_completion",
+          "exists": true
+        },
+        {
+          "reference": "src/click/types.py:ParamType.shell_complete",
+          "exists": true
+        }
+      ],
+      "test_evidence": [
+        {
+          "reference": "tests/test_shell_completion.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_types/test_Choice.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_types/test_Path.py",
+          "exists": true
+        }
+      ],
+      "review_status": "requires_manual_novelty_review",
+      "valid_task": false
+    },
+    {
+      "id": "BF-004",
+      "title": "Parameter provenance reporting",
+      "area": "Parameter source tracking",
+      "proposal": "Explore a structured reporting interface that explains how effective parameter values were resolved, including their source and applicable defaults.",
+      "source": [
+        "src/click/core.py:Context.set_parameter_source",
+        "src/click/core.py:Context.get_parameter_source",
+        "src/click/core.py:Parameter.consume_value"
+      ],
+      "tests": [
+        "tests/test_context.py",
+        "tests/test_options.py"
+      ],
+      "novelty_check": "Check ParameterSource and existing info dictionaries for overlap before defining new behavior.",
+      "source_evidence": [
+        {
+          "reference": "src/click/core.py:Context.set_parameter_source",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Context.get_parameter_source",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Parameter.consume_value",
+          "exists": true
+        }
+      ],
+      "test_evidence": [
+        {
+          "reference": "tests/test_context.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_options.py",
+          "exists": true
+        }
+      ],
+      "review_status": "requires_manual_novelty_review",
+      "valid_task": false
+    },
+    {
+      "id": "BF-005",
+      "title": "Composable parameter validation reports",
+      "area": "Parameter type conversion",
+      "proposal": "Explore an opt-in structured validation result for parameter conversion, preserving normal Click errors while exposing machine-readable validation details.",
+      "source": [
+        "src/click/types.py:ParamType.convert",
+        "src/click/types.py:ParamType.fail",
+        "src/click/core.py:Parameter.process_value"
+      ],
+      "tests": [
+        "tests/test_types",
+        "tests/test_options.py",
+        "tests/test_arguments.py"
+      ],
+      "novelty_check": "Check existing BadParameter exceptions and custom parameter types for equivalent functionality.",
+      "source_evidence": [
+        {
+          "reference": "src/click/types.py:ParamType.convert",
+          "exists": true
+        },
+        {
+          "reference": "src/click/types.py:ParamType.fail",
+          "exists": true
+        },
+        {
+          "reference": "src/click/core.py:Parameter.process_value",
+          "exists": true
+        }
+      ],
+      "test_evidence": [
+        {
+          "reference": "tests/test_types",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_options.py",
+          "exists": true
+        },
+        {
+          "reference": "tests/test_arguments.py",
+          "exists": true
+        }
+      ],
+      "review_status": "requires_manual_novelty_review",
+      "valid_task": false
+    }
+  ],
+  "limitations": [
+    "Candidates are hypotheses, not confirmed feature gaps.",
+    "File existence does not prove symbol or test coverage.",
+    "Existing behavior must be inspected before task approval.",
+    "No task package is generated by this stage."
+  ]
+}

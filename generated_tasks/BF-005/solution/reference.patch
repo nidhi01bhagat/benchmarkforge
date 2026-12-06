@@ -1,0 +1,216 @@
+diff --git a/docs/parameters.md b/docs/parameters.md
+index 58f3219..3679535 100644
+--- a/docs/parameters.md
++++ b/docs/parameters.md
+@@ -27,6 +27,35 @@ Click supports only two principle types of parameters for scripts (by design): o
+
+ On each principle type you can specify {ref}`parameter-types`. Specifying these types helps Click add details to your help pages and help with the handling of those types.
+
++## Validation Reports
++
++Applications that need to report several conversion errors at once can call
++{meth}`click.Command.validate_parameters` with a context and a mapping of raw
++values keyed by parameter name. It returns a
++{class}`click.ParameterValidationReport` whose `issues` identify each invalid
++parameter, raw value, conversion message, and position within repeated or
++multi-value parameters. Positions are zero-based; for repeated `nargs`
++parameters, the path contains the occurrence index followed by the value index.
++
++Only values included in the mapping are checked. Validation does not read
++defaults or environment variables, invoke parameter callbacks, prompt for
++input, or update the context. Converted values are discarded. Normal command
++invocation continues to raise the usual exception on the first invalid value.
++
++```{eval-rst}
++.. click:example::
++
++    command = click.Command(
++        "deploy",
++        params=[click.Option(["--port"], type=int, multiple=True)],
++    )
++    ctx = click.Context(command)
++    report = command.validate_parameters(ctx, {"port": ("8080", "invalid")})
++
++    for issue in report.issues:
++        click.echo(f"{issue.parameter}: {issue.value!r}: {issue.message}")
++```
++
+ (parameter-names)=
+
+ ## Parameter Names
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+index a34ab02..601ecad 100644
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -15,6 +15,8 @@ from .core import Group as Group
+ from .core import Option as Option
+ from .core import Parameter as Parameter
+ from .core import ParameterSource as ParameterSource
++from .core import ParameterValidationIssue as ParameterValidationIssue
++from .core import ParameterValidationReport as ParameterValidationReport
+ from .decorators import argument as argument
+ from .decorators import command as command
+ from .decorators import confirmation_option as confirmation_option
+diff --git a/src/click/core.py b/src/click/core.py
+index e4b6b57..aef0c67 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1156,6 +1156,29 @@ class Command:
+
+         return params
+
++    def validate_parameters(
++        self, ctx: Context, values: cabc.Mapping[str, t.Any]
++    ) -> ParameterValidationReport:
++        """Validate explicitly supplied raw parameter values without invoking
++        parameter callbacks or prompts.
++
++        ``values`` maps parameter names to raw values. Parameters not included
++        in the mapping are ignored, and defaults and environment variables are
++        not read. Converted values are discarded; this method only returns
++        conversion issues and does not update ``ctx.params``.
++        """
++        issues: list[ParameterValidationIssue] = []
++
++        for param in self.get_params(ctx):
++            if param.name not in values:
++                continue
++
++            issues.extend(
++                _validate_parameter_value(param, ctx, values[param.name])
++            )
++
++        return ParameterValidationReport(tuple(issues))
++
+     def format_usage(self, ctx: Context, formatter: HelpFormatter) -> None:
+         """Writes the usage line into the formatter.
+
+@@ -2206,6 +2229,128 @@ def _check_iter(value: cabc.Iterable[V]) -> cabc.Iterator[V]:
+     return iter(value)
+
+
++class ParameterValidationIssue(t.NamedTuple):
++    """A conversion failure found by :meth:`Command.validate_parameters`."""
++
++    parameter: str
++    value: t.Any
++    message: str
++    value_path: tuple[int, ...] = ()
++
++
++class ParameterValidationReport(t.NamedTuple):
++    """The conversion issues found by :meth:`Command.validate_parameters`."""
++
++    issues: tuple[ParameterValidationIssue, ...] = ()
++
++    @property
++    def valid(self) -> bool:
++        """Whether all explicitly supplied values converted successfully."""
++        return not self.issues
++
++
++def _validate_parameter_value(
++    param: Parameter, ctx: Context, value: t.Any
++) -> list[ParameterValidationIssue]:
++    issues: list[ParameterValidationIssue] = []
++
++    def add_issue(
++        error: BadParameter, invalid_value: t.Any, value_path: tuple[int, ...]
++    ) -> None:
++        issues.append(
++            ParameterValidationIssue(
++                parameter=param.name,
++                value=invalid_value,
++                message=error.message,
++                value_path=value_path,
++            )
++        )
++
++    def convert_one(invalid_value: t.Any, value_path: tuple[int, ...]) -> None:
++        try:
++            param.type(invalid_value, param, ctx)
++        except BadParameter as error:
++            add_issue(error, invalid_value, value_path)
++
++    if value is None or value is UNSET:
++        return issues
++
++    if type(param).type_cast_value is not Parameter.type_cast_value:
++        try:
++            param.type_cast_value(ctx, value)
++        except BadParameter as error:
++            add_issue(error, value, ())
++
++        return issues
++
++    if param.multiple:
++        try:
++            occurrences = tuple(_check_iter(value))
++        except TypeError:
++            add_issue(
++                BadParameter(_("Value must be an iterable."), ctx=ctx, param=param),
++                value,
++                (),
++            )
++            return issues
++    else:
++        occurrences = (value,)
++
++    for occurrence_index, occurrence in enumerate(occurrences):
++        value_path = (occurrence_index,) if param.multiple else ()
++
++        if occurrence is None:
++            continue
++
++        if param.nargs == -1:
++            try:
++                values = tuple(_check_iter(occurrence))
++            except TypeError:
++                add_issue(
++                    BadParameter(
++                        _("Value must be an iterable."), ctx=ctx, param=param
++                    ),
++                    occurrence,
++                    value_path,
++                )
++                continue
++
++            for value_index, item in enumerate(values):
++                convert_one(item, (*value_path, value_index))
++
++            continue
++
++        if param.nargs > 1 and not param.type.is_composite:
++            try:
++                values = tuple(_check_iter(occurrence))
++            except TypeError:
++                add_issue(
++                    BadParameter(
++                        _("Value must be an iterable."), ctx=ctx, param=param
++                    ),
++                    occurrence,
++                    value_path,
++                )
++                continue
++
++            if len(values) != param.nargs:
++                try:
++                    param.type_cast_value(ctx, occurrence)
++                except BadParameter as error:
++                    add_issue(error, occurrence, value_path)
++
++                continue
++
++            for value_index, item in enumerate(values):
++                convert_one(item, (*value_path, value_index))
++
++            continue
++
++        convert_one(occurrence, value_path)
++
++    return issues
++
++
+ class Parameter(ABC):
+     r"""A parameter to a command comes in two versions: they are either
+     :class:`Option`\s or :class:`Argument`\s.  Other subclasses are currently

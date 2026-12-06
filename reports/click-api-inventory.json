@@ -1,0 +1,1201 @@
+{
+  "__init__.py": [
+    {
+      "name": "__getattr__",
+      "kind": "FunctionDef",
+      "line": 76
+    }
+  ],
+  "_compat.py": [
+    {
+      "name": "_make_text_stream",
+      "kind": "FunctionDef",
+      "line": 22
+    },
+    {
+      "name": "is_ascii_encoding",
+      "kind": "FunctionDef",
+      "line": 43
+    },
+    {
+      "name": "get_best_encoding",
+      "kind": "FunctionDef",
+      "line": 51
+    },
+    {
+      "name": "_NonClosingTextIOWrapper",
+      "kind": "ClassDef",
+      "line": 59
+    },
+    {
+      "name": "_FixupStream",
+      "kind": "ClassDef",
+      "line": 85
+    },
+    {
+      "name": "_is_binary_reader",
+      "kind": "FunctionDef",
+      "line": 154
+    },
+    {
+      "name": "_is_binary_writer",
+      "kind": "FunctionDef",
+      "line": 163
+    },
+    {
+      "name": "_find_binary_reader",
+      "kind": "FunctionDef",
+      "line": 176
+    },
+    {
+      "name": "_find_binary_writer",
+      "kind": "FunctionDef",
+      "line": 194
+    },
+    {
+      "name": "_stream_is_misconfigured",
+      "kind": "FunctionDef",
+      "line": 212
+    },
+    {
+      "name": "_is_compat_stream_attr",
+      "kind": "FunctionDef",
+      "line": 221
+    },
+    {
+      "name": "_is_compatible_text_stream",
+      "kind": "FunctionDef",
+      "line": 230
+    },
+    {
+      "name": "_force_correct_text_stream",
+      "kind": "FunctionDef",
+      "line": 241
+    },
+    {
+      "name": "_force_correct_text_reader",
+      "kind": "FunctionDef",
+      "line": 287
+    },
+    {
+      "name": "_force_correct_text_writer",
+      "kind": "FunctionDef",
+      "line": 303
+    },
+    {
+      "name": "get_binary_stdin",
+      "kind": "FunctionDef",
+      "line": 319
+    },
+    {
+      "name": "get_binary_stdout",
+      "kind": "FunctionDef",
+      "line": 326
+    },
+    {
+      "name": "get_binary_stderr",
+      "kind": "FunctionDef",
+      "line": 333
+    },
+    {
+      "name": "get_text_stdin",
+      "kind": "FunctionDef",
+      "line": 340
+    },
+    {
+      "name": "get_text_stdout",
+      "kind": "FunctionDef",
+      "line": 347
+    },
+    {
+      "name": "get_text_stderr",
+      "kind": "FunctionDef",
+      "line": 354
+    },
+    {
+      "name": "_wrap_io_open",
+      "kind": "FunctionDef",
+      "line": 361
+    },
+    {
+      "name": "open_stream",
+      "kind": "FunctionDef",
+      "line": 374
+    },
+    {
+      "name": "_AtomicFile",
+      "kind": "ClassDef",
+      "line": 455
+    },
+    {
+      "name": "strip_ansi",
+      "kind": "FunctionDef",
+      "line": 491
+    },
+    {
+      "name": "_is_jupyter_kernel_output",
+      "kind": "FunctionDef",
+      "line": 495
+    },
+    {
+      "name": "should_strip_ansi",
+      "kind": "FunctionDef",
+      "line": 502
+    },
+    {
+      "name": "term_len",
+      "kind": "FunctionDef",
+      "line": 536
+    },
+    {
+      "name": "isatty",
+      "kind": "FunctionDef",
+      "line": 540
+    },
+    {
+      "name": "_make_cached_stream_func",
+      "kind": "FunctionDef",
+      "line": 547
+    }
+  ],
+  "_termui_impl.py": [
+    {
+      "name": "ProgressBar",
+      "kind": "ClassDef",
+      "line": 43
+    },
+    {
+      "name": "_PagerWriter",
+      "kind": "ClassDef",
+      "line": 383
+    },
+    {
+      "name": "_resolve_pager_command",
+      "kind": "FunctionDef",
+      "line": 423
+    },
+    {
+      "name": "_pager_contextmanager",
+      "kind": "FunctionDef",
+      "line": 449
+    },
+    {
+      "name": "get_pager_file",
+      "kind": "FunctionDef",
+      "line": 495
+    },
+    {
+      "name": "_less_uses_raw_mode",
+      "kind": "FunctionDef",
+      "line": 518
+    },
+    {
+      "name": "_pipepager",
+      "kind": "FunctionDef",
+      "line": 547
+    },
+    {
+      "name": "_tempfilepager",
+      "kind": "FunctionDef",
+      "line": 634
+    },
+    {
+      "name": "_nullpager",
+      "kind": "FunctionDef",
+      "line": 669
+    },
+    {
+      "name": "Editor",
+      "kind": "ClassDef",
+      "line": 681
+    },
+    {
+      "name": "open_url",
+      "kind": "FunctionDef",
+      "line": 797
+    },
+    {
+      "name": "_translate_ch_to_exc",
+      "kind": "FunctionDef",
+      "line": 867
+    }
+  ],
+  "_textwrap.py": [
+    {
+      "name": "_truncate_visible",
+      "kind": "FunctionDef",
+      "line": 11
+    },
+    {
+      "name": "TextWrapper",
+      "kind": "ClassDef",
+      "line": 38
+    }
+  ],
+  "_utils.py": [
+    {
+      "name": "Sentinel",
+      "kind": "ClassDef",
+      "line": 7
+    }
+  ],
+  "_winconsole.py": [
+    {
+      "name": "_WindowsConsoleRawIOBase",
+      "kind": "ClassDef",
+      "line": 114
+    },
+    {
+      "name": "_WindowsConsoleReader",
+      "kind": "ClassDef",
+      "line": 123
+    },
+    {
+      "name": "_WindowsConsoleWriter",
+      "kind": "ClassDef",
+      "line": 158
+    },
+    {
+      "name": "ConsoleStream",
+      "kind": "ClassDef",
+      "line": 190
+    },
+    {
+      "name": "_get_text_stdin",
+      "kind": "FunctionDef",
+      "line": 222
+    },
+    {
+      "name": "_get_text_stdout",
+      "kind": "FunctionDef",
+      "line": 232
+    },
+    {
+      "name": "_get_text_stderr",
+      "kind": "FunctionDef",
+      "line": 242
+    },
+    {
+      "name": "_is_console",
+      "kind": "FunctionDef",
+      "line": 259
+    },
+    {
+      "name": "_get_windows_console_stream",
+      "kind": "FunctionDef",
+      "line": 272
+    }
+  ],
+  "core.py": [
+    {
+      "name": "_complete_visible_commands",
+      "kind": "FunctionDef",
+      "line": 63
+    },
+    {
+      "name": "_check_nested_chain",
+      "kind": "FunctionDef",
+      "line": 82
+    },
+    {
+      "name": "_echo_aborted",
+      "kind": "FunctionDef",
+      "line": 102
+    },
+    {
+      "name": "_format_deprecated_label",
+      "kind": "FunctionDef",
+      "line": 107
+    },
+    {
+      "name": "_format_deprecated_suffix",
+      "kind": "FunctionDef",
+      "line": 115
+    },
+    {
+      "name": "batch",
+      "kind": "FunctionDef",
+      "line": 124
+    },
+    {
+      "name": "augment_usage_errors",
+      "kind": "FunctionDef",
+      "line": 129
+    },
+    {
+      "name": "iter_params_for_processing",
+      "kind": "FunctionDef",
+      "line": 147
+    },
+    {
+      "name": "ParameterSource",
+      "kind": "ClassDef",
+      "line": 174
+    },
+    {
+      "name": "Context",
+      "kind": "ClassDef",
+      "line": 213
+    },
+    {
+      "name": "Command",
+      "kind": "ClassDef",
+      "line": 960
+    },
+    {
+      "name": "_FakeSubclassCheck",
+      "kind": "ClassDef",
+      "line": 1656
+    },
+    {
+      "name": "_BaseCommand",
+      "kind": "ClassDef",
+      "line": 1664
+    },
+    {
+      "name": "Group",
+      "kind": "ClassDef",
+      "line": 1671
+    },
+    {
+      "name": "_MultiCommand",
+      "kind": "ClassDef",
+      "line": 2134
+    },
+    {
+      "name": "CommandCollection",
+      "kind": "ClassDef",
+      "line": 2141
+    },
+    {
+      "name": "_check_iter",
+      "kind": "FunctionDef",
+      "line": 2199
+    },
+    {
+      "name": "Parameter",
+      "kind": "ClassDef",
+      "line": 2209
+    },
+    {
+      "name": "Option",
+      "kind": "ClassDef",
+      "line": 2891
+    },
+    {
+      "name": "Argument",
+      "kind": "ClassDef",
+      "line": 3698
+    },
+    {
+      "name": "__getattr__",
+      "kind": "FunctionDef",
+      "line": 3804
+    }
+  ],
+  "decorators.py": [
+    {
+      "name": "pass_context",
+      "kind": "FunctionDef",
+      "line": 28
+    },
+    {
+      "name": "pass_obj",
+      "kind": "FunctionDef",
+      "line": 39
+    },
+    {
+      "name": "make_pass_decorator",
+      "kind": "FunctionDef",
+      "line": 51
+    },
+    {
+      "name": "pass_meta_key",
+      "kind": "FunctionDef",
+      "line": 100
+    },
+    {
+      "name": "command",
+      "kind": "FunctionDef",
+      "line": 138
+    },
+    {
+      "name": "command",
+      "kind": "FunctionDef",
+      "line": 144
+    },
+    {
+      "name": "command",
+      "kind": "FunctionDef",
+      "line": 153
+    },
+    {
+      "name": "command",
+      "kind": "FunctionDef",
+      "line": 163
+    },
+    {
+      "name": "command",
+      "kind": "FunctionDef",
+      "line": 168
+    },
+    {
+      "name": "group",
+      "kind": "FunctionDef",
+      "line": 263
+    },
+    {
+      "name": "group",
+      "kind": "FunctionDef",
+      "line": 269
+    },
+    {
+      "name": "group",
+      "kind": "FunctionDef",
+      "line": 278
+    },
+    {
+      "name": "group",
+      "kind": "FunctionDef",
+      "line": 288
+    },
+    {
+      "name": "group",
+      "kind": "FunctionDef",
+      "line": 293
+    },
+    {
+      "name": "_param_memo",
+      "kind": "FunctionDef",
+      "line": 314
+    },
+    {
+      "name": "argument",
+      "kind": "FunctionDef",
+      "line": 324
+    },
+    {
+      "name": "option",
+      "kind": "FunctionDef",
+      "line": 352
+    },
+    {
+      "name": "confirmation_option",
+      "kind": "FunctionDef",
+      "line": 380
+    },
+    {
+      "name": "password_option",
+      "kind": "FunctionDef",
+      "line": 404
+    },
+    {
+      "name": "version_option",
+      "kind": "FunctionDef",
+      "line": 421
+    },
+    {
+      "name": "custom_version_option",
+      "kind": "FunctionDef",
+      "line": 559
+    },
+    {
+      "name": "help_option",
+      "kind": "FunctionDef",
+      "line": 601
+    }
+  ],
+  "exceptions.py": [
+    {
+      "name": "_join_param_hints",
+      "kind": "FunctionDef",
+      "line": 19
+    },
+    {
+      "name": "_format_possibilities",
+      "kind": "FunctionDef",
+      "line": 26
+    },
+    {
+      "name": "ClickException",
+      "kind": "ClassDef",
+      "line": 35
+    },
+    {
+      "name": "UsageError",
+      "kind": "ClassDef",
+      "line": 68
+    },
+    {
+      "name": "BadParameter",
+      "kind": "ClassDef",
+      "line": 114
+    },
+    {
+      "name": "MissingParameter",
+      "kind": "ClassDef",
+      "line": 159
+    },
+    {
+      "name": "NoSuchOption",
+      "kind": "ClassDef",
+      "line": 232
+    },
+    {
+      "name": "NoSuchCommand",
+      "kind": "ClassDef",
+      "line": 268
+    },
+    {
+      "name": "BadOptionUsage",
+      "kind": "ClassDef",
+      "line": 304
+    },
+    {
+      "name": "BadArgumentUsage",
+      "kind": "ClassDef",
+      "line": 323
+    },
+    {
+      "name": "NoArgsIsHelpError",
+      "kind": "ClassDef",
+      "line": 332
+    },
+    {
+      "name": "FileError",
+      "kind": "ClassDef",
+      "line": 342
+    },
+    {
+      "name": "Abort",
+      "kind": "ClassDef",
+      "line": 362
+    },
+    {
+      "name": "Exit",
+      "kind": "ClassDef",
+      "line": 366
+    }
+  ],
+  "formatting.py": [
+    {
+      "name": "measure_table",
+      "kind": "FunctionDef",
+      "line": 14
+    },
+    {
+      "name": "iter_rows",
+      "kind": "FunctionDef",
+      "line": 24
+    },
+    {
+      "name": "wrap_text",
+      "kind": "FunctionDef",
+      "line": 31
+    },
+    {
+      "name": "HelpFormatter",
+      "kind": "ClassDef",
+      "line": 110
+    },
+    {
+      "name": "join_options",
+      "kind": "FunctionDef",
+      "line": 302
+    }
+  ],
+  "globals.py": [
+    {
+      "name": "get_current_context",
+      "kind": "FunctionDef",
+      "line": 13
+    },
+    {
+      "name": "get_current_context",
+      "kind": "FunctionDef",
+      "line": 17
+    },
+    {
+      "name": "get_current_context",
+      "kind": "FunctionDef",
+      "line": 20
+    },
+    {
+      "name": "push_context",
+      "kind": "FunctionDef",
+      "line": 44
+    },
+    {
+      "name": "pop_context",
+      "kind": "FunctionDef",
+      "line": 49
+    },
+    {
+      "name": "resolve_color_default",
+      "kind": "FunctionDef",
+      "line": 54
+    }
+  ],
+  "parser.py": [
+    {
+      "name": "_unpack_args",
+      "kind": "FunctionDef",
+      "line": 51
+    },
+    {
+      "name": "_split_opt",
+      "kind": "FunctionDef",
+      "line": 111
+    },
+    {
+      "name": "_normalize_opt",
+      "kind": "FunctionDef",
+      "line": 120
+    },
+    {
+      "name": "_Option",
+      "kind": "ClassDef",
+      "line": 127
+    },
+    {
+      "name": "_Argument",
+      "kind": "ClassDef",
+      "line": 185
+    },
+    {
+      "name": "_ParsingState",
+      "kind": "ClassDef",
+      "line": 216
+    },
+    {
+      "name": "_OptionParser",
+      "kind": "ClassDef",
+      "line": 224
+    },
+    {
+      "name": "__getattr__",
+      "kind": "FunctionDef",
+      "line": 503
+    }
+  ],
+  "shell_completion.py": [
+    {
+      "name": "shell_complete",
+      "kind": "FunctionDef",
+      "line": 19
+    },
+    {
+      "name": "CompletionItem",
+      "kind": "ClassDef",
+      "line": 67
+    },
+    {
+      "name": "_SourceVarsDict",
+      "kind": "ClassDef",
+      "line": 271
+    },
+    {
+      "name": "ShellComplete",
+      "kind": "ClassDef",
+      "line": 277
+    },
+    {
+      "name": "BashComplete",
+      "kind": "ClassDef",
+      "line": 388
+    },
+    {
+      "name": "ZshComplete",
+      "kind": "ClassDef",
+      "line": 447
+    },
+    {
+      "name": "FishComplete",
+      "kind": "ClassDef",
+      "line": 479
+    },
+    {
+      "name": "PowerShellComplete",
+      "kind": "ClassDef",
+      "line": 516
+    },
+    {
+      "name": "add_completion_class",
+      "kind": "FunctionDef",
+      "line": 560
+    },
+    {
+      "name": "get_completion_class",
+      "kind": "FunctionDef",
+      "line": 581
+    },
+    {
+      "name": "get_completion_class",
+      "kind": "FunctionDef",
+      "line": 583
+    },
+    {
+      "name": "get_completion_class",
+      "kind": "FunctionDef",
+      "line": 585
+    },
+    {
+      "name": "get_completion_class",
+      "kind": "FunctionDef",
+      "line": 587
+    },
+    {
+      "name": "get_completion_class",
+      "kind": "FunctionDef",
+      "line": 588
+    },
+    {
+      "name": "split_arg_string",
+      "kind": "FunctionDef",
+      "line": 598
+    },
+    {
+      "name": "_is_incomplete_argument",
+      "kind": "FunctionDef",
+      "line": 634
+    },
+    {
+      "name": "_start_of_option",
+      "kind": "FunctionDef",
+      "line": 657
+    },
+    {
+      "name": "_is_incomplete_option",
+      "kind": "FunctionDef",
+      "line": 666
+    },
+    {
+      "name": "_resolve_context",
+      "kind": "FunctionDef",
+      "line": 691
+    },
+    {
+      "name": "_resolve_incomplete",
+      "kind": "FunctionDef",
+      "line": 752
+    }
+  ],
+  "termui.py": [
+    {
+      "name": "_mask_hidden_input",
+      "kind": "FunctionDef",
+      "line": 61
+    },
+    {
+      "name": "hidden_prompt_func",
+      "kind": "FunctionDef",
+      "line": 79
+    },
+    {
+      "name": "_readline_prompt",
+      "kind": "FunctionDef",
+      "line": 85
+    },
+    {
+      "name": "_build_prompt",
+      "kind": "FunctionDef",
+      "line": 108
+    },
+    {
+      "name": "_format_default",
+      "kind": "FunctionDef",
+      "line": 128
+    },
+    {
+      "name": "prompt",
+      "kind": "FunctionDef",
+      "line": 139
+    },
+    {
+      "name": "prompt",
+      "kind": "FunctionDef",
+      "line": 154
+    },
+    {
+      "name": "prompt",
+      "kind": "FunctionDef",
+      "line": 168
+    },
+    {
+      "name": "confirm",
+      "kind": "FunctionDef",
+      "line": 289
+    },
+    {
+      "name": "get_pager_file",
+      "kind": "FunctionDef",
+      "line": 348
+    },
+    {
+      "name": "echo_via_pager",
+      "kind": "FunctionDef",
+      "line": 367
+    },
+    {
+      "name": "progressbar",
+      "kind": "FunctionDef",
+      "line": 403
+    },
+    {
+      "name": "progressbar",
+      "kind": "FunctionDef",
+      "line": 423
+    },
+    {
+      "name": "progressbar",
+      "kind": "FunctionDef",
+      "line": 443
+    },
+    {
+      "name": "clear",
+      "kind": "FunctionDef",
+      "line": 602
+    },
+    {
+      "name": "_interpret_color",
+      "kind": "FunctionDef",
+      "line": 616
+    },
+    {
+      "name": "style",
+      "kind": "FunctionDef",
+      "line": 641
+    },
+    {
+      "name": "unstyle",
+      "kind": "FunctionDef",
+      "line": 768
+    },
+    {
+      "name": "secho",
+      "kind": "FunctionDef",
+      "line": 780
+    },
+    {
+      "name": "edit",
+      "kind": "FunctionDef",
+      "line": 815
+    },
+    {
+      "name": "edit",
+      "kind": "FunctionDef",
+      "line": 825
+    },
+    {
+      "name": "edit",
+      "kind": "FunctionDef",
+      "line": 835
+    },
+    {
+      "name": "edit",
+      "kind": "FunctionDef",
+      "line": 848
+    },
+    {
+      "name": "launch",
+      "kind": "FunctionDef",
+      "line": 923
+    },
+    {
+      "name": "getchar",
+      "kind": "FunctionDef",
+      "line": 957
+    },
+    {
+      "name": "raw_terminal",
+      "kind": "FunctionDef",
+      "line": 987
+    },
+    {
+      "name": "pause",
+      "kind": "FunctionDef",
+      "line": 993
+    }
+  ],
+  "testing.py": [
+    {
+      "name": "EchoingStdin",
+      "kind": "ClassDef",
+      "line": 32
+    },
+    {
+      "name": "_pause_echo",
+      "kind": "FunctionDef",
+      "line": 71
+    },
+    {
+      "name": "_FDCapture",
+      "kind": "ClassDef",
+      "line": 80
+    },
+    {
+      "name": "BytesIOCopy",
+      "kind": "ClassDef",
+      "line": 117
+    },
+    {
+      "name": "StreamMixer",
+      "kind": "ClassDef",
+      "line": 138
+    },
+    {
+      "name": "_NamedTextIOWrapper",
+      "kind": "ClassDef",
+      "line": 156
+    },
+    {
+      "name": "make_input_stream",
+      "kind": "FunctionDef",
+      "line": 211
+    },
+    {
+      "name": "Result",
+      "kind": "ClassDef",
+      "line": 231
+    },
+    {
+      "name": "CliRunner",
+      "kind": "ClassDef",
+      "line": 317
+    }
+  ],
+  "types.py": [
+    {
+      "name": "ParamTypeInfoDict",
+      "kind": "ClassDef",
+      "line": 60
+    },
+    {
+      "name": "ParamType",
+      "kind": "ClassDef",
+      "line": 65
+    },
+    {
+      "name": "CompositeParamType",
+      "kind": "ClassDef",
+      "line": 242
+    },
+    {
+      "name": "FuncParamType",
+      "kind": "ClassDef",
+      "line": 264
+    },
+    {
+      "name": "UnprocessedParamType",
+      "kind": "ClassDef",
+      "line": 292
+    },
+    {
+      "name": "StringParamType",
+      "kind": "ClassDef",
+      "line": 304
+    },
+    {
+      "name": "Choice",
+      "kind": "ClassDef",
+      "line": 342
+    },
+    {
+      "name": "DateTimeInfoDict",
+      "kind": "ClassDef",
+      "line": 518
+    },
+    {
+      "name": "DateTime",
+      "kind": "ClassDef",
+      "line": 522
+    },
+    {
+      "name": "_NumberParamTypeBase",
+      "kind": "ClassDef",
+      "line": 593
+    },
+    {
+      "name": "_NumberRangeBase",
+      "kind": "ClassDef",
+      "line": 632
+    },
+    {
+      "name": "IntParamType",
+      "kind": "ClassDef",
+      "line": 736
+    },
+    {
+      "name": "IntRange",
+      "kind": "ClassDef",
+      "line": 744
+    },
+    {
+      "name": "FloatParamType",
+      "kind": "ClassDef",
+      "line": 768
+    },
+    {
+      "name": "FloatRange",
+      "kind": "ClassDef",
+      "line": 776
+    },
+    {
+      "name": "BoolParamType",
+      "kind": "ClassDef",
+      "line": 819
+    },
+    {
+      "name": "UUIDParameterType",
+      "kind": "ClassDef",
+      "line": 888
+    },
+    {
+      "name": "FileInfoDict",
+      "kind": "ClassDef",
+      "line": 910
+    },
+    {
+      "name": "File",
+      "kind": "ClassDef",
+      "line": 915
+    },
+    {
+      "name": "_is_file_like",
+      "kind": "FunctionDef",
+      "line": 1046
+    },
+    {
+      "name": "PathInfoDict",
+      "kind": "ClassDef",
+      "line": 1050
+    },
+    {
+      "name": "Path",
+      "kind": "ClassDef",
+      "line": 1059
+    },
+    {
+      "name": "TupleInfoDict",
+      "kind": "ClassDef",
+      "line": 1254
+    },
+    {
+      "name": "Tuple",
+      "kind": "ClassDef",
+      "line": 1258
+    },
+    {
+      "name": "_guess_type",
+      "kind": "FunctionDef",
+      "line": 1311
+    },
+    {
+      "name": "convert_type",
+      "kind": "FunctionDef",
+      "line": 1347
+    },
+    {
+      "name": "convert_type",
+      "kind": "FunctionDef",
+      "line": 1349
+    },
+    {
+      "name": "convert_type",
+      "kind": "FunctionDef",
+      "line": 1353
+    },
+    {
+      "name": "convert_type",
+      "kind": "FunctionDef",
+      "line": 1356
+    },
+    {
+      "name": "OptionHelpExtra",
+      "kind": "ClassDef",
+      "line": 1433
+    }
+  ],
+  "utils.py": [
+    {
+      "name": "_posixify",
+      "kind": "FunctionDef",
+      "line": 32
+    },
+    {
+      "name": "_safecall",
+      "kind": "FunctionDef",
+      "line": 36
+    },
+    {
+      "name": "make_str",
+      "kind": "FunctionDef",
+      "line": 52
+    },
+    {
+      "name": "_make_default_short_help",
+      "kind": "FunctionDef",
+      "line": 62
+    },
+    {
+      "name": "_LazyFile",
+      "kind": "ClassDef",
+      "line": 103
+    },
+    {
+      "name": "_KeepOpenFile",
+      "kind": "ClassDef",
+      "line": 199
+    },
+    {
+      "name": "echo",
+      "kind": "FunctionDef",
+      "line": 240
+    },
+    {
+      "name": "_get_binary_stream",
+      "kind": "FunctionDef",
+      "line": 337
+    },
+    {
+      "name": "_get_text_stream",
+      "kind": "FunctionDef",
+      "line": 354
+    },
+    {
+      "name": "open_file",
+      "kind": "FunctionDef",
+      "line": 381
+    },
+    {
+      "name": "format_filename",
+      "kind": "FunctionDef",
+      "line": 430
+    },
+    {
+      "name": "get_app_dir",
+      "kind": "FunctionDef",
+      "line": 472
+    },
+    {
+      "name": "_PacifyFlushWrapper",
+      "kind": "ClassDef",
+      "line": 521
+    },
+    {
+      "name": "_detect_program_name",
+      "kind": "FunctionDef",
+      "line": 550
+    },
+    {
+      "name": "_expand_args",
+      "kind": "FunctionDef",
+      "line": 605
+    },
+    {
+      "name": "__getattr__",
+      "kind": "FunctionDef",
+      "line": 657
+    }
+  ]
+}

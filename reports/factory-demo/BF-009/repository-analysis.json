@@ -1,0 +1,155 @@
+{
+  "description": "Composable command line interface toolkit",
+  "git": {
+    "branch": "",
+    "commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "working_tree_clean": true
+  },
+  "language": "Python",
+  "project_name": "click",
+  "project_urls": {
+    "Changes": "https://click.palletsprojects.com/page/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://click.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/click/"
+  },
+  "project_version": "8.5.1",
+  "python_modules": [
+    {
+      "lines": 144,
+      "path": "src/click/__init__.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 590,
+      "path": "src/click/_compat.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 970,
+      "path": "src/click/_termui_impl.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 188,
+      "path": "src/click/_textwrap.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 45,
+      "path": "src/click/_utils.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 292,
+      "path": "src/click/_winconsole.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 3825,
+      "path": "src/click/core.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 625,
+      "path": "src/click/decorators.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 378,
+      "path": "src/click/exceptions.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 320,
+      "path": "src/click/formatting.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 67,
+      "path": "src/click/globals.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 533,
+      "path": "src/click/parser.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 796,
+      "path": "src/click/shell_completion.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 1024,
+      "path": "src/click/termui.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 796,
+      "path": "src/click/testing.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 1437,
+      "path": "src/click/types.py",
+      "syntax_valid": true
+    },
+    {
+      "lines": 676,
+      "path": "src/click/utils.py",
+      "syntax_valid": true
+    }
+  ],
+  "repository_path": "/home/nidhibhagat/projects/click-repo",
+  "source_file_count": 17,
+  "source_root": "src",
+  "test_file_count": 43,
+  "test_files": [
+    "tests/test_abort_interrupt.py",
+    "tests/test_arguments.py",
+    "tests/test_basic.py",
+    "tests/test_chain.py",
+    "tests/test_command_decorators.py",
+    "tests/test_commands.py",
+    "tests/test_compat.py",
+    "tests/test_context.py",
+    "tests/test_custom_classes.py",
+    "tests/test_defaults.py",
+    "tests/test_deprecations.py",
+    "tests/test_exceptions/test_FileError.py",
+    "tests/test_formatting.py",
+    "tests/test_imports.py",
+    "tests/test_info_dict.py",
+    "tests/test_normalization.py",
+    "tests/test_options.py",
+    "tests/test_parser.py",
+    "tests/test_shell_completion.py",
+    "tests/test_stream_lifecycle.py",
+    "tests/test_termui.py",
+    "tests/test_testing.py",
+    "tests/test_types/test_Choice.py",
+    "tests/test_types/test_File.py",
+    "tests/test_types/test_FloatRange.py",
+    "tests/test_types/test_FuncParamType.py",
+    "tests/test_types/test_IntRange.py",
+    "tests/test_types/test_ParamType.py",
+    "tests/test_types/test_Path.py",
+    "tests/test_types/test_convert_type.py",
+    "tests/test_utils/test_KeepOpenFile.py",
+    "tests/test_utils/test_LazyFile.py",
+    "tests/test_utils/test__detect_program_name.py",
+    "tests/test_utils/test__expand_args.py",
+    "tests/test_utils/test_confirm.py",
+    "tests/test_utils/test_echo.py",
+    "tests/test_utils/test_echo_via_pager.py",
+    "tests/test_utils/test_format_filename.py",
+    "tests/test_utils/test_make_default_short_help.py",
+    "tests/test_utils/test_open_file.py",
+    "tests/test_utils/test_prompt.py",
+    "tests/test_utils/test_sentinel.py",
+    "tests/test_utils/test_style.py"
+  ],
+  "test_root": "tests"
+}

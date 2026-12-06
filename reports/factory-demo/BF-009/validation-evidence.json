@@ -1,0 +1,544 @@
+{
+  "automated_steps": [
+    "Read project metadata and Git revision.",
+    "Enumerate and syntax-check Python source files.",
+    "Enumerate test files and create AST-based source/test links.",
+    "Enrich curated or supplied candidate definitions with local evidence.",
+    "Run structural uniqueness and feature-scope checks.",
+    "Create a Harbor 0.25.0 package scaffold pinned to the repository commit."
+  ],
+  "candidate_validation": {
+    "candidate_count": 5,
+    "candidates": [
+      {
+        "area": "Command and parameter metadata",
+        "id": "BF-001",
+        "manual_review_required": true,
+        "novelty_check": "Inspect existing info dictionaries and determine whether the proposed schema adds genuinely new behavior.",
+        "proposal": "Extend Click's existing metadata representation with a versioned, serializable CLI schema suitable for external tools.",
+        "review_status": "requires_manual_novelty_review",
+        "scope": "feature-development",
+        "source": [
+          "src/click/core.py:Context.to_info_dict",
+          "src/click/core.py:Command.to_info_dict",
+          "src/click/types.py:ParamType.to_info_dict",
+          "src/click/types.py:Choice.to_info_dict"
+        ],
+        "source_evidence": [
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Context.to_info_dict",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Command.to_info_dict",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/types.py:ParamType.to_info_dict",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/types.py:Choice.to_info_dict",
+            "symbol_exists": true
+          }
+        ],
+        "test_evidence": [
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/types.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_info_dict.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/exceptions.py",
+              "src/click/shell_completion.py",
+              "src/click/termui.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_options.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/parser.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_commands.py"
+          }
+        ],
+        "tests": [
+          "tests/test_info_dict.py",
+          "tests/test_options.py",
+          "tests/test_commands.py"
+        ],
+        "title": "Machine-readable CLI schema export",
+        "validation": {
+          "checks": {
+            "feature_development_scope": true,
+            "source_files_and_symbols_exist": true,
+            "test_files_exist": true,
+            "tests_link_to_candidate_sources": true,
+            "title_and_proposal_present": true,
+            "unique_candidate_id": true,
+            "unique_feature": true
+          },
+          "duplicate_tasks": [],
+          "eligible_for_scaffold": true,
+          "failed_checks": [],
+          "manual_review_required": true
+        }
+      },
+      {
+        "area": "Command invocation lifecycle",
+        "id": "BF-002",
+        "manual_review_required": true,
+        "novelty_check": "Check existing callbacks and context lifecycle behavior to avoid duplicating them.",
+        "proposal": "Explore an opt-in event interface for observing command execution stages and their outcomes.",
+        "review_status": "requires_manual_novelty_review",
+        "scope": "feature-development",
+        "source": [
+          "src/click/core.py:Command.invoke",
+          "src/click/core.py:Command.main",
+          "src/click/core.py:Context.invoke"
+        ],
+        "source_evidence": [
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Command.invoke",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Command.main",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Context.invoke",
+            "symbol_exists": true
+          }
+        ],
+        "test_evidence": [
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/parser.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_commands.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/globals.py",
+              "src/click/testing.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_context.py"
+          }
+        ],
+        "tests": [
+          "tests/test_commands.py",
+          "tests/test_context.py"
+        ],
+        "title": "Structured command execution events",
+        "validation": {
+          "checks": {
+            "feature_development_scope": true,
+            "source_files_and_symbols_exist": true,
+            "test_files_exist": true,
+            "tests_link_to_candidate_sources": true,
+            "title_and_proposal_present": true,
+            "unique_candidate_id": true,
+            "unique_feature": true
+          },
+          "duplicate_tasks": [],
+          "eligible_for_scaffold": true,
+          "failed_checks": [],
+          "manual_review_required": true
+        }
+      },
+      {
+        "area": "Shell completion",
+        "id": "BF-003",
+        "manual_review_required": true,
+        "novelty_check": "Check whether existing completion item metadata already provides the proposed diagnostic information.",
+        "proposal": "Explore an opt-in diagnostic interface explaining why a completion candidate was included or excluded.",
+        "review_status": "requires_manual_novelty_review",
+        "scope": "feature-development",
+        "source": [
+          "src/click/shell_completion.py:ShellComplete.get_completions",
+          "src/click/shell_completion.py:ShellComplete.format_completion",
+          "src/click/types.py:ParamType.shell_complete"
+        ],
+        "source_evidence": [
+          {
+            "exists": true,
+            "reference": "src/click/shell_completion.py:ShellComplete.get_completions",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/shell_completion.py:ShellComplete.format_completion",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/types.py:ParamType.shell_complete",
+            "symbol_exists": true
+          }
+        ],
+        "test_evidence": [
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/_termui_impl.py",
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/formatting.py",
+              "src/click/shell_completion.py",
+              "src/click/termui.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_shell_completion.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/types.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_types/test_Choice.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/exceptions.py",
+              "src/click/formatting.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_types/test_Path.py"
+          }
+        ],
+        "tests": [
+          "tests/test_shell_completion.py",
+          "tests/test_types/test_Choice.py",
+          "tests/test_types/test_Path.py"
+        ],
+        "title": "Shell completion diagnostics",
+        "validation": {
+          "checks": {
+            "feature_development_scope": true,
+            "source_files_and_symbols_exist": true,
+            "test_files_exist": true,
+            "tests_link_to_candidate_sources": true,
+            "title_and_proposal_present": true,
+            "unique_candidate_id": false,
+            "unique_feature": false
+          },
+          "duplicate_tasks": [
+            "BF-003"
+          ],
+          "eligible_for_scaffold": false,
+          "failed_checks": [
+            "unique_candidate_id",
+            "unique_feature"
+          ],
+          "manual_review_required": true
+        }
+      },
+      {
+        "area": "Parameter source tracking",
+        "id": "BF-004",
+        "manual_review_required": true,
+        "novelty_check": "Check ParameterSource and existing info dictionaries for overlap before defining new behavior.",
+        "proposal": "Explore a structured reporting interface that explains how effective parameter values were resolved, including their source and applicable defaults.",
+        "review_status": "requires_manual_novelty_review",
+        "scope": "feature-development",
+        "source": [
+          "src/click/core.py:Context.set_parameter_source",
+          "src/click/core.py:Context.get_parameter_source",
+          "src/click/core.py:Parameter.consume_value"
+        ],
+        "source_evidence": [
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Context.set_parameter_source",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Context.get_parameter_source",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Parameter.consume_value",
+            "symbol_exists": true
+          }
+        ],
+        "test_evidence": [
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/globals.py",
+              "src/click/testing.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_context.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/exceptions.py",
+              "src/click/shell_completion.py",
+              "src/click/termui.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_options.py"
+          }
+        ],
+        "tests": [
+          "tests/test_context.py",
+          "tests/test_options.py"
+        ],
+        "title": "Parameter provenance reporting",
+        "validation": {
+          "checks": {
+            "feature_development_scope": true,
+            "source_files_and_symbols_exist": true,
+            "test_files_exist": true,
+            "tests_link_to_candidate_sources": true,
+            "title_and_proposal_present": true,
+            "unique_candidate_id": false,
+            "unique_feature": false
+          },
+          "duplicate_tasks": [
+            "BF-004"
+          ],
+          "eligible_for_scaffold": false,
+          "failed_checks": [
+            "unique_candidate_id",
+            "unique_feature"
+          ],
+          "manual_review_required": true
+        }
+      },
+      {
+        "area": "Parameter type conversion",
+        "id": "BF-005",
+        "manual_review_required": true,
+        "novelty_check": "Check existing BadParameter exceptions and custom parameter types for equivalent functionality.",
+        "proposal": "Explore an opt-in structured validation result for parameter conversion, preserving normal Click errors while exposing machine-readable validation details.",
+        "review_status": "requires_manual_novelty_review",
+        "scope": "feature-development",
+        "source": [
+          "src/click/types.py:ParamType.convert",
+          "src/click/types.py:ParamType.fail",
+          "src/click/core.py:Parameter.process_value"
+        ],
+        "source_evidence": [
+          {
+            "exists": true,
+            "reference": "src/click/types.py:ParamType.convert",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/types.py:ParamType.fail",
+            "symbol_exists": true
+          },
+          {
+            "exists": true,
+            "reference": "src/click/core.py:Parameter.process_value",
+            "symbol_exists": true
+          }
+        ],
+        "test_evidence": [
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/exceptions.py",
+              "src/click/formatting.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 8,
+            "links_candidate_source": true,
+            "reference": "tests/test_types"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/exceptions.py",
+              "src/click/shell_completion.py",
+              "src/click/termui.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_options.py"
+          },
+          {
+            "exists": true,
+            "linked_source_files": [
+              "src/click/core.py",
+              "src/click/decorators.py",
+              "src/click/exceptions.py",
+              "src/click/testing.py",
+              "src/click/types.py",
+              "src/click/utils.py"
+            ],
+            "linked_test_file_count": 1,
+            "links_candidate_source": true,
+            "reference": "tests/test_arguments.py"
+          }
+        ],
+        "tests": [
+          "tests/test_types",
+          "tests/test_options.py",
+          "tests/test_arguments.py"
+        ],
+        "title": "Composable parameter validation reports",
+        "validation": {
+          "checks": {
+            "feature_development_scope": true,
+            "source_files_and_symbols_exist": true,
+            "test_files_exist": true,
+            "tests_link_to_candidate_sources": true,
+            "title_and_proposal_present": true,
+            "unique_candidate_id": false,
+            "unique_feature": false
+          },
+          "duplicate_tasks": [
+            "BF-005"
+          ],
+          "eligible_for_scaffold": false,
+          "failed_checks": [
+            "unique_candidate_id",
+            "unique_feature"
+          ],
+          "manual_review_required": true
+        }
+      }
+    ],
+    "eligible_count": 2,
+    "existing_task_count": 5,
+    "limitations": [
+      "Lexical uniqueness checks are heuristic and require manual review.",
+      "Feature scope checks are structural, not semantic approval.",
+      "Candidates remain unapproved until a human confirms novelty and scope."
+    ]
+  },
+  "feature_tests_generated": false,
+  "harbor_validation": {
+    "lint": "not_run",
+    "nop": "not_run",
+    "oracle": "not_run",
+    "reason": "Manual feature tests and implementation are not present."
+  },
+  "limitations": [
+    "Candidate uniqueness uses lexical comparisons and needs human review.",
+    "AST source/test links are evidence, not proof of runtime coverage.",
+    "A generated scaffold is not a validated Harbor task."
+  ],
+  "manual_steps": [
+    "Confirm feature novelty and user value.",
+    "Approve concrete feature scope and acceptance criteria.",
+    "Author focused feature tests and update fail_to_pass.json.",
+    "Implement the feature and generate solution/reference.patch.",
+    "Run Harbor lint, NOP, and Oracle after implementation is complete."
+  ],
+  "package": {
+    "files_generated": [
+      "README.md",
+      "candidate-definitions.json",
+      "candidate.json",
+      "environment/Dockerfile",
+      "fail_to_pass.json",
+      "instruction.md",
+      "pass_to_pass.json",
+      "repository-analysis.json",
+      "solution/solve.sh",
+      "task.toml",
+      "test-links.json",
+      "tests/test.sh",
+      "validation-evidence.json"
+    ],
+    "path": "/home/nidhibhagat/projects/benchmarkforge/reports/factory-demo/BF-009",
+    "repository_url_available": true,
+    "status": "scaffolded_manual_work_required",
+    "task_id": "BF-009"
+  },
+  "reference_patch_generated": false,
+  "repository": {
+    "commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "name": "click",
+    "path": "/home/nidhibhagat/projects/click-repo",
+    "source_file_count": 17,
+    "test_file_count": 43,
+    "version": "8.5.1",
+    "working_tree_clean": true
+  },
+  "selected_candidate_id": "BF-001",
+  "workflow": "BenchmarkForge local repository factory"
+}

@@ -1,0 +1,101 @@
+{
+  "area": "Command and parameter metadata",
+  "id": "BF-001",
+  "manual_review_required": true,
+  "novelty_check": "Inspect existing info dictionaries and determine whether the proposed schema adds genuinely new behavior.",
+  "proposal": "Extend Click's existing metadata representation with a versioned, serializable CLI schema suitable for external tools.",
+  "review_status": "requires_manual_novelty_review",
+  "scope": "feature-development",
+  "source": [
+    "src/click/core.py:Context.to_info_dict",
+    "src/click/core.py:Command.to_info_dict",
+    "src/click/types.py:ParamType.to_info_dict",
+    "src/click/types.py:Choice.to_info_dict"
+  ],
+  "source_evidence": [
+    {
+      "exists": true,
+      "reference": "src/click/core.py:Context.to_info_dict",
+      "symbol_exists": true
+    },
+    {
+      "exists": true,
+      "reference": "src/click/core.py:Command.to_info_dict",
+      "symbol_exists": true
+    },
+    {
+      "exists": true,
+      "reference": "src/click/types.py:ParamType.to_info_dict",
+      "symbol_exists": true
+    },
+    {
+      "exists": true,
+      "reference": "src/click/types.py:Choice.to_info_dict",
+      "symbol_exists": true
+    }
+  ],
+  "test_evidence": [
+    {
+      "exists": true,
+      "linked_source_files": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/types.py"
+      ],
+      "linked_test_file_count": 1,
+      "links_candidate_source": true,
+      "reference": "tests/test_info_dict.py"
+    },
+    {
+      "exists": true,
+      "linked_source_files": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/exceptions.py",
+        "src/click/shell_completion.py",
+        "src/click/termui.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "linked_test_file_count": 1,
+      "links_candidate_source": true,
+      "reference": "tests/test_options.py"
+    },
+    {
+      "exists": true,
+      "linked_source_files": [
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/parser.py",
+        "src/click/testing.py",
+        "src/click/types.py",
+        "src/click/utils.py"
+      ],
+      "linked_test_file_count": 1,
+      "links_candidate_source": true,
+      "reference": "tests/test_commands.py"
+    }
+  ],
+  "tests": [
+    "tests/test_info_dict.py",
+    "tests/test_options.py",
+    "tests/test_commands.py"
+  ],
+  "title": "Machine-readable CLI schema export",
+  "validation": {
+    "checks": {
+      "feature_development_scope": true,
+      "source_files_and_symbols_exist": true,
+      "test_files_exist": true,
+      "tests_link_to_candidate_sources": true,
+      "title_and_proposal_present": true,
+      "unique_candidate_id": true,
+      "unique_feature": true
+    },
+    "duplicate_tasks": [],
+    "eligible_for_scaffold": true,
+    "failed_checks": [],
+    "manual_review_required": true
+  }
+}
